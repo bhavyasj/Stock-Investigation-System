@@ -1,0 +1,8 @@
+{
+ "Qwen/Qwen2.5-1.5B-Instruct|k=5": {
+  "accuracy": 0.4166666666666667,
+  "seconds": 39.63675,
+  "gen_seconds": 36.060916666666664,
+  "prompt_tokens": 1715.8333333333333
+ }
+}

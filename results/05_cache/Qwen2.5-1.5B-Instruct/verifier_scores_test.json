@@ -1,0 +1,1362 @@
+[
+ {
+  "similarity": 0.8954522609710693,
+  "entail": 0.998,
+  "contra": 0.001,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.8751628994941711,
+  "entail": 0.0,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7005473375320435,
+  "entail": 0.001,
+  "contra": 0.987,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8946363925933838,
+  "entail": 0.259,
+  "contra": 0.686,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8965309262275696,
+  "entail": 0.998,
+  "contra": 0.687,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.8625965714454651,
+  "entail": 0.003,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7093529105186462,
+  "entail": 0.005,
+  "contra": 0.995,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8934574723243713,
+  "entail": 0.006,
+  "contra": 0.985,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8426982164382935,
+  "entail": 0.998,
+  "contra": 0.981,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.8101609349250793,
+  "entail": 0.01,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6908134818077087,
+  "entail": 0.001,
+  "contra": 0.998,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8309215307235718,
+  "entail": 0.005,
+  "contra": 0.987,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8990460634231567,
+  "entail": 0.996,
+  "contra": 0.952,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.8624081611633301,
+  "entail": 0.001,
+  "contra": 0.998,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7617887258529663,
+  "entail": 0.001,
+  "contra": 0.994,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8930913805961609,
+  "entail": 0.003,
+  "contra": 0.989,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8998496532440186,
+  "entail": 0.998,
+  "contra": 0.013,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.8917648196220398,
+  "entail": 0.026,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6968111991882324,
+  "entail": 0.002,
+  "contra": 0.996,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8994094729423523,
+  "entail": 0.008,
+  "contra": 0.995,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8951722383499146,
+  "entail": 0.997,
+  "contra": 0.858,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.8905442357063293,
+  "entail": 0.004,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7038790583610535,
+  "entail": 0.002,
+  "contra": 0.993,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8883494734764099,
+  "entail": 0.009,
+  "contra": 0.991,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8988787531852722,
+  "entail": 0.998,
+  "contra": 0.136,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.8595992922782898,
+  "entail": 0.029,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6877210140228271,
+  "entail": 0.014,
+  "contra": 0.994,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8956228494644165,
+  "entail": 0.037,
+  "contra": 0.951,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8889995813369751,
+  "entail": 0.998,
+  "contra": 0.249,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.8658624291419983,
+  "entail": 0.003,
+  "contra": 1.0,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.6781769394874573,
+  "entail": 0.006,
+  "contra": 0.994,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8839175701141357,
+  "entail": 0.01,
+  "contra": 0.971,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8850494623184204,
+  "entail": 0.997,
+  "contra": 0.945,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.8610777854919434,
+  "entail": 0.002,
+  "contra": 0.998,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7744320034980774,
+  "entail": 0.002,
+  "contra": 0.989,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8797598481178284,
+  "entail": 0.015,
+  "contra": 0.961,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.84090656042099,
+  "entail": 0.004,
+  "contra": 0.02,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7777953743934631,
+  "entail": 0.007,
+  "contra": 0.992,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7456865906715393,
+  "entail": 0.008,
+  "contra": 0.997,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8174970149993896,
+  "entail": 0.045,
+  "contra": 0.179,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6899305582046509,
+  "entail": 0.492,
+  "contra": 0.994,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6888784766197205,
+  "entail": 0.365,
+  "contra": 0.995,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6989524364471436,
+  "entail": 0.174,
+  "contra": 0.179,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6846581101417542,
+  "entail": 0.309,
+  "contra": 0.996,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7150242328643799,
+  "entail": 0.101,
+  "contra": 0.076,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6842330694198608,
+  "entail": 0.048,
+  "contra": 0.996,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6844615340232849,
+  "entail": 0.162,
+  "contra": 0.988,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7170469164848328,
+  "entail": 0.095,
+  "contra": 0.187,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6937524676322937,
+  "entail": 0.013,
+  "contra": 0.141,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7119045257568359,
+  "entail": 0.01,
+  "contra": 0.998,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6334070563316345,
+  "entail": 0.028,
+  "contra": 0.981,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6788703203201294,
+  "entail": 0.027,
+  "contra": 0.6,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6890344619750977,
+  "entail": 0.299,
+  "contra": 0.972,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6808326840400696,
+  "entail": 0.284,
+  "contra": 0.988,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7185971736907959,
+  "entail": 0.188,
+  "contra": 0.287,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6905881762504578,
+  "entail": 0.265,
+  "contra": 0.998,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7857802510261536,
+  "entail": 0.03,
+  "contra": 0.039,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7743484377861023,
+  "entail": 0.02,
+  "contra": 0.989,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6640445590019226,
+  "entail": 0.07,
+  "contra": 0.981,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7695927619934082,
+  "entail": 0.066,
+  "contra": 0.108,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7505965828895569,
+  "entail": 0.01,
+  "contra": 0.087,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.7378761768341064,
+  "entail": 0.014,
+  "contra": 0.993,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7009189128875732,
+  "entail": 0.002,
+  "contra": 0.994,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.741897702217102,
+  "entail": 0.011,
+  "contra": 0.313,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6955645084381104,
+  "entail": 0.044,
+  "contra": 0.054,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6972655653953552,
+  "entail": 0.023,
+  "contra": 0.101,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6532330513000488,
+  "entail": 0.147,
+  "contra": 0.971,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6982274651527405,
+  "entail": 0.06,
+  "contra": 0.138,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6771682500839233,
+  "entail": 0.136,
+  "contra": 0.314,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6616836190223694,
+  "entail": 0.028,
+  "contra": 0.696,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6810183525085449,
+  "entail": 0.026,
+  "contra": 0.904,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.674896240234375,
+  "entail": 0.987,
+  "contra": 0.007,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.6705116629600525,
+  "entail": 0.039,
+  "contra": 0.984,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6652873754501343,
+  "entail": 0.762,
+  "contra": 0.182,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.9286724328994751,
+  "entail": 0.005,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8144400119781494,
+  "entail": 0.005,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.9286724328994751,
+  "entail": 0.005,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.78530353307724,
+  "entail": 0.006,
+  "contra": 1.0,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.923274040222168,
+  "entail": 0.009,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8124349117279053,
+  "entail": 0.01,
+  "contra": 1.0,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.9216217994689941,
+  "entail": 0.005,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7828329205513,
+  "entail": 0.005,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.9216217994689941,
+  "entail": 0.005,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8071095943450928,
+  "entail": 0.005,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8520117402076721,
+  "entail": 0.017,
+  "contra": 0.996,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.723432183265686,
+  "entail": 0.02,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7030430436134338,
+  "entail": 0.031,
+  "contra": 0.989,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.929300844669342,
+  "entail": 0.992,
+  "contra": 0.13,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.9206424355506897,
+  "entail": 0.015,
+  "contra": 0.361,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7828899621963501,
+  "entail": 0.003,
+  "contra": 0.747,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7159285545349121,
+  "entail": 0.002,
+  "contra": 0.996,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.787691056728363,
+  "entail": 0.004,
+  "contra": 0.755,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7965169548988342,
+  "entail": 0.007,
+  "contra": 0.996,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8858311176300049,
+  "entail": 0.014,
+  "contra": 0.968,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.9797004461288452,
+  "entail": 0.975,
+  "contra": 0.988,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.9128332734107971,
+  "entail": 0.899,
+  "contra": 0.957,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7020793557167053,
+  "entail": 0.992,
+  "contra": 1.0,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 1.0000001192092896,
+  "entail": 0.99,
+  "contra": 0.98,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.9193923473358154,
+  "entail": 0.001,
+  "contra": 0.998,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8273621201515198,
+  "entail": 0.992,
+  "contra": 0.001,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.7799302339553833,
+  "entail": 0.998,
+  "contra": 0.002,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.9416724443435669,
+  "entail": 0.998,
+  "contra": 0.643,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.9244192838668823,
+  "entail": 0.582,
+  "contra": 0.967,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7765694856643677,
+  "entail": 0.06,
+  "contra": 0.265,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.787507951259613,
+  "entail": 0.054,
+  "contra": 0.959,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8190234303474426,
+  "entail": 0.005,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.812746524810791,
+  "entail": 0.006,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7626916170120239,
+  "entail": 0.002,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.5156978368759155,
+  "entail": 0.492,
+  "contra": 0.954,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8001893758773804,
+  "entail": 0.027,
+  "contra": 0.944,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7989341020584106,
+  "entail": 0.027,
+  "contra": 0.936,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7812832593917847,
+  "entail": 0.058,
+  "contra": 0.853,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6383516192436218,
+  "entail": 0.005,
+  "contra": 0.147,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6595897078514099,
+  "entail": 0.001,
+  "contra": 0.957,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7306779026985168,
+  "entail": 0.997,
+  "contra": 0.065,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.7433281540870667,
+  "entail": 0.968,
+  "contra": 0.679,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.8303253054618835,
+  "entail": 0.071,
+  "contra": 0.96,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8280896544456482,
+  "entail": 0.078,
+  "contra": 0.98,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8067189455032349,
+  "entail": 0.041,
+  "contra": 0.883,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8290274143218994,
+  "entail": 0.756,
+  "contra": 0.996,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.8268678784370422,
+  "entail": 0.091,
+  "contra": 0.968,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.5939997434616089,
+  "entail": 0.001,
+  "contra": 0.003,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8659366965293884,
+  "entail": 0.004,
+  "contra": 0.988,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.7750793695449829,
+  "entail": 0.001,
+  "contra": 1.0,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.8530843257904053,
+  "entail": 0.001,
+  "contra": 0.849,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.9608038067817688,
+  "entail": 0.99,
+  "contra": 1.0,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.925825297832489,
+  "entail": 0.094,
+  "contra": 0.999,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8822225332260132,
+  "entail": 0.001,
+  "contra": 1.0,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8749984502792358,
+  "entail": 0.003,
+  "contra": 0.01,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.835748016834259,
+  "entail": 0.002,
+  "contra": 0.745,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8010823130607605,
+  "entail": 0.164,
+  "contra": 0.446,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8091170191764832,
+  "entail": 0.451,
+  "contra": 0.712,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8097409605979919,
+  "entail": 0.004,
+  "contra": 0.092,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.7950342297554016,
+  "entail": 0.006,
+  "contra": 0.035,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8178726434707642,
+  "entail": 0.004,
+  "contra": 0.015,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8403093218803406,
+  "entail": 0.042,
+  "contra": 0.99,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.85289466381073,
+  "entail": 0.017,
+  "contra": 0.998,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.9629691243171692,
+  "entail": 0.993,
+  "contra": 0.981,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6776956915855408,
+  "entail": 0.02,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.6809096336364746,
+  "entail": 0.004,
+  "contra": 0.996,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.5314716696739197,
+  "entail": 0.02,
+  "contra": 0.999,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.5176172852516174,
+  "entail": 0.259,
+  "contra": 0.984,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.808631956577301,
+  "entail": 0.004,
+  "contra": 0.976,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.807503342628479,
+  "entail": 0.002,
+  "contra": 0.978,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.4914376139640808,
+  "entail": 0.098,
+  "contra": 0.992,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.48946452140808105,
+  "entail": 0.065,
+  "contra": 0.994,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6267185807228088,
+  "entail": 0.003,
+  "contra": 0.03,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6223646402359009,
+  "entail": 0.003,
+  "contra": 0.013,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6453444957733154,
+  "entail": 0.002,
+  "contra": 0.007,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.6220627427101135,
+  "entail": 0.001,
+  "contra": 0.008,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.6068410873413086,
+  "entail": 0.004,
+  "contra": 0.018,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.6431404948234558,
+  "entail": 0.004,
+  "contra": 0.008,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6637661457061768,
+  "entail": 0.006,
+  "contra": 0.019,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6833040118217468,
+  "entail": 0.002,
+  "contra": 0.009,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.680671751499176,
+  "entail": 0.002,
+  "contra": 0.014,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.6082172989845276,
+  "entail": 0.096,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6246991157531738,
+  "entail": 0.099,
+  "contra": 0.999,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.6319268941879272,
+  "entail": 0.009,
+  "contra": 0.026,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.646376371383667,
+  "entail": 0.007,
+  "contra": 0.085,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.5963246822357178,
+  "entail": 0.015,
+  "contra": 0.776,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": true
+ },
+ {
+  "similarity": 0.6534642577171326,
+  "entail": 0.094,
+  "contra": 0.993,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6471897959709167,
+  "entail": 0.078,
+  "contra": 0.998,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6032460927963257,
+  "entail": 0.001,
+  "contra": 0.998,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6502377390861511,
+  "entail": 0.769,
+  "contra": 0.986,
+  "has_numbers": true,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6298297643661499,
+  "entail": 0.007,
+  "contra": 0.996,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.6290679574012756,
+  "entail": 0.001,
+  "contra": 0.998,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8216919302940369,
+  "entail": 0.003,
+  "contra": 0.985,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8171340227127075,
+  "entail": 0.008,
+  "contra": 0.948,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.8485528826713562,
+  "entail": 0.07,
+  "contra": 0.993,
+  "has_numbers": true,
+  "numbers_ok": false,
+  "grounded": false
+ },
+ {
+  "similarity": 0.5352975130081177,
+  "entail": 0.046,
+  "contra": 0.629,
+  "has_numbers": false,
+  "numbers_ok": true,
+  "grounded": false
+ }
+]

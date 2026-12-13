@@ -1,0 +1,106 @@
+Device: cpu
+train 768, dev 192, real validation 45, real test 60
+{'dev_f1': 1.0, 'val_f1': 0.7764900404606286, 'test_f1': 0.7248586301164662, 'train_s': 0.059745073318481445, 'latency_ms': 0.03192822138468424, 'params_m': 0}
+Compact vocabulary size: 370 (instead of 30522 )
+heads=1 layers=1  real-val F1 0.615 +- 0.149  dev F1 0.995  best epochs [37, 15, 38]
+heads=2 layers=1  real-val F1 0.599 +- 0.145  dev F1 0.998  best epochs [40, 40, 40]
+heads=4 layers=1  real-val F1 0.602 +- 0.051  dev F1 0.993  best epochs [40, 40, 40]
+heads=8 layers=1  real-val F1 0.531 +- 0.054  dev F1 0.998  best epochs [40, 40, 39]
+heads=1 layers=2  real-val F1 0.520 +- 0.058  dev F1 0.997  best epochs [12, 25, 30]
+heads=2 layers=2  real-val F1 0.524 +- 0.064  dev F1 0.998  best epochs [40, 26, 28]
+heads=4 layers=2  real-val F1 0.529 +- 0.091  dev F1 0.997  best epochs [40, 25, 22]
+heads=8 layers=2  real-val F1 0.484 +- 0.108  dev F1 0.997  best epochs [40, 22, 37]
+heads=1 layers=4  real-val F1 0.534 +- 0.099  dev F1 0.984  best epochs [37, 5, 40]
+heads=2 layers=4  real-val F1 0.494 +- 0.023  dev F1 0.988  best epochs [40, 6, 28]
+heads=4 layers=4  real-val F1 0.492 +- 0.060  dev F1 0.995  best epochs [40, 5, 7]
+heads=8 layers=4  real-val F1 0.503 +- 0.054  dev F1 0.995  best epochs [40, 21, 16]
+saved plot: 04_scratch_heads_layers_sweep.png
+Best scratch config (heads, layers): (1, 1)
+saved plot: 04_scratch_loss_curve.png
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 1: train 1.689 dev 1.471 real-val F1 0.399
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 2: train 1.157 dev 0.759 real-val F1 0.739
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 3: train 0.526 dev 0.265 real-val F1 0.831
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 4: train 0.205 dev 0.118 real-val F1 0.811
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 5: train 0.110 dev 0.070 real-val F1 0.811
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 6: train 0.072 dev 0.048 real-val F1 0.811
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 7: train 0.053 dev 0.036 real-val F1 0.811
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 8: train 0.040 dev 0.028 real-val F1 0.811
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 9: train 0.032 dev 0.022 real-val F1 0.811
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 10: train 0.027 dev 0.018 real-val F1 0.811
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 1: train 1.344 dev 0.544 real-val F1 0.682
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 2: train 0.232 dev 0.059 real-val F1 0.831
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 3: train 0.047 dev 0.025 real-val F1 0.801
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 4: train 0.024 dev 0.015 real-val F1 0.801
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 5: train 0.016 dev 0.010 real-val F1 0.801
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 6: train 0.011 dev 0.007 real-val F1 0.798
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 7: train 0.009 dev 0.005 real-val F1 0.801
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 8: train 0.007 dev 0.004 real-val F1 0.798
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 9: train 0.005 dev 0.003 real-val F1 0.798
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 10: train 0.004 dev 0.003 real-val F1 0.798
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 1: train 1.079 dev 0.187 real-val F1 0.831
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 2: train 0.077 dev 0.022 real-val F1 0.801
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 3: train 0.020 dev 0.011 real-val F1 0.801
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 4: train 0.011 dev 0.007 real-val F1 0.801
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 5: train 0.007 dev 0.004 real-val F1 0.801
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 6: train 0.005 dev 0.003 real-val F1 0.801
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 7: train 0.004 dev 0.002 real-val F1 0.801
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 8: train 0.003 dev 0.002 real-val F1 0.801
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 9: train 0.002 dev 0.001 real-val F1 0.801
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 10: train 0.002 dev 0.001 real-val F1 0.801
+Best learning rate: 1e-05
+saved plot: 04_distilbert_lr_sweep.png
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 1: train 1.689 dev 1.471 real-val F1 0.399
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 2: train 1.157 dev 0.759 real-val F1 0.739
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 3: train 0.526 dev 0.265 real-val F1 0.831
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 4: train 0.205 dev 0.118 real-val F1 0.811
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 5: train 0.110 dev 0.070 real-val F1 0.811
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 6: train 0.072 dev 0.048 real-val F1 0.811
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 7: train 0.053 dev 0.036 real-val F1 0.811
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 8: train 0.040 dev 0.028 real-val F1 0.811
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 9: train 0.032 dev 0.022 real-val F1 0.811
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 10: train 0.027 dev 0.018 real-val F1 0.811
+DistilBERT {'dev_f1': 1.0, 'val_f1': 0.8111111111111112, 'test_f1': 0.7894326144326144, 'train_s': 566.9046592712402, 'latency_ms': 15.56096076965332, 'params_m': 66.958086, 'best_epoch': 10}
+   google-bert/bert-base-uncased lr=1e-05 epoch 1: train 1.676 dev 1.457 real-val F1 0.351
+   google-bert/bert-base-uncased lr=1e-05 epoch 2: train 1.271 dev 0.952 real-val F1 0.627
+   google-bert/bert-base-uncased lr=1e-05 epoch 3: train 0.781 dev 0.472 real-val F1 0.708
+   google-bert/bert-base-uncased lr=1e-05 epoch 4: train 0.408 dev 0.226 real-val F1 0.716
+   google-bert/bert-base-uncased lr=1e-05 epoch 5: train 0.213 dev 0.126 real-val F1 0.665
+   google-bert/bert-base-uncased lr=1e-05 epoch 6: train 0.129 dev 0.082 real-val F1 0.756
+   google-bert/bert-base-uncased lr=1e-05 epoch 7: train 0.088 dev 0.057 real-val F1 0.715
+   google-bert/bert-base-uncased lr=1e-05 epoch 8: train 0.064 dev 0.043 real-val F1 0.676
+   google-bert/bert-base-uncased lr=1e-05 epoch 9: train 0.050 dev 0.033 real-val F1 0.756
+   google-bert/bert-base-uncased lr=1e-05 epoch 10: train 0.039 dev 0.027 real-val F1 0.676
+BERT-base {'dev_f1': 1.0, 'val_f1': 0.6759920634920635, 'test_f1': 0.7921819700767069, 'train_s': 1082.9744493961334, 'latency_ms': 33.298214276631676, 'params_m': 109.486854, 'best_epoch': 10}
+   ProsusAI/finbert lr=1e-05 epoch 1: train 1.483 dev 1.178 real-val F1 0.597
+   ProsusAI/finbert lr=1e-05 epoch 2: train 0.965 dev 0.731 real-val F1 0.685
+   ProsusAI/finbert lr=1e-05 epoch 3: train 0.603 dev 0.422 real-val F1 0.727
+   ProsusAI/finbert lr=1e-05 epoch 4: train 0.357 dev 0.228 real-val F1 0.732
+   ProsusAI/finbert lr=1e-05 epoch 5: train 0.207 dev 0.126 real-val F1 0.792
+   ProsusAI/finbert lr=1e-05 epoch 6: train 0.127 dev 0.076 real-val F1 0.791
+   ProsusAI/finbert lr=1e-05 epoch 7: train 0.083 dev 0.053 real-val F1 0.792
+   ProsusAI/finbert lr=1e-05 epoch 8: train 0.060 dev 0.038 real-val F1 0.791
+   ProsusAI/finbert lr=1e-05 epoch 9: train 0.046 dev 0.030 real-val F1 0.791
+   ProsusAI/finbert lr=1e-05 epoch 10: train 0.036 dev 0.024 real-val F1 0.791
+FinBERT {'dev_f1': 1.0, 'val_f1': 0.7910714285714285, 'test_f1': 0.7750487329434699, 'train_s': 1035.438351392746, 'latency_ms': 28.707003593444824, 'params_m': 109.486854, 'best_epoch': 10}
+saved plot: 04_finetune_loss_curves.png
+saved plot: 04_model_comparison.png
+Within 2 points of the best: ['DistilBERT'] -> chosen (fastest): DistilBERT
+TF-IDF + LR                         dev 1.000 | val 0.776 | test 0.725 | 0.0 ms | 0.0M params
+Scratch transformer (h=1, L=1)      dev 1.000 | val 0.652 | test 0.634 | 0.2 ms | 0.2M params
+DistilBERT                          dev 1.000 | val 0.811 | test 0.789 | 15.6 ms | 67.0M params
+BERT-base                           dev 1.000 | val 0.676 | test 0.792 | 33.3 ms | 109.5M params
+FinBERT                             dev 1.000 | val 0.791 | test 0.775 | 28.7 ms | 109.5M params
+               precision    recall  f1-score   support
+
+        exact       0.85      1.00      0.92        17
+     semantic       1.00      0.38      0.55         8
+     temporal       1.00      1.00      1.00        10
+ relationship       0.92      0.92      0.92        12
+   multi_step       0.45      0.71      0.56         7
+contradiction       1.00      0.67      0.80         6
+
+     accuracy                           0.83        60
+    macro avg       0.87      0.78      0.79        60
+ weighted avg       0.88      0.83      0.83        60
+
+saved plot: 04_intent_confusion_test.png

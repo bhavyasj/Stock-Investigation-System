@@ -1,0 +1,30 @@
+# secrets - never commit tokens or personal settings
+.env
+*.env
+accesstoken*.txt
+*token*.txt
+hf_token*
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Raw SEC files are NOT committed (118 MB, 214 files): notebook 01 downloads them again.
+# The processed store (store.sqlite, ~45 MB) and the embedding caches ARE committed,
+# so the app runs immediately after cloning.
+data/raw/*
+!data/raw/manifest.json
+# both embedding caches are small (~17 MB each) and committed
+data/uploads/
+
+# trained transformer weights (re-create with notebook 04)
+models/intent_classifier/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

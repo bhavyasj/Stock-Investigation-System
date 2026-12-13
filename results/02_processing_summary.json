@@ -1,0 +1,11 @@
+{
+ "documents": 217,
+ "chunks": 12816,
+ "near_duplicate_chunks": 1523,
+ "entities": 128324,
+ "relations": 1690,
+ "facts": 1833,
+ "restated_concept_periods": 14,
+ "build_seconds": 220.9,
+ "incremental_seconds": 1.37
+}

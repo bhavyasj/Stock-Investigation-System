@@ -1,0 +1,26 @@
+{
+ "alpha": {
+  "exact": 0.9,
+  "temporal": 0.9,
+  "relationship": 0.9,
+  "semantic": 0.0,
+  "multi_step": 0.0,
+  "contradiction": 0.0
+ },
+ "merge": {
+  "exact": "structured_first",
+  "temporal": "structured_first",
+  "relationship": "structured_first",
+  "semantic": "rerank_all",
+  "multi_step": "rerank_all",
+  "contradiction": "rerank_all"
+ },
+ "rerank": true,
+ "embedding": "bge-small",
+ "k1": 2.0,
+ "b": 1.0,
+ "stem": false,
+ "verifier_threshold": 0.9,
+ "verifier_sim_threshold": 0.7,
+ "verifier_veto_threshold": 0.3
+}

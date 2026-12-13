@@ -1,0 +1,196 @@
+Device: cpu
+train 768, dev 192, real validation 37, real test 60
+{'dev_f1': 1.0, 'val_f1': 0.8482467532467531, 'test_f1': 0.7248586301164662, 'train_s': 0.051610469818115234, 'latency_ms': 0.027231375376383465, 'params_m': 0}
+Compact vocabulary size: 370 (instead of 30522 )
+heads=1 layers=1  real-val F1 0.704 +- 0.098  dev F1 0.995  best epochs [37, 15, 38]
+heads=2 layers=1  real-val F1 0.692 +- 0.105  dev F1 0.998  best epochs [40, 40, 40]
+heads=4 layers=1  real-val F1 0.728 +- 0.075  dev F1 0.993  best epochs [40, 40, 40]
+heads=8 layers=1  real-val F1 0.609 +- 0.046  dev F1 0.998  best epochs [40, 40, 39]
+heads=1 layers=2  real-val F1 0.694 +- 0.051  dev F1 0.997  best epochs [12, 25, 30]
+heads=2 layers=2  real-val F1 0.692 +- 0.079  dev F1 0.998  best epochs [40, 26, 28]
+heads=4 layers=2  real-val F1 0.683 +- 0.084  dev F1 0.997  best epochs [40, 25, 22]
+heads=8 layers=2  real-val F1 0.653 +- 0.112  dev F1 0.997  best epochs [40, 22, 37]
+heads=1 layers=4  real-val F1 0.653 +- 0.107  dev F1 0.984  best epochs [37, 5, 40]
+heads=2 layers=4  real-val F1 0.647 +- 0.039  dev F1 0.988  best epochs [40, 6, 28]
+heads=4 layers=4  real-val F1 0.662 +- 0.069  dev F1 0.995  best epochs [40, 5, 7]
+heads=8 layers=4  real-val F1 0.586 +- 0.023  dev F1 0.995  best epochs [40, 21, 16]
+saved plot: 04_scratch_heads_layers_sweep.png
+Best scratch config (heads, layers): (4, 1)
+saved plot: 04_scratch_loss_curve.png
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 1: train 1.689 dev 1.471
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 2: train 1.157 dev 0.759
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 3: train 0.526 dev 0.265
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 4: train 0.205 dev 0.118
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 5: train 0.110 dev 0.070
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 6: train 0.072 dev 0.048
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 7: train 0.053 dev 0.036
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 8: train 0.040 dev 0.028
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 9: train 0.032 dev 0.022
+   distilbert/distilbert-base-uncased lr=1e-05 epoch 10: train 0.027 dev 0.018
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 1: train 1.344 dev 0.544
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 2: train 0.232 dev 0.059
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 3: train 0.047 dev 0.025
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 4: train 0.024 dev 0.015
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 5: train 0.016 dev 0.010
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 6: train 0.011 dev 0.007
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 7: train 0.009 dev 0.005
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 8: train 0.007 dev 0.004
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 9: train 0.005 dev 0.003
+   distilbert/distilbert-base-uncased lr=3e-05 epoch 10: train 0.004 dev 0.003
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 1: train 1.079 dev 0.187
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 2: train 0.077 dev 0.022
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 3: train 0.020 dev 0.011
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 4: train 0.011 dev 0.007
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 5: train 0.007 dev 0.004
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 6: train 0.005 dev 0.003
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 7: train 0.004 dev 0.002
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 8: train 0.003 dev 0.002
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 9: train 0.002 dev 0.001
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 10: train 0.002 dev 0.001
+Best learning rate: 5e-05
+saved plot: 04_distilbert_lr_sweep.png
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+pre_classifier.weight   | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.bias         | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 1: train 1.079 dev 0.187
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 2: train 0.077 dev 0.022
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 3: train 0.020 dev 0.011
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 4: train 0.011 dev 0.007
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 5: train 0.007 dev 0.004
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 6: train 0.005 dev 0.003
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 7: train 0.004 dev 0.002
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 8: train 0.003 dev 0.002
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 9: train 0.002 dev 0.001
+   distilbert/distilbert-base-uncased lr=5e-05 epoch 10: train 0.002 dev 0.001
+DistilBERT {'dev_f1': 1.0, 'val_f1': 0.8796638655462183, 'test_f1': 0.7920447803742997, 'train_s': 563.5847234725952, 'latency_ms': 16.616257031758625, 'params_m': 66.958086, 'best_epoch': 10}
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: google-bert/bert-base-uncased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+   google-bert/bert-base-uncased lr=5e-05 epoch 1: train 1.185 dev 0.328
+   google-bert/bert-base-uncased lr=5e-05 epoch 2: train 0.145 dev 0.033
+   google-bert/bert-base-uncased lr=5e-05 epoch 3: train 0.027 dev 0.014
+   google-bert/bert-base-uncased lr=5e-05 epoch 4: train 0.014 dev 0.009
+   google-bert/bert-base-uncased lr=5e-05 epoch 5: train 0.010 dev 0.006
+   google-bert/bert-base-uncased lr=5e-05 epoch 6: train 0.007 dev 0.005
+   google-bert/bert-base-uncased lr=5e-05 epoch 7: train 0.006 dev 0.004
+   google-bert/bert-base-uncased lr=5e-05 epoch 8: train 0.005 dev 0.003
+   google-bert/bert-base-uncased lr=5e-05 epoch 9: train 0.004 dev 0.003
+   google-bert/bert-base-uncased lr=5e-05 epoch 10: train 0.003 dev 0.002
+BERT-base {'dev_f1': 1.0, 'val_f1': 0.8463305322128851, 'test_f1': 0.8257702001074217, 'train_s': 1086.5142967700958, 'latency_ms': 30.890365441640217, 'params_m': 109.486854, 'best_epoch': 10}
+[transformers] You passed `num_labels=6` which is incompatible to the `id2label` map of length `3`.
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: ProsusAI/finbert
+Key               | Status   |                                                                                       
+------------------+----------+---------------------------------------------------------------------------------------
+classifier.weight | MISMATCH | Reinit due to size mismatch - ckpt: torch.Size([3, 768]) vs model:torch.Size([6, 768])
+classifier.bias   | MISMATCH | Reinit due to size mismatch - ckpt: torch.Size([3]) vs model:torch.Size([6])          
+
+Notes:
+- MISMATCH:	ckpt weights were loaded, but they did not match the original empty weight shapes.
+   ProsusAI/finbert lr=5e-05 epoch 1: train 0.985 dev 0.266
+   ProsusAI/finbert lr=5e-05 epoch 2: train 0.116 dev 0.031
+   ProsusAI/finbert lr=5e-05 epoch 3: train 0.027 dev 0.014
+   ProsusAI/finbert lr=5e-05 epoch 4: train 0.015 dev 0.009
+   ProsusAI/finbert lr=5e-05 epoch 5: train 0.010 dev 0.006
+   ProsusAI/finbert lr=5e-05 epoch 6: train 0.007 dev 0.005
+   ProsusAI/finbert lr=5e-05 epoch 7: train 0.006 dev 0.004
+   ProsusAI/finbert lr=5e-05 epoch 8: train 0.005 dev 0.003
+   ProsusAI/finbert lr=5e-05 epoch 9: train 0.004 dev 0.003
+   ProsusAI/finbert lr=5e-05 epoch 10: train 0.003 dev 0.002
+FinBERT {'dev_f1': 1.0, 'val_f1': 0.8299019607843137, 'test_f1': 0.8331276910224279, 'train_s': 1070.3398849964142, 'latency_ms': 31.333641211191818, 'params_m': 109.486854, 'best_epoch': 10}
+saved plot: 04_finetune_loss_curves.png
+saved plot: 04_model_comparison.png
+Within 2 points of the best: ['DistilBERT'] -> chosen (fastest): DistilBERT
+TF-IDF + LR                         dev 1.000 | val 0.848 | test 0.725 | 0.0 ms | 0.0M params
+Scratch transformer (h=4, L=1)      dev 0.995 | val 0.714 | test 0.522 | 0.2 ms | 0.2M params
+DistilBERT                          dev 1.000 | val 0.880 | test 0.792 | 16.6 ms | 67.0M params
+BERT-base                           dev 1.000 | val 0.846 | test 0.826 | 30.9 ms | 109.5M params
+FinBERT                             dev 1.000 | val 0.830 | test 0.833 | 31.3 ms | 109.5M params
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 11.06it/s]
+               precision    recall  f1-score   support
+
+        exact       0.81      1.00      0.89        17
+     semantic       1.00      0.38      0.55         8
+     temporal       1.00      1.00      1.00        10
+ relationship       1.00      0.92      0.96        12
+   multi_step       0.45      0.71      0.56         7
+contradiction       1.00      0.67      0.80         6
+
+     accuracy                           0.83        60
+    macro avg       0.88      0.78      0.79        60
+ weighted avg       0.88      0.83      0.83        60
+
+saved plot: 04_intent_confusion_test.png

@@ -1,0 +1,1 @@
+{"type": "DistilBERT", "labels": ["exact", "semantic", "temporal", "relationship", "multi_step", "contradiction"]}

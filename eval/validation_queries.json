@@ -1,0 +1,2463 @@
+[
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "4,705(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "^XBRL data",
+     "4\\.71\\ billion"
+    ]
+   }
+  ],
+  "id": "V001",
+  "query": "How much research and development expense did NVIDIA report for the third quarter of fiscal year 2026?",
+  "category": "exact",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "NVIDIA reported research and development expense of $4.71 billion for Q3 of fiscal 2026 (period 2025-07-28 to 2025-10-26; 10-Q filed 2026-12-09).",
+  "key_facts": [
+   4705000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_10Q_2025-08-27_0001045810-25-000209__0036",
+   "NVDA_10Q_2025-11-19_0001045810-25-000230__0006",
+   "NVDA_10Q_2025-11-19_0001045810-25-000230__0086",
+   "NVDA_10Q_2025-11-19_0001045810-25-000230__0087",
+   "NVDA_10Q_2026-12-09_0001045810-26-000101__0006",
+   "NVDA_10Q_2026-12-09_0001045810-26-000101__0119",
+   "NVDA_8K_2025-11-19_0001045810-25-000228__0014",
+   "NVDA_8K_2026-11-17_0001045810-26-000088__0016",
+   "NVDA_XBRL__00210"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000228/q3fy26pr.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "MU",
+    "all": [
+     "7,646(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "7\\.65\\ billion"
+    ]
+   }
+  ],
+  "id": "V002",
+  "query": "How much gross profit did Micron report for the first quarter of fiscal year 2026?",
+  "category": "exact",
+  "tickers": [
+   "MU"
+  ],
+  "reference_answer": "Micron reported gross profit of $7.65 billion for Q1 of fiscal 2026 (period 2025-08-29 to 2025-11-27; 10-Q filed 2025-12-18).",
+  "key_facts": [
+   7646000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "MU_10Q_2025-12-18_0000723125-25-000046__0009",
+   "MU_10Q_2025-12-18_0000723125-25-000046__0059",
+   "MU_10Q_2025-12-18_0000723125-25-000046__0068",
+   "MU_10Q_2026-03-19_0000723125-26-000006__0072",
+   "MU_8K_2025-12-17_0000723125-25-000044__0001",
+   "MU_8K_2025-12-17_0000723125-25-000044__0007",
+   "MU_8K_2025-12-17_0000723125-25-000044__0011",
+   "MU_8K_2026-03-18_0000723125-26-000004__0001",
+   "MU_8K_2026-03-18_0000723125-26-000004__0007",
+   "MU_8K_2026-03-18_0000723125-26-000004__0012",
+   "MU_XBRL__00191"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000046/mu-20251127.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000006/mu-20260226.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000044/a2026q1ex991-pressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000004/a2026q2ex991-pressrelease.htm",
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "MU",
+    "all": [
+     "832(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "0\\.83\\ billion"
+    ]
+   }
+  ],
+  "id": "V003",
+  "query": "How much research and development expense did Micron report for the second quarter of fiscal year 2024?",
+  "category": "exact",
+  "tickers": [
+   "MU"
+  ],
+  "reference_answer": "Micron reported research and development expense of $832 million for Q2 of fiscal 2024 (period 2023-12-01 to 2024-02-29; 10-Q filed 2025-03-21).",
+  "key_facts": [
+   832000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "MU_10K_2023-10-06_0000723125-23-000054__0161",
+   "MU_10K_2023-10-06_0000723125-23-000054__0225",
+   "MU_10K_2023-10-06_0000723125-23-000054__0287",
+   "MU_10K_2023-10-06_0000723125-23-000054__0288",
+   "MU_10K_2024-10-04_0000723125-24-000027__0175",
+   "MU_10K_2024-10-04_0000723125-24-000027__0176",
+   "MU_10K_2024-10-04_0000723125-24-000027__0295",
+   "MU_10K_2025-10-03_0000723125-25-000028__0186",
+   "MU_10K_2026-10-09_0000723125-26-000023__0262",
+   "MU_10Q_2023-03-29_0000723125-23-000022__0012",
+   "MU_10Q_2023-03-29_0000723125-23-000022__0013",
+   "MU_10Q_2023-06-29_0000723125-23-000041__0011",
+   "MU_10Q_2023-06-29_0000723125-23-000041__0073",
+   "MU_10Q_2023-06-29_0000723125-23-000041__0074",
+   "MU_10Q_2023-06-29_0000723125-23-000041__0091",
+   "MU_10Q_2023-06-29_0000723125-23-000041__0102",
+   "MU_10Q_2023-06-29_0000723125-23-000041__0103",
+   "MU_10Q_2024-03-21_0000723125-24-000007__0009",
+   "MU_10Q_2024-03-21_0000723125-24-000007__0076",
+   "MU_10Q_2024-06-27_0000723125-24-000019__0009",
+   "MU_10Q_2024-06-27_0000723125-24-000019__0076",
+   "MU_10Q_2025-03-21_0000723125-25-000009__0010",
+   "MU_10Q_2025-03-21_0000723125-25-000009__0078",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0010",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0083",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0084",
+   "MU_10Q_2025-12-18_0000723125-25-000046__0020",
+   "MU_10Q_2026-03-19_0000723125-26-000006__0066",
+   "MU_10Q_2026-06-25_0000723125-26-000015__0025",
+   "MU_8K_2023-03-28_0000723125-23-000018__0009",
+   "MU_8K_2023-06-28_0000723125-23-000038__0007",
+   "MU_8K_2023-06-28_0000723125-23-000038__0009",
+   "MU_8K_2023-09-27_0000723125-23-000051__0002",
+   "MU_8K_2023-09-27_0000723125-23-000051__0003",
+   "MU_8K_2023-09-27_0000723125-23-000051__0015",
+   "MU_8K_2024-03-20_0000723125-24-000004__0006",
+   "MU_8K_2024-06-26_0000723125-24-000016__0001",
+   "MU_8K_2024-06-26_0000723125-24-000016__0006",
+   "MU_8K_2024-06-26_0000723125-24-000016__0013",
+   "MU_8K_2024-09-25_0000723125-24-000023__0001",
+   "MU_8K_2024-09-25_0000723125-24-000023__0002",
+   "MU_8K_2024-09-25_0000723125-24-000023__0007",
+   "MU_8K_2024-09-25_0000723125-24-000023__0014",
+   "MU_8K_2025-03-20_0000723125-25-000006__0006",
+   "MU_8K_2025-06-25_0000723125-25-000019__0001",
+   "MU_8K_2025-06-25_0000723125-25-000019__0006",
+   "MU_8K_2025-06-25_0000723125-25-000019__0011",
+   "MU_XBRL__00126"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312523000054/mu-20230831.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312524000027/mu-20240829.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312523000022/mu-20230302.htm"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "MU",
+    "all": [
+     "1,885(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "1\\.89\\ billion"
+    ]
+   }
+  ],
+  "id": "V004",
+  "query": "What was Micron's net income in Q3 of fiscal 2025?",
+  "category": "exact",
+  "tickers": [
+   "MU"
+  ],
+  "reference_answer": "Micron reported net income of $1.89 billion for Q3 of fiscal 2025 (period 2025-02-28 to 2025-05-29; 10-Q filed 2026-06-25).",
+  "key_facts": [
+   1885000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "MU_10K_2026-10-09_0000723125-26-000023__0266",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0011",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0012",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0016",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0017",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0068",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0085",
+   "MU_10Q_2026-06-25_0000723125-26-000015__0011",
+   "MU_10Q_2026-06-25_0000723125-26-000015__0015",
+   "MU_10Q_2026-06-25_0000723125-26-000015__0016",
+   "MU_10Q_2026-06-25_0000723125-26-000015__0060",
+   "MU_10Q_2026-06-25_0000723125-26-000015__0076",
+   "MU_8K_2025-06-25_0000723125-25-000019__0001",
+   "MU_8K_2025-06-25_0000723125-25-000019__0002",
+   "MU_8K_2025-06-25_0000723125-25-000019__0007",
+   "MU_8K_2025-06-25_0000723125-25-000019__0012",
+   "MU_8K_2025-09-23_0000723125-25-000024__0002",
+   "MU_8K_2025-09-23_0000723125-25-000024__0009",
+   "MU_8K_2025-09-23_0000723125-25-000024__0015",
+   "MU_8K_2026-06-24_0000723125-26-000013__0001",
+   "MU_8K_2026-06-24_0000723125-26-000013__0002",
+   "MU_8K_2026-06-24_0000723125-26-000013__0009",
+   "MU_8K_2026-06-24_0000723125-26-000013__0014",
+   "MU_XBRL__00173"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000021/mu-20250529.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000019/a2025q3ex991-pressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000024/a2025q4ex991-pressrelease.htm"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "INTC",
+    "all": [
+     "\\-16,639(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "INTC",
+    "all": [
+     "^XBRL data",
+     "\\-16\\.64\\ billion"
+    ]
+   }
+  ],
+  "id": "V005",
+  "query": "What was Intel's net income in Q3 of fiscal 2024?",
+  "category": "exact",
+  "tickers": [
+   "INTC"
+  ],
+  "reference_answer": "Intel reported net income of -$16.64 billion for Q3 of fiscal 2024 (period 2024-06-30 to 2024-09-28; 10-Q filed 2025-11-06).",
+  "key_facts": [
+   -16639000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "INTC_XBRL__00132"
+  ],
+  "sources": [
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "MU",
+    "all": [
+     "1,832(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "1\\.83\\ billion"
+    ]
+   }
+  ],
+  "id": "V006",
+  "query": "How much gross profit did Micron report for the third quarter of fiscal year 2024?",
+  "category": "exact",
+  "tickers": [
+   "MU"
+  ],
+  "reference_answer": "Micron reported gross profit of $1.83 billion for Q3 of fiscal 2024 (period 2024-03-01 to 2024-05-30; 10-Q filed 2025-06-26).",
+  "key_facts": [
+   1832000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "MU_10Q_2024-06-27_0000723125-24-000019__0009",
+   "MU_10Q_2024-06-27_0000723125-24-000019__0076",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0010",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0083",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0084",
+   "MU_8K_2024-06-26_0000723125-24-000016__0001",
+   "MU_8K_2024-06-26_0000723125-24-000016__0006",
+   "MU_8K_2024-06-26_0000723125-24-000016__0013",
+   "MU_8K_2024-09-25_0000723125-24-000023__0001",
+   "MU_8K_2024-09-25_0000723125-24-000023__0002",
+   "MU_8K_2024-09-25_0000723125-24-000023__0007",
+   "MU_8K_2024-09-25_0000723125-24-000023__0014",
+   "MU_8K_2025-06-25_0000723125-25-000019__0001",
+   "MU_8K_2025-06-25_0000723125-25-000019__0006",
+   "MU_8K_2025-06-25_0000723125-25-000019__0011",
+   "MU_XBRL__00131"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312524000019/mu-20240530.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000021/mu-20250529.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312524000016/a2024q3ex991-pressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312524000023/a2024q4ex991-pressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000019/a2025q3ex991-pressrelease.htm"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "MU",
+    "all": [
+     "3,348(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "3\\.35\\ billion"
+    ]
+   }
+  ],
+  "id": "V007",
+  "query": "How much gross profit did Micron report for the first quarter of fiscal year 2025?",
+  "category": "exact",
+  "tickers": [
+   "MU"
+  ],
+  "reference_answer": "Micron reported gross profit of $3.35 billion for Q1 of fiscal 2025 (period 2024-08-30 to 2024-11-28; 10-Q filed 2025-12-18).",
+  "key_facts": [
+   3348000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "MU_10Q_2024-12-19_0000723125-24-000047__0009",
+   "MU_10Q_2024-12-19_0000723125-24-000047__0065",
+   "MU_10Q_2025-03-21_0000723125-25-000009__0077",
+   "MU_10Q_2025-03-21_0000723125-25-000009__0078",
+   "MU_10Q_2025-12-18_0000723125-25-000046__0009",
+   "MU_10Q_2025-12-18_0000723125-25-000046__0060",
+   "MU_10Q_2025-12-18_0000723125-25-000046__0068",
+   "MU_8K_2024-12-18_0000723125-24-000046__0001",
+   "MU_8K_2024-12-18_0000723125-24-000046__0006",
+   "MU_8K_2024-12-18_0000723125-24-000046__0010",
+   "MU_8K_2025-03-20_0000723125-25-000006__0001",
+   "MU_8K_2025-03-20_0000723125-25-000006__0006",
+   "MU_8K_2025-03-20_0000723125-25-000006__0011",
+   "MU_8K_2025-12-17_0000723125-25-000044__0001",
+   "MU_8K_2025-12-17_0000723125-25-000044__0007",
+   "MU_8K_2025-12-17_0000723125-25-000044__0011",
+   "MU_XBRL__00151"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312524000047/mu-20241128.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000009/mu-20250227.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000046/mu-20251127.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312524000046/a2025q1ex991-pressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000006/a2025q2ex991-pressrelease.htm"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "INTC",
+    "all": [
+     "3,368(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "INTC",
+    "all": [
+     "^XBRL data",
+     "3\\.37\\ billion"
+    ]
+   }
+  ],
+  "id": "V008",
+  "query": "How much research and development expense did Intel report for the second quarter of fiscal year 2026?",
+  "category": "exact",
+  "tickers": [
+   "INTC"
+  ],
+  "reference_answer": "Intel reported research and development expense of $3.37 billion for Q2 of fiscal 2026 (period 2026-03-29 to 2026-06-27; 10-Q filed 2026-07-24).",
+  "key_facts": [
+   3368000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "INTC_10Q_2026-07-24_0000050863-26-000157__0011",
+   "INTC_10Q_2026-07-24_0000050863-26-000157__0129",
+   "INTC_10Q_2026-10-30_0000050863-26-000191__0014",
+   "INTC_8K_2026-07-23_0000050863-26-000155__0013",
+   "INTC_8K_2026-07-23_0000050863-26-000155__0014",
+   "INTC_XBRL__00203"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000155/q226earningsrelease.htm",
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "3,989(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "^XBRL data",
+     "3\\.99\\ billion"
+    ]
+   }
+  ],
+  "id": "V009",
+  "query": "What was NVIDIA's research and development expense in Q1 of fiscal 2026?",
+  "category": "exact",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "NVIDIA reported research and development expense of $3.99 billion for Q1 of fiscal 2026 (period 2025-01-27 to 2025-04-27; 10-Q filed 2026-05-20).",
+  "key_facts": [
+   3989000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_10Q_2025-05-28_0001045810-25-000116__0006",
+   "NVDA_10Q_2025-05-28_0001045810-25-000116__0079",
+   "NVDA_10Q_2026-05-20_0001045810-26-000052__0005",
+   "NVDA_10Q_2026-05-20_0001045810-26-000052__0074",
+   "NVDA_8K_2025-05-28_0001045810-25-000115__0014",
+   "NVDA_8K_2026-05-20_0001045810-26-000051__0013",
+   "NVDA_XBRL__00190"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000115/q1fy26pr.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000051/q1fy27pr.htm",
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "INTC",
+    "all": [
+     "12,859(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "INTC",
+    "all": [
+     "^XBRL data",
+     "12\\.86\\ billion"
+    ]
+   }
+  ],
+  "id": "V010",
+  "query": "How much total revenue did Intel report for the second quarter of fiscal year 2025?",
+  "category": "exact",
+  "tickers": [
+   "INTC"
+  ],
+  "reference_answer": "Intel reported total revenue of $12.86 billion for Q2 of fiscal 2025 (period 2025-03-30 to 2025-06-28; 10-Q filed 2026-07-24).",
+  "key_facts": [
+   12859000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "INTC_10Q_2025-07-24_0000050863-25-000109__0012",
+   "INTC_10Q_2025-07-24_0000050863-25-000109__0035",
+   "INTC_10Q_2025-07-24_0000050863-25-000109__0117",
+   "INTC_10Q_2026-07-24_0000050863-26-000157__0011",
+   "INTC_10Q_2026-07-24_0000050863-26-000157__0033",
+   "INTC_10Q_2026-07-24_0000050863-26-000157__0034",
+   "INTC_10Q_2026-07-24_0000050863-26-000157__0129",
+   "INTC_8K_2025-07-24_0000050863-25-000107__0015",
+   "INTC_8K_2025-07-24_0000050863-25-000107__0021",
+   "INTC_8K_2026-07-23_0000050863-26-000155__0013",
+   "INTC_8K_2026-07-23_0000050863-26-000155__0014",
+   "INTC_8K_2026-07-23_0000050863-26-000155__0020",
+   "INTC_8K_2026-07-23_0000050863-26-000155__0021",
+   "INTC_XBRL__00156"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086325000109/intc-20250628.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086325000107/q225_earningsrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000155/q226earningsrelease.htm",
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "MU",
+    "all": [
+     "1,583(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "1\\.58\\ billion"
+    ]
+   }
+  ],
+  "id": "V011",
+  "query": "How much net income did Micron report for the second quarter of fiscal year 2025?",
+  "category": "exact",
+  "tickers": [
+   "MU"
+  ],
+  "reference_answer": "Micron reported net income of $1.58 billion for Q2 of fiscal 2025 (period 2024-11-29 to 2025-02-27; 10-Q filed 2026-03-19).",
+  "key_facts": [
+   1583000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "MU_10Q_2025-03-21_0000723125-25-000009__0011",
+   "MU_10Q_2025-03-21_0000723125-25-000009__0012",
+   "MU_10Q_2025-03-21_0000723125-25-000009__0015",
+   "MU_10Q_2025-03-21_0000723125-25-000009__0016",
+   "MU_10Q_2025-03-21_0000723125-25-000009__0064",
+   "MU_10Q_2025-03-21_0000723125-25-000009__0065",
+   "MU_10Q_2025-03-21_0000723125-25-000009__0079",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0015",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0016",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0085",
+   "MU_10Q_2026-03-19_0000723125-26-000006__0011",
+   "MU_10Q_2026-03-19_0000723125-26-000006__0012",
+   "MU_10Q_2026-03-19_0000723125-26-000006__0016",
+   "MU_10Q_2026-03-19_0000723125-26-000006__0059",
+   "MU_10Q_2026-03-19_0000723125-26-000006__0073",
+   "MU_8K_2025-03-20_0000723125-25-000006__0001",
+   "MU_8K_2025-03-20_0000723125-25-000006__0002",
+   "MU_8K_2025-03-20_0000723125-25-000006__0007",
+   "MU_8K_2025-03-20_0000723125-25-000006__0012",
+   "MU_8K_2025-06-25_0000723125-25-000019__0002",
+   "MU_8K_2025-06-25_0000723125-25-000019__0007",
+   "MU_8K_2025-06-25_0000723125-25-000019__0012",
+   "MU_8K_2026-03-18_0000723125-26-000004__0002",
+   "MU_8K_2026-03-18_0000723125-26-000004__0008",
+   "MU_8K_2026-03-18_0000723125-26-000004__0013",
+   "MU_XBRL__00163"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000009/mu-20250227.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000021/mu-20250529.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000006/mu-20260226.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000006/a2025q2ex991-pressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000019/a2025q3ex991-pressrelease.htm"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "INTC",
+    "all": [
+     "\\-3,728(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "INTC",
+    "all": [
+     "^XBRL data",
+     "\\-3\\.73\\ billion"
+    ]
+   }
+  ],
+  "id": "V012",
+  "query": "How much net income did Intel report for the first quarter of fiscal year 2026?",
+  "category": "exact",
+  "tickers": [
+   "INTC"
+  ],
+  "reference_answer": "Intel reported net income of -$3.73 billion for Q1 of fiscal 2026 (period 2025-12-28 to 2026-03-28; 10-Q filed 2026-04-24).",
+  "key_facts": [
+   -3728000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "INTC_XBRL__00190"
+  ],
+  "sources": [
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "77,520(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "^XBRL data",
+     "77\\.52\\ billion"
+    ]
+   }
+  ],
+  "id": "V013",
+  "query": "What was NVIDIA's operating income in Q3 of fiscal 2027?",
+  "category": "exact",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "NVIDIA reported operating income of $77.52 billion for Q3 of fiscal 2027 (period 2026-07-27 to 2026-10-25; 10-Q filed 2026-12-09).",
+  "key_facts": [
+   77520000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_10Q_2026-12-09_0001045810-26-000101__0006",
+   "NVDA_10Q_2026-12-09_0001045810-26-000101__0107",
+   "NVDA_10Q_2026-12-09_0001045810-26-000101__0108",
+   "NVDA_8K_2026-11-17_0001045810-26-000088__0016",
+   "NVDA_8K_2026-11-17_0001045810-26-000088__0022",
+   "NVDA_XBRL__00246"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm",
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "26,044(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "^XBRL data",
+     "26\\.04\\ billion"
+    ]
+   }
+  ],
+  "id": "V014",
+  "query": "How much total revenue did NVIDIA report for the first quarter of fiscal year 2025?",
+  "category": "exact",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "NVIDIA reported total revenue of $26.04 billion for Q1 of fiscal 2025 (period 2024-01-29 to 2024-04-28; 10-Q filed 2025-05-28).",
+  "key_facts": [
+   26044000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0006",
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0053",
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0054",
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0055",
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0069",
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0070",
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0075",
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0076",
+   "NVDA_10Q_2024-08-28_0001045810-24-000264__0077",
+   "NVDA_10Q_2025-05-28_0001045810-25-000116__0006",
+   "NVDA_10Q_2025-05-28_0001045810-25-000116__0052",
+   "NVDA_10Q_2025-05-28_0001045810-25-000116__0054",
+   "NVDA_10Q_2025-05-28_0001045810-25-000116__0056",
+   "NVDA_10Q_2025-05-28_0001045810-25-000116__0068",
+   "NVDA_10Q_2025-05-28_0001045810-25-000116__0073",
+   "NVDA_8K_2024-05-22_0001045810-24-000113__0003",
+   "NVDA_8K_2024-05-22_0001045810-24-000113__0004",
+   "NVDA_8K_2024-05-22_0001045810-24-000113__0013",
+   "NVDA_8K_2024-08-28_0001045810-24-000262__0002",
+   "NVDA_8K_2024-08-28_0001045810-24-000262__0003",
+   "NVDA_8K_2025-05-28_0001045810-25-000115__0002",
+   "NVDA_8K_2025-05-28_0001045810-25-000115__0003",
+   "NVDA_8K_2025-05-28_0001045810-25-000115__0014",
+   "NVDA_XBRL__00134"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000113/q1fy25pr.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000262/q2fy25pr.htm"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "130,497(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "^XBRL data",
+     "130\\.50\\ billion"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "215,938(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "^XBRL data",
+     "215\\.94\\ billion"
+    ]
+   }
+  ],
+  "id": "V015",
+  "query": "How did NVIDIA's total revenue change from fiscal 2025 to fiscal 2026?",
+  "category": "temporal",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "Total revenue increased from $130.50 billion in fiscal 2025 to $215.94 billion in fiscal 2026, a change of +65.5%.",
+  "key_facts": [
+   130497000000.0,
+   215938000000.0,
+   65.5
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0185",
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0196",
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0229",
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0317",
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0320",
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0322",
+   "NVDA_10K_2026-02-25_0001045810-26-000021__0177",
+   "NVDA_10K_2026-02-25_0001045810-26-000021__0188",
+   "NVDA_10K_2026-02-25_0001045810-26-000021__0223",
+   "NVDA_10K_2026-02-25_0001045810-26-000021__0307",
+   "NVDA_10K_2026-02-25_0001045810-26-000021__0308",
+   "NVDA_10K_2026-02-25_0001045810-26-000021__0310",
+   "NVDA_10K_2026-02-25_0001045810-26-000021__0313",
+   "NVDA_8K_2025-02-26_0001045810-25-000021__0003",
+   "NVDA_8K_2025-02-26_0001045810-25-000021__0013",
+   "NVDA_8K_2025-02-26_0001045810-25-000021__0014",
+   "NVDA_8K_2026-02-25_0001045810-26-000019__0002",
+   "NVDA_8K_2026-02-25_0001045810-26-000019__0003",
+   "NVDA_8K_2026-02-25_0001045810-26-000019__0016",
+   "NVDA_XBRL__00168",
+   "NVDA_XBRL__00214"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/q4fy25pr.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm",
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "INTC",
+    "all": [
+     "53,101(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "INTC",
+    "all": [
+     "^XBRL data",
+     "53\\.10\\ billion"
+    ]
+   },
+   {
+    "ticker": "INTC",
+    "all": [
+     "52,853(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "INTC",
+    "all": [
+     "^XBRL data",
+     "52\\.85\\ billion"
+    ]
+   }
+  ],
+  "id": "V016",
+  "query": "How did Intel's total revenue change from fiscal 2024 to fiscal 2025?",
+  "category": "temporal",
+  "tickers": [
+   "INTC"
+  ],
+  "reference_answer": "Total revenue decreased from $53.10 billion in fiscal 2024 to $52.85 billion in fiscal 2025, a change of -0.5%.",
+  "key_facts": [
+   53101000000.0,
+   52853000000.0,
+   -0.5
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "INTC_10K_2025-01-31_0000050863-25-000009__0101",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0267",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0319",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0324",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0116",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0282",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0340",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0341",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0343",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0344",
+   "INTC_8K_2025-01-30_0000050863-25-000004__0016",
+   "INTC_8K_2025-01-30_0000050863-25-000004__0024",
+   "INTC_8K_2026-01-22_0000050863-26-000009__0015",
+   "INTC_8K_2026-01-22_0000050863-26-000009__0023",
+   "INTC_8K_2026-01-22_0000050863-26-000009__0024",
+   "INTC_XBRL__00138",
+   "INTC_XBRL__00177"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086325000004/q424_earningsrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000009/q425earningsrelease.htm",
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "MU",
+    "all": [
+     "37,378(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "37\\.38\\ billion"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "133,188(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "133\\.19\\ billion"
+    ]
+   }
+  ],
+  "id": "V017",
+  "query": "How did Micron's total revenue change from fiscal 2025 to fiscal 2026?",
+  "category": "temporal",
+  "tickers": [
+   "MU"
+  ],
+  "reference_answer": "Total revenue increased from $37.38 billion in fiscal 2025 to $133.19 billion in fiscal 2026, a change of +256.3%.",
+  "key_facts": [
+   37378000000.0,
+   133188000000.0,
+   256.3
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "MU_10K_2025-10-03_0000723125-25-000028__0178",
+   "MU_10K_2025-10-03_0000723125-25-000028__0183",
+   "MU_10K_2025-10-03_0000723125-25-000028__0221",
+   "MU_10K_2025-10-03_0000723125-25-000028__0298",
+   "MU_10K_2025-10-03_0000723125-25-000028__0299",
+   "MU_10K_2025-10-03_0000723125-25-000028__0315",
+   "MU_10K_2025-10-03_0000723125-25-000028__0324",
+   "MU_10K_2026-10-09_0000723125-26-000023__0198",
+   "MU_10K_2026-10-09_0000723125-26-000023__0202",
+   "MU_10K_2026-10-09_0000723125-26-000023__0238",
+   "MU_10K_2026-10-09_0000723125-26-000023__0307",
+   "MU_10K_2026-10-09_0000723125-26-000023__0322",
+   "MU_10K_2026-10-09_0000723125-26-000023__0323",
+   "MU_10K_2026-10-09_0000723125-26-000023__0328",
+   "MU_10K_2026-10-09_0000723125-26-000023__0335",
+   "MU_8K_2025-09-23_0000723125-25-000024__0002",
+   "MU_8K_2025-09-23_0000723125-25-000024__0008",
+   "MU_8K_2026-09-30_0000723125-26-000018__0002",
+   "MU_8K_2026-09-30_0000723125-26-000018__0008",
+   "MU_8K_2026-09-30_0000723125-26-000018__0009",
+   "MU_XBRL__00180",
+   "MU_XBRL__00220"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000024/a2025q4ex991-pressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "32,972(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "^XBRL data",
+     "32\\.97\\ billion"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "81,453(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "^XBRL data",
+     "81\\.45\\ billion"
+    ]
+   }
+  ],
+  "id": "V018",
+  "query": "How did NVIDIA's operating income change from fiscal 2024 to fiscal 2025?",
+  "category": "temporal",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "Operating income increased from $32.97 billion in fiscal 2024 to $81.45 billion in fiscal 2025, a change of +147.0%.",
+  "key_facts": [
+   32972000000.0,
+   81453000000.0,
+   147.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_10K_2024-02-21_0001045810-24-000029__0175",
+   "NVDA_10K_2024-02-21_0001045810-24-000029__0189",
+   "NVDA_10K_2024-02-21_0001045810-24-000029__0222",
+   "NVDA_10K_2024-02-21_0001045810-24-000029__0314",
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0185",
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0196",
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0197",
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0229",
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0317",
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0318",
+   "NVDA_10K_2026-02-25_0001045810-26-000021__0177",
+   "NVDA_10K_2026-02-25_0001045810-26-000021__0178",
+   "NVDA_10K_2026-02-25_0001045810-26-000021__0224",
+   "NVDA_8K_2024-02-21_0001045810-24-000028__0003",
+   "NVDA_8K_2024-02-21_0001045810-24-000028__0014",
+   "NVDA_8K_2024-02-21_0001045810-24-000028__0020",
+   "NVDA_8K_2024-02-21_0001045810-24-000028__0021",
+   "NVDA_8K_2025-02-26_0001045810-25-000021__0003",
+   "NVDA_8K_2025-02-26_0001045810-25-000021__0014",
+   "NVDA_8K_2025-02-26_0001045810-25-000021__0021",
+   "NVDA_8K_2026-02-25_0001045810-26-000019__0003",
+   "NVDA_8K_2026-02-25_0001045810-26-000019__0016",
+   "NVDA_8K_2026-02-25_0001045810-26-000019__0023",
+   "NVDA_XBRL__00126",
+   "NVDA_XBRL__00170"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/nvda-20240128.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000028/q4fy24pr.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/q4fy25pr.htm"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "MU",
+    "all": [
+     "3,798(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "3\\.80\\ billion"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "5,650(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "5\\.65\\ billion"
+    ]
+   }
+  ],
+  "id": "V019",
+  "query": "How did Micron's research and development expense change from fiscal 2025 to fiscal 2026?",
+  "category": "temporal",
+  "tickers": [
+   "MU"
+  ],
+  "reference_answer": "Research and development expense increased from $3.80 billion in fiscal 2025 to $5.65 billion in fiscal 2026, a change of +48.8%.",
+  "key_facts": [
+   3798000000.0,
+   5650000000.0,
+   48.8
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "MU_10K_2025-10-03_0000723125-25-000028__0178",
+   "MU_10K_2025-10-03_0000723125-25-000028__0179",
+   "MU_10K_2025-10-03_0000723125-25-000028__0221",
+   "MU_10K_2025-10-03_0000723125-25-000028__0315",
+   "MU_10K_2026-10-09_0000723125-26-000023__0198",
+   "MU_10K_2026-10-09_0000723125-26-000023__0238",
+   "MU_10K_2026-10-09_0000723125-26-000023__0322",
+   "MU_10K_2026-10-09_0000723125-26-000023__0323",
+   "MU_10K_2026-10-09_0000723125-26-000023__0324",
+   "MU_8K_2025-09-23_0000723125-25-000024__0008",
+   "MU_8K_2026-09-30_0000723125-26-000018__0009",
+   "MU_XBRL__00186",
+   "MU_XBRL__00226"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000024/a2025q4ex991-pressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "INTC",
+    "all": [
+     "1,689(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "INTC",
+    "all": [
+     "^XBRL data",
+     "1\\.69\\ billion"
+    ]
+   },
+   {
+    "ticker": "INTC",
+    "all": [
+     "\\-18,756(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "INTC",
+    "all": [
+     "^XBRL data",
+     "\\-18\\.76\\ billion"
+    ]
+   }
+  ],
+  "id": "V020",
+  "query": "How did Intel's net income change from fiscal 2023 to fiscal 2024?",
+  "category": "temporal",
+  "tickers": [
+   "INTC"
+  ],
+  "reference_answer": "Net income decreased from $1.69 billion in fiscal 2023 to -$18.76 billion in fiscal 2024, a change of -1210.5%.",
+  "key_facts": [
+   1689000000.0,
+   -18756000000.0,
+   -1210.5
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "INTC_10K_2024-01-26_0000050863-24-000010__0122",
+   "INTC_10K_2024-01-26_0000050863-24-000010__0296",
+   "INTC_10K_2024-01-26_0000050863-24-000010__0305",
+   "INTC_10K_2024-01-26_0000050863-24-000010__0306",
+   "INTC_10K_2024-01-26_0000050863-24-000010__0349",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0102",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0103",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0268",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0276",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0332",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0117",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0118",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0283",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0290",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0352",
+   "INTC_8K_2023-01-26_0000050863-23-000005__0044",
+   "INTC_8K_2024-01-25_0000050863-24-000008__0017",
+   "INTC_8K_2024-01-25_0000050863-24-000008__0018",
+   "INTC_8K_2024-01-25_0000050863-24-000008__0037",
+   "INTC_8K_2025-01-30_0000050863-25-000004__0017",
+   "INTC_8K_2025-01-30_0000050863-25-000004__0036",
+   "INTC_XBRL__00105",
+   "INTC_XBRL__00141"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086324000010/intc-20231230.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086323000005/q422_earningsrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086324000008/q423_earningsrelease.htm"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "26,044(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "^XBRL data",
+     "26\\.04\\ billion"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "30,040(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "^XBRL data",
+     "30\\.04\\ billion"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "35,082(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "^XBRL data",
+     "35\\.08\\ billion"
+    ]
+   }
+  ],
+  "id": "V021",
+  "query": "Among the first three quarters of fiscal 2025, in which quarter did NVIDIA report its highest revenue?",
+  "category": "temporal",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "Q3 of fiscal 2025, with $35.08 billion (Q1 $26.04 billion, Q2 $30.04 billion, Q3 $35.08 billion).",
+  "key_facts": [
+   "Q3",
+   35082000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0006",
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0053",
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0054",
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0055",
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0069",
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0070",
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0075",
+   "NVDA_10Q_2024-05-29_0001045810-24-000124__0076",
+   "NVDA_10Q_2024-08-28_0001045810-24-000264__0006",
+   "NVDA_10Q_2024-08-28_0001045810-24-000264__0059",
+   "NVDA_10Q_2024-08-28_0001045810-24-000264__0060",
+   "NVDA_10Q_2024-08-28_0001045810-24-000264__0062",
+   "NVDA_10Q_2024-08-28_0001045810-24-000264__0064",
+   "NVDA_10Q_2024-08-28_0001045810-24-000264__0077",
+   "NVDA_10Q_2024-08-28_0001045810-24-000264__0085",
+   "NVDA_10Q_2024-11-20_0001045810-24-000316__0006",
+   "NVDA_10Q_2024-11-20_0001045810-24-000316__0059",
+   "NVDA_10Q_2024-11-20_0001045810-24-000316__0060",
+   "NVDA_10Q_2024-11-20_0001045810-24-000316__0062",
+   "NVDA_10Q_2024-11-20_0001045810-24-000316__0064",
+   "NVDA_10Q_2024-11-20_0001045810-24-000316__0077",
+   "NVDA_10Q_2024-11-20_0001045810-24-000316__0078",
+   "NVDA_10Q_2024-11-20_0001045810-24-000316__0082",
+   "NVDA_10Q_2024-11-20_0001045810-24-000316__0083",
+   "NVDA_10Q_2025-05-28_0001045810-25-000116__0006",
+   "NVDA_10Q_2025-05-28_0001045810-25-000116__0052",
+   "NVDA_10Q_2025-05-28_0001045810-25-000116__0054",
+   "NVDA_10Q_2025-05-28_0001045810-25-000116__0056",
+   "NVDA_10Q_2025-05-28_0001045810-25-000116__0068",
+   "NVDA_10Q_2025-05-28_0001045810-25-000116__0073",
+   "NVDA_10Q_2025-08-27_0001045810-25-000209__0006",
+   "NVDA_10Q_2025-08-27_0001045810-25-000209__0055",
+   "NVDA_10Q_2025-08-27_0001045810-25-000209__0058",
+   "NVDA_10Q_2025-08-27_0001045810-25-000209__0061",
+   "NVDA_10Q_2025-08-27_0001045810-25-000209__0072",
+   "NVDA_10Q_2025-08-27_0001045810-25-000209__0077",
+   "NVDA_10Q_2025-11-19_0001045810-25-000230__0006",
+   "NVDA_10Q_2025-11-19_0001045810-25-000230__0057",
+   "NVDA_10Q_2025-11-19_0001045810-25-000230__0060",
+   "NVDA_10Q_2025-11-19_0001045810-25-000230__0063",
+   "NVDA_10Q_2025-11-19_0001045810-25-000230__0074",
+   "NVDA_10Q_2025-11-19_0001045810-25-000230__0079",
+   "NVDA_8K_2024-05-22_0001045810-24-000113__0003",
+   "NVDA_8K_2024-05-22_0001045810-24-000113__0004",
+   "NVDA_8K_2024-05-22_0001045810-24-000113__0013",
+   "NVDA_8K_2024-08-28_0001045810-24-000262__0002",
+   "NVDA_8K_2024-08-28_0001045810-24-000262__0003",
+   "NVDA_8K_2024-08-28_0001045810-24-000262__0012",
+   "NVDA_8K_2024-08-28_0001045810-24-000262__0013",
+   "NVDA_8K_2024-11-20_0001045810-24-000315__0001",
+   "NVDA_8K_2024-11-20_0001045810-24-000315__0002",
+   "NVDA_8K_2024-11-20_0001045810-24-000315__0012",
+   "NVDA_8K_2025-02-26_0001045810-25-000021__0001",
+   "NVDA_8K_2025-02-26_0001045810-25-000021__0002",
+   "NVDA_8K_2025-05-28_0001045810-25-000115__0002",
+   "NVDA_8K_2025-05-28_0001045810-25-000115__0003",
+   "NVDA_8K_2025-05-28_0001045810-25-000115__0014",
+   "NVDA_8K_2025-08-27_0001045810-25-000207__0002",
+   "NVDA_8K_2025-08-27_0001045810-25-000207__0003",
+   "NVDA_8K_2025-08-27_0001045810-25-000207__0014",
+   "NVDA_8K_2025-11-19_0001045810-25-000228__0001",
+   "NVDA_8K_2025-11-19_0001045810-25-000228__0002",
+   "NVDA_8K_2025-11-19_0001045810-25-000228__0013",
+   "NVDA_8K_2025-11-19_0001045810-25-000228__0014",
+   "NVDA_XBRL__00134",
+   "NVDA_XBRL__00144",
+   "NVDA_XBRL__00156"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/nvda-20240428.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/nvda-20250727.htm"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "On\\ 2026\\-06\\-18,\\ STEVENS\\ MARK\\ A"
+    ]
+   }
+  ],
+  "id": "V022",
+  "query": "How many NVIDIA shares did Stevens Mark A sell on 2026-06-18, and was the sale made under a Rule 10b5-1 plan?",
+  "category": "relationship",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "Stevens Mark A (Director) sold 885,000 shares of NVIDIA on 2026-06-18, reported in 1 Form 4 filing(s); the filings do not indicate a Rule 10b5-1 plan.",
+  "key_facts": [
+   885000.0,
+   "no"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_4_2026-06-23_0001199039-26-000007__0000",
+   "NVDA_4_2026-06-23_0001199039-26-000007__0001"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000007/wk-form4_1782247316.xml"
+  ],
+  "verified_by": "Form 4 XML (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "On\\ 2026\\-09\\-17,\\ Kress\\ Colette"
+    ]
+   }
+  ],
+  "id": "V023",
+  "query": "How many NVIDIA shares did Kress Colette sell on 2026-09-17, and was the sale made under a Rule 10b5-1 plan?",
+  "category": "relationship",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "Kress Colette (EVP & Chief Financial Officer) sold 34,918 shares of NVIDIA on 2026-09-17, reported in 1 Form 4 filing(s) under a Rule 10b5-1 trading plan.",
+  "key_facts": [
+   34918.0,
+   "yes"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_4_2026-09-18_0001588670-26-000014__0000",
+   "NVDA_4_2026-09-18_0001588670-26-000014__0001",
+   "NVDA_4_2026-09-18_0001588670-26-000014__0002",
+   "NVDA_4_2026-09-18_0001588670-26-000014__0003"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000014/wk-form4_1789765959.xml"
+  ],
+  "verified_by": "Form 4 XML (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "On\\ 2026\\-08\\-31,\\ STEVENS\\ MARK\\ A"
+    ]
+   }
+  ],
+  "id": "V024",
+  "query": "How many NVIDIA shares did Stevens Mark A sell on 2026-08-31, and was the sale made under a Rule 10b5-1 plan?",
+  "category": "relationship",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "Stevens Mark A (Director) sold 585,000 shares of NVIDIA on 2026-08-31, reported in 1 Form 4 filing(s); the filings do not indicate a Rule 10b5-1 plan.",
+  "key_facts": [
+   585000.0,
+   "no"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_4_2026-09-02_0001199039-26-000012__0000",
+   "NVDA_4_2026-09-02_0001199039-26-000012__0001",
+   "NVDA_4_2026-09-02_0001199039-26-000012__0002",
+   "NVDA_4_2026-09-02_0001199039-26-000012__0003",
+   "NVDA_4_2026-09-02_0001199039-26-000012__0004",
+   "NVDA_4_2026-09-02_0001199039-26-000012__0005",
+   "NVDA_4_2026-09-02_0001199039-26-000012__0006"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000012/wk-form4_1788387031.xml"
+  ],
+  "verified_by": "Form 4 XML (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "INTC",
+    "all": [
+     "On\\ 2026\\-05\\-01,\\ Miller\\ Boise\\ April"
+    ]
+   }
+  ],
+  "id": "V025",
+  "query": "How many Intel shares did Miller Boise April sell on 2026-05-01, and was the sale made under a Rule 10b5-1 plan?",
+  "category": "relationship",
+  "tickers": [
+   "INTC"
+  ],
+  "reference_answer": "Miller Boise April (EVP and Chief Legal Officer) sold 40,256 shares of Intel on 2026-05-01, reported in 1 Form 4 filing(s); the filings do not indicate a Rule 10b5-1 plan.",
+  "key_facts": [
+   40256.0,
+   "no"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "INTC_4_2026-05-04_0000050863-26-000086__0000"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000086/form4.xml"
+  ],
+  "verified_by": "Form 4 XML (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "INTC",
+    "all": [
+     "On\\ 2026\\-02\\-02,\\ Miller\\ Boise\\ April"
+    ]
+   }
+  ],
+  "id": "V026",
+  "query": "How many Intel shares did Miller Boise April sell on 2026-02-02, and was the sale made under a Rule 10b5-1 plan?",
+  "category": "relationship",
+  "tickers": [
+   "INTC"
+  ],
+  "reference_answer": "Miller Boise April (EVP and Chief Legal Officer) sold 20,000 shares of Intel on 2026-02-02, reported in 1 Form 4 filing(s); the filings do not indicate a Rule 10b5-1 plan.",
+  "key_facts": [
+   20000.0,
+   "no"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "INTC_4_2026-02-03_0000050863-26-000034__0000",
+   "INTC_4_2026-02-03_0000050863-26-000034__0001",
+   "INTC_4_2026-02-03_0000050863-26-000034__0002"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000034/form4.xml"
+  ],
+  "verified_by": "Form 4 XML (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "INTC",
+    "all": [
+     "On 2026-05-\\d\\d, .* sold"
+    ]
+   }
+  ],
+  "id": "V027",
+  "query": "Which Intel insiders reported selling shares in 2026-05?",
+  "category": "relationship",
+  "tickers": [
+   "INTC"
+  ],
+  "reference_answer": "Insiders with reported sales in 2026-05: Chandrasekaran Nagasubramaniyan, Miller Boise April.",
+  "key_facts": [
+   "Chandrasekaran Nagasubramaniyan",
+   "Miller Boise April"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "INTC_4_2026-06-02_0000050863-26-000138__0000",
+   "INTC_4_2026-05-04_0000050863-26-000086__0000"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000086/form4.xml",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000138/form4.xml"
+  ],
+  "verified_by": "Form 4 XML (automatic)",
+  "note": "Limited to the 40 most recent Form 4 filings per company in the corpus."
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "second quarter of fiscal 2027 is as follows"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "96,221(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "^XBRL data",
+     "96\\.22\\ billion"
+    ]
+   }
+  ],
+  "id": "V028",
+  "query": "Did NVIDIA beat its revenue outlook for the second quarter of fiscal 2027?",
+  "category": "multi_step",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "Guidance: $91.0 billion plus or minus 2%. Actual revenue was $96.22 billion, which is above the range.",
+  "key_facts": [
+   96221000000.0,
+   "above the range"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_10Q_2026-08-26_0001045810-26-000075__0006",
+   "NVDA_10Q_2026-08-26_0001045810-26-000075__0062",
+   "NVDA_10Q_2026-08-26_0001045810-26-000075__0065",
+   "NVDA_10Q_2026-08-26_0001045810-26-000075__0067",
+   "NVDA_10Q_2026-08-26_0001045810-26-000075__0068",
+   "NVDA_10Q_2026-08-26_0001045810-26-000075__0084",
+   "NVDA_10Q_2026-08-26_0001045810-26-000075__0085",
+   "NVDA_10Q_2026-08-26_0001045810-26-000075__0089",
+   "NVDA_10Q_2026-12-09_0001045810-26-000101__0107",
+   "NVDA_10Q_2026-12-09_0001045810-26-000101__0108",
+   "NVDA_10Q_2026-12-09_0001045810-26-000101__0109",
+   "NVDA_8K_2026-05-20_0001045810-26-000051__0003",
+   "NVDA_8K_2026-05-20_0001045810-26-000051__0004",
+   "NVDA_8K_2026-08-26_0001045810-26-000073__0001",
+   "NVDA_8K_2026-08-26_0001045810-26-000073__0002",
+   "NVDA_8K_2026-08-26_0001045810-26-000073__0013",
+   "NVDA_XBRL__00234"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000051/q1fy27pr.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27pr.htm",
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": "Projection vs actual: not a contradiction."
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "first quarter of fiscal 2027 is as follows"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "81,615(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "NVDA",
+    "all": [
+     "^XBRL data",
+     "81\\.61\\ billion"
+    ]
+   }
+  ],
+  "id": "V029",
+  "query": "Was NVIDIA's first-quarter fiscal 2027 revenue in line with its outlook?",
+  "category": "multi_step",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "Guidance: $78.0 billion plus or minus 2%. Actual revenue was $81.61 billion, which is above the range.",
+  "key_facts": [
+   81615000000.0,
+   "above the range"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_10Q_2026-05-20_0001045810-26-000052__0005",
+   "NVDA_10Q_2026-05-20_0001045810-26-000052__0049",
+   "NVDA_10Q_2026-05-20_0001045810-26-000052__0051",
+   "NVDA_10Q_2026-05-20_0001045810-26-000052__0052",
+   "NVDA_10Q_2026-05-20_0001045810-26-000052__0053",
+   "NVDA_10Q_2026-05-20_0001045810-26-000052__0064",
+   "NVDA_10Q_2026-05-20_0001045810-26-000052__0065",
+   "NVDA_10Q_2026-05-20_0001045810-26-000052__0066",
+   "NVDA_10Q_2026-05-20_0001045810-26-000052__0069",
+   "NVDA_10Q_2026-08-26_0001045810-26-000075__0084",
+   "NVDA_10Q_2026-08-26_0001045810-26-000075__0085",
+   "NVDA_8K_2026-02-25_0001045810-26-000019__0003",
+   "NVDA_8K_2026-02-25_0001045810-26-000019__0004",
+   "NVDA_8K_2026-05-20_0001045810-26-000051__0002",
+   "NVDA_8K_2026-05-20_0001045810-26-000051__0003",
+   "NVDA_8K_2026-05-20_0001045810-26-000051__0013",
+   "NVDA_8K_2026-08-26_0001045810-26-000073__0001",
+   "NVDA_8K_2026-08-26_0001045810-26-000073__0002",
+   "NVDA_XBRL__00224"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000051/q1fy27pr.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27pr.htm"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": "Projection vs actual: not a contradiction."
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "MU",
+    "all": [
+     "37,378(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "37\\.38\\ billion"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "8,709(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "8\\.71\\ billion"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "8,053(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "8\\.05\\ billion"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "9,301(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "9\\.30\\ billion"
+    ]
+   }
+  ],
+  "id": "V030",
+  "query": "What was Micron's revenue in the fourth quarter of fiscal 2025?",
+  "category": "multi_step",
+  "tickers": [
+   "MU"
+  ],
+  "reference_answer": "About $11.31 billion: full-year $37.38 billion minus Q1-Q3 ($8.71 billion, $8.05 billion, $9.30 billion). The earnings release for that quarter states it directly.",
+  "key_facts": [
+   11315000000.0
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "MU_10K_2025-10-03_0000723125-25-000028__0178",
+   "MU_10K_2025-10-03_0000723125-25-000028__0183",
+   "MU_10K_2025-10-03_0000723125-25-000028__0221",
+   "MU_10K_2025-10-03_0000723125-25-000028__0298",
+   "MU_10K_2025-10-03_0000723125-25-000028__0299",
+   "MU_10K_2025-10-03_0000723125-25-000028__0315",
+   "MU_10K_2025-10-03_0000723125-25-000028__0324",
+   "MU_10K_2026-10-09_0000723125-26-000023__0198",
+   "MU_10K_2026-10-09_0000723125-26-000023__0202",
+   "MU_10K_2026-10-09_0000723125-26-000023__0238",
+   "MU_10K_2026-10-09_0000723125-26-000023__0307",
+   "MU_10K_2026-10-09_0000723125-26-000023__0323",
+   "MU_10K_2026-10-09_0000723125-26-000023__0328",
+   "MU_10Q_2024-12-19_0000723125-24-000047__0009",
+   "MU_10Q_2024-12-19_0000723125-24-000047__0049",
+   "MU_10Q_2024-12-19_0000723125-24-000047__0055",
+   "MU_10Q_2024-12-19_0000723125-24-000047__0065",
+   "MU_10Q_2024-12-19_0000723125-24-000047__0069",
+   "MU_10Q_2025-03-21_0000723125-25-000009__0010",
+   "MU_10Q_2025-03-21_0000723125-25-000009__0060",
+   "MU_10Q_2025-03-21_0000723125-25-000009__0067",
+   "MU_10Q_2025-03-21_0000723125-25-000009__0077",
+   "MU_10Q_2025-03-21_0000723125-25-000009__0083",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0010",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0064",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0070",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0071",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0083",
+   "MU_10Q_2025-06-26_0000723125-25-000021__0089",
+   "MU_10Q_2025-12-18_0000723125-25-000046__0009",
+   "MU_10Q_2025-12-18_0000723125-25-000046__0054",
+   "MU_10Q_2025-12-18_0000723125-25-000046__0060",
+   "MU_10Q_2025-12-18_0000723125-25-000046__0068",
+   "MU_10Q_2025-12-18_0000723125-25-000046__0072",
+   "MU_10Q_2026-03-19_0000723125-26-000006__0010",
+   "MU_10Q_2026-03-19_0000723125-26-000006__0056",
+   "MU_10Q_2026-03-19_0000723125-26-000006__0063",
+   "MU_10Q_2026-03-19_0000723125-26-000006__0072",
+   "MU_10Q_2026-03-19_0000723125-26-000006__0077",
+   "MU_10Q_2026-06-25_0000723125-26-000015__0010",
+   "MU_10Q_2026-06-25_0000723125-26-000015__0056",
+   "MU_10Q_2026-06-25_0000723125-26-000015__0064",
+   "MU_10Q_2026-06-25_0000723125-26-000015__0074",
+   "MU_10Q_2026-06-25_0000723125-26-000015__0075",
+   "MU_10Q_2026-06-25_0000723125-26-000015__0080",
+   "MU_8K_2024-12-18_0000723125-24-000046__0001",
+   "MU_8K_2024-12-18_0000723125-24-000046__0006",
+   "MU_8K_2025-03-20_0000723125-25-000006__0001",
+   "MU_8K_2025-03-20_0000723125-25-000006__0006",
+   "MU_8K_2025-06-25_0000723125-25-000019__0001",
+   "MU_8K_2025-06-25_0000723125-25-000019__0006",
+   "MU_8K_2025-09-23_0000723125-25-000024__0001",
+   "MU_8K_2025-09-23_0000723125-25-000024__0002",
+   "MU_8K_2025-09-23_0000723125-25-000024__0008",
+   "MU_8K_2025-12-17_0000723125-25-000044__0001",
+   "MU_8K_2025-12-17_0000723125-25-000044__0007",
+   "MU_8K_2026-03-18_0000723125-26-000004__0001",
+   "MU_8K_2026-03-18_0000723125-26-000004__0007",
+   "MU_8K_2026-06-24_0000723125-26-000013__0001",
+   "MU_8K_2026-06-24_0000723125-26-000013__0008",
+   "MU_8K_2026-09-30_0000723125-26-000018__0002",
+   "MU_8K_2026-09-30_0000723125-26-000018__0008",
+   "MU_8K_2026-09-30_0000723125-26-000018__0009",
+   "MU_XBRL__00097",
+   "MU_XBRL__00150",
+   "MU_XBRL__00158",
+   "MU_XBRL__00160",
+   "MU_XBRL__00170",
+   "MU_XBRL__00180"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312524000047/mu-20241128.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000009/mu-20250227.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000021/mu-20250529.htm"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": "Can be derived (multi-step) or read from the Q4 earnings release."
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "INTC",
+    "all": [
+     "52,853(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "INTC",
+    "all": [
+     "^XBRL data",
+     "52\\.85\\ billion"
+    ]
+   },
+   {
+    "ticker": "INTC",
+    "all": [
+     "53,101(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "INTC",
+    "all": [
+     "^XBRL data",
+     "53\\.10\\ billion"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "37,378(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "37\\.38\\ billion"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "25,111(?!\\d)"
+    ]
+   },
+   {
+    "ticker": "MU",
+    "all": [
+     "^XBRL data",
+     "25\\.11\\ billion"
+    ]
+   }
+  ],
+  "id": "V031",
+  "query": "Whose revenue grew faster in fiscal 2025: Intel or Micron?",
+  "category": "multi_step",
+  "tickers": [
+   "INTC",
+   "MU"
+  ],
+  "reference_answer": "Micron. Intel: $53.10 billion -> $52.85 billion (-0.5%); Micron: $25.11 billion -> $37.38 billion (+48.9%). Note the fiscal years cover different months.",
+  "key_facts": [
+   "Micron",
+   -0.5,
+   48.9
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "INTC_10K_2025-01-31_0000050863-25-000009__0101",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0267",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0319",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0324",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0116",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0282",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0340",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0341",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0343",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0344",
+   "INTC_8K_2025-01-30_0000050863-25-000004__0016",
+   "INTC_8K_2025-01-30_0000050863-25-000004__0024",
+   "INTC_8K_2026-01-22_0000050863-26-000009__0015",
+   "INTC_8K_2026-01-22_0000050863-26-000009__0023",
+   "INTC_8K_2026-01-22_0000050863-26-000009__0024",
+   "INTC_XBRL__00138",
+   "INTC_XBRL__00177",
+   "MU_10K_2024-10-04_0000723125-24-000027__0169",
+   "MU_10K_2024-10-04_0000723125-24-000027__0173",
+   "MU_10K_2024-10-04_0000723125-24-000027__0174",
+   "MU_10K_2024-10-04_0000723125-24-000027__0207",
+   "MU_10K_2024-10-04_0000723125-24-000027__0279",
+   "MU_10K_2024-10-04_0000723125-24-000027__0294",
+   "MU_10K_2024-10-04_0000723125-24-000027__0295",
+   "MU_10K_2024-10-04_0000723125-24-000027__0299",
+   "MU_10K_2025-10-03_0000723125-25-000028__0178",
+   "MU_10K_2025-10-03_0000723125-25-000028__0183",
+   "MU_10K_2025-10-03_0000723125-25-000028__0221",
+   "MU_10K_2025-10-03_0000723125-25-000028__0298",
+   "MU_10K_2025-10-03_0000723125-25-000028__0299",
+   "MU_10K_2025-10-03_0000723125-25-000028__0315",
+   "MU_10K_2025-10-03_0000723125-25-000028__0316",
+   "MU_10K_2025-10-03_0000723125-25-000028__0324",
+   "MU_10K_2026-10-09_0000723125-26-000023__0198",
+   "MU_10K_2026-10-09_0000723125-26-000023__0202",
+   "MU_10K_2026-10-09_0000723125-26-000023__0238",
+   "MU_10K_2026-10-09_0000723125-26-000023__0307",
+   "MU_10K_2026-10-09_0000723125-26-000023__0323",
+   "MU_10K_2026-10-09_0000723125-26-000023__0324",
+   "MU_10K_2026-10-09_0000723125-26-000023__0328",
+   "MU_8K_2024-09-25_0000723125-24-000023__0002",
+   "MU_8K_2024-09-25_0000723125-24-000023__0007",
+   "MU_8K_2025-09-23_0000723125-25-000024__0002",
+   "MU_8K_2025-09-23_0000723125-25-000024__0008",
+   "MU_8K_2026-09-30_0000723125-26-000018__0002",
+   "MU_8K_2026-09-30_0000723125-26-000018__0008",
+   "MU_8K_2026-09-30_0000723125-26-000018__0009",
+   "MU_XBRL__00140",
+   "MU_XBRL__00180"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086325000004/q424_earningsrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000009/q425earningsrelease.htm",
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json"
+  ],
+  "verified_by": "XBRL (automatic)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [],
+  "id": "V032",
+  "query": "What was Qualcomm's net income in 2025?",
+  "category": "exact",
+  "tickers": [],
+  "reference_answer": "Not answerable from the corpus; the system should abstain.",
+  "key_facts": [],
+  "expected_behaviour": "abstain",
+  "relevant_chunks": [],
+  "sources": [],
+  "verified_by": "by construction (company or period not in corpus)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [],
+  "id": "V033",
+  "query": "What did Micron report as revenue for fiscal 2030?",
+  "category": "exact",
+  "tickers": [],
+  "reference_answer": "Not answerable from the corpus; the system should abstain.",
+  "key_facts": [],
+  "expected_behaviour": "abstain",
+  "relevant_chunks": [],
+  "sources": [],
+  "verified_by": "by construction (company or period not in corpus)",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "INTC",
+    "all": [
+     "VLSI"
+    ]
+   }
+  ],
+  "id": "V034",
+  "query": "Which Intel processors did VLSI Technology accuse of patent infringement?",
+  "category": "semantic",
+  "tickers": [
+   "INTC"
+  ],
+  "reference_answer": "VLSI alleged that various Intel FPGA and processor products infringe patents VLSI acquired from NXP.",
+  "key_facts": [
+   "VLSI",
+   "NXP"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "INTC_10Q_2026-10-30_0000050863-26-000191__0090",
+   "INTC_10Q_2026-10-30_0000050863-26-000191__0101",
+   "INTC_10Q_2026-10-30_0000050863-26-000191__0104",
+   "INTC_10Q_2026-10-30_0000050863-26-000191__0106",
+   "INTC_10Q_2026-10-30_0000050863-26-000191__0107",
+   "INTC_10Q_2026-07-24_0000050863-26-000157__0081",
+   "INTC_10Q_2026-07-24_0000050863-26-000157__0082",
+   "INTC_10Q_2026-07-24_0000050863-26-000157__0093",
+   "INTC_10Q_2026-07-24_0000050863-26-000157__0097",
+   "INTC_10Q_2026-07-24_0000050863-26-000157__0099",
+   "INTC_10Q_2026-04-24_0000050863-26-000079__0072",
+   "INTC_10Q_2026-04-24_0000050863-26-000079__0084",
+   "INTC_10Q_2026-04-24_0000050863-26-000079__0085",
+   "INTC_10Q_2026-04-24_0000050863-26-000079__0086",
+   "INTC_10Q_2026-04-24_0000050863-26-000079__0090",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0377",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0378",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0452",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0463",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0464",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0465",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0466",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0467",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0468",
+   "INTC_10K_2026-01-23_0000050863-26-000011__0469",
+   "INTC_10Q_2025-11-06_0000050863-25-000179__0094",
+   "INTC_10Q_2025-11-06_0000050863-25-000179__0107",
+   "INTC_10Q_2025-11-06_0000050863-25-000179__0108",
+   "INTC_10Q_2025-11-06_0000050863-25-000179__0109",
+   "INTC_10Q_2025-11-06_0000050863-25-000179__0110",
+   "INTC_10Q_2025-07-24_0000050863-25-000109__0076",
+   "INTC_10Q_2025-07-24_0000050863-25-000109__0088",
+   "INTC_10Q_2025-07-24_0000050863-25-000109__0089",
+   "INTC_10Q_2025-07-24_0000050863-25-000109__0090",
+   "INTC_10Q_2025-07-24_0000050863-25-000109__0091",
+   "INTC_10Q_2025-07-24_0000050863-25-000109__0092",
+   "INTC_10Q_2025-04-25_0000050863-25-000074__0062",
+   "INTC_10Q_2025-04-25_0000050863-25-000074__0072",
+   "INTC_10Q_2025-04-25_0000050863-25-000074__0077",
+   "INTC_10Q_2025-04-25_0000050863-25-000074__0078",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0110",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0193",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0194",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0346",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0413",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0427",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0428",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0429",
+   "INTC_10K_2025-01-31_0000050863-25-000009__0430",
+   "INTC_8K_2025-01-30_0000050863-25-000004__0029",
+   "INTC_10Q_2024-11-01_0000050863-24-000149__0080",
+   "INTC_10Q_2024-11-01_0000050863-24-000149__0091",
+   "INTC_10Q_2024-11-01_0000050863-24-000149__0092",
+   "INTC_10Q_2024-11-01_0000050863-24-000149__0093",
+   "INTC_10Q_2024-11-01_0000050863-24-000149__0094",
+   "INTC_10Q_2024-11-01_0000050863-24-000149__0096",
+   "INTC_10Q_2024-08-02_0000050863-24-000124__0071",
+   "INTC_10Q_2024-08-02_0000050863-24-000124__0072",
+   "INTC_10Q_2024-08-02_0000050863-24-000124__0081",
+   "INTC_10Q_2024-08-02_0000050863-24-000124__0085",
+   "INTC_10Q_2024-04-26_0000050863-24-000076__0060",
+   "INTC_10Q_2024-04-26_0000050863-24-000076__0061",
+   "INTC_10Q_2024-04-26_0000050863-24-000076__0071",
+   "INTC_10Q_2024-04-26_0000050863-24-000076__0072",
+   "INTC_10Q_2024-04-26_0000050863-24-000076__0073",
+   "INTC_10Q_2024-04-26_0000050863-24-000076__0074",
+   "INTC_10Q_2024-04-26_0000050863-24-000076__0075",
+   "INTC_10Q_2024-04-26_0000050863-24-000076__0081",
+   "INTC_10K_2024-01-26_0000050863-24-000010__0133",
+   "INTC_10K_2024-01-26_0000050863-24-000010__0358",
+   "INTC_10K_2024-01-26_0000050863-24-000010__0359",
+   "INTC_10K_2024-01-26_0000050863-24-000010__0423",
+   "INTC_10K_2024-01-26_0000050863-24-000010__0433",
+   "INTC_10K_2024-01-26_0000050863-24-000010__0434",
+   "INTC_10K_2024-01-26_0000050863-24-000010__0435",
+   "INTC_10K_2024-01-26_0000050863-24-000010__0436",
+   "INTC_10K_2024-01-26_0000050863-24-000010__0437",
+   "INTC_10K_2024-01-26_0000050863-24-000010__0438",
+   "INTC_8K_2024-01-25_0000050863-24-000008__0031",
+   "INTC_10Q_2023-10-27_0000050863-23-000103__0066",
+   "INTC_10Q_2023-10-27_0000050863-23-000103__0077",
+   "INTC_10Q_2023-10-27_0000050863-23-000103__0078",
+   "INTC_10Q_2023-10-27_0000050863-23-000103__0079",
+   "INTC_10Q_2023-10-27_0000050863-23-000103__0080",
+   "INTC_10Q_2023-10-27_0000050863-23-000103__0084",
+   "INTC_10Q_2023-07-28_0000050863-23-000069__0065",
+   "INTC_10Q_2023-07-28_0000050863-23-000069__0074",
+   "INTC_10Q_2023-07-28_0000050863-23-000069__0075",
+   "INTC_10Q_2023-07-28_0000050863-23-000069__0076",
+   "INTC_10Q_2023-07-28_0000050863-23-000069__0077",
+   "INTC_10Q_2023-07-28_0000050863-23-000069__0078",
+   "INTC_10Q_2023-07-28_0000050863-23-000069__0081",
+   "INTC_10Q_2023-04-28_0000050863-23-000028__0056",
+   "INTC_10Q_2023-04-28_0000050863-23-000028__0065",
+   "INTC_10Q_2023-04-28_0000050863-23-000028__0066",
+   "INTC_10Q_2023-04-28_0000050863-23-000028__0067",
+   "INTC_10Q_2023-04-28_0000050863-23-000028__0068",
+   "INTC_10Q_2023-04-28_0000050863-23-000028__0069",
+   "INTC_10Q_2023-04-28_0000050863-23-000028__0070",
+   "INTC_10Q_2023-04-28_0000050863-23-000028__0072",
+   "INTC_10K_2023-01-27_0000050863-23-000006__0133",
+   "INTC_10K_2023-01-27_0000050863-23-000006__0154",
+   "INTC_10K_2023-01-27_0000050863-23-000006__0244",
+   "INTC_10K_2023-01-27_0000050863-23-000006__0352",
+   "INTC_10K_2023-01-27_0000050863-23-000006__0353",
+   "INTC_10K_2023-01-27_0000050863-23-000006__0421",
+   "INTC_10K_2023-01-27_0000050863-23-000006__0422",
+   "INTC_10K_2023-01-27_0000050863-23-000006__0430",
+   "INTC_10K_2023-01-27_0000050863-23-000006__0431",
+   "INTC_10K_2023-01-27_0000050863-23-000006__0432",
+   "INTC_10K_2023-01-27_0000050863-23-000006__0433",
+   "INTC_10K_2023-01-27_0000050863-23-000006__0434",
+   "INTC_10K_2023-01-27_0000050863-23-000006__0435",
+   "INTC_10K_2023-01-27_0000050863-23-000006__0436",
+   "INTC_8K_2023-01-26_0000050863-23-000005__0039"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086323000006/intc-20221231.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086324000010/intc-20231230.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086325000009/intc-20241228.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086323000028/intc-20230401.htm"
+  ],
+  "verified_by": "manual: check against source passage",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "MU",
+    "all": [
+     "If demand for HBM weakens"
+    ]
+   }
+  ],
+  "id": "V035",
+  "query": "What did Micron say about the risk if HBM demand weakens?",
+  "category": "semantic",
+  "tickers": [
+   "MU"
+  ],
+  "reference_answer": "If HBM demand weakens and suppliers shift capacity to conventional DRAM, conventional DRAM supply could rise significantly.",
+  "key_facts": [
+   "HBM",
+   "DRAM"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "MU_10K_2026-10-09_0000723125-26-000023__0089",
+   "MU_10Q_2026-06-25_0000723125-26-000015__0125",
+   "MU_10Q_2026-03-19_0000723125-26-000006__0120",
+   "MU_10Q_2025-12-18_0000723125-25-000046__0114",
+   "MU_10K_2025-10-03_0000723125-25-000028__0086"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312525000046/mu-20251127.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000006/mu-20260226.htm",
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm"
+  ],
+  "verified_by": "manual: check against source passage",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "ten-for-one stock split"
+    ]
+   }
+  ],
+  "id": "V036",
+  "query": "When did NVIDIA's ten-for-one stock split take effect?",
+  "category": "exact",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "It was announced in May 2024 and the amendment was effective in June 2024 (shares adjusted from June 7, 2024).",
+  "key_facts": [
+   "June",
+   "2024"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_10Q_2025-05-28_0001045810-25-000116__0015",
+   "NVDA_8K_2025-05-28_0001045810-25-000115__0003",
+   "NVDA_8K_2025-05-28_0001045810-25-000115__0021",
+   "NVDA_8K_2025-05-28_0001045810-25-000115__0022",
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0168",
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0240",
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0241",
+   "NVDA_8K_2025-02-26_0001045810-25-000021__0003",
+   "NVDA_8K_2025-02-26_0001045810-25-000021__0004",
+   "NVDA_8K_2025-02-26_0001045810-25-000021__0024",
+   "NVDA_10Q_2024-11-20_0001045810-24-000316__0019",
+   "NVDA_8K_2024-11-20_0001045810-24-000315__0002",
+   "NVDA_8K_2024-11-20_0001045810-24-000315__0013",
+   "NVDA_8K_2024-11-20_0001045810-24-000315__0022",
+   "NVDA_10Q_2024-08-28_0001045810-24-000264__0019"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/nvda-20240728.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/nvda-20241027.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000116/nvda-20250427.htm",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000315/q3fy25pr.htm"
+  ],
+  "verified_by": "manual: check against source passage",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "INTC",
+    "all": [
+     "Apollo acquiring a 49%"
+    ]
+   }
+  ],
+  "id": "V037",
+  "query": "Which partner acquired a 49% stake related to Intel's Fab 34?",
+  "category": "relationship",
+  "tickers": [
+   "INTC"
+  ],
+  "reference_answer": "Apollo acquired a 49% minority ownership interest.",
+  "key_facts": [
+   "Apollo",
+   "49%"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "INTC_10Q_2026-10-30_0000050863-26-000191__0039",
+   "INTC_10Q_2026-07-24_0000050863-26-000157__0038",
+   "INTC_10Q_2026-07-24_0000050863-26-000157__0108",
+   "INTC_10Q_2026-07-24_0000050863-26-000157__0109",
+   "INTC_10Q_2026-04-24_0000050863-26-000079__0106"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000079/intc-20260328.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm"
+  ],
+  "verified_by": "manual: check against source passage",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "INTC",
+    "all": [
+     "Second-quarter earnings \\(loss\\) per share"
+    ]
+   }
+  ],
+  "id": "V038",
+  "query": "Intel's second-quarter 2026 release gives EPS of $(2.16) and also $0.42. Do these numbers contradict each other?",
+  "category": "contradiction",
+  "tickers": [
+   "INTC"
+  ],
+  "reference_answer": "No: $(2.16) is GAAP EPS attributable to Intel and $0.42 is non-GAAP EPS (terminology difference).",
+  "key_facts": [
+   "GAAP",
+   "non-GAAP"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "INTC_8K_2026-07-23_0000050863-26-000155__0000",
+   "INTC_8K_2025-07-24_0000050863-25-000107__0000"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086325000107/q225_earningsrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086326000155/q226earningsrelease.htm"
+  ],
+  "verified_by": "manual: check against source passage",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "Gaming revenue for fiscal year 2025 was up 9%"
+    ]
+   }
+  ],
+  "id": "V039",
+  "query": "NVIDIA's Gaming revenue rose 9% in fiscal 2025 while total revenue more than doubled. Is that inconsistent?",
+  "category": "contradiction",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "No: 9% is the Gaming segment only; total revenue growth was driven by Data Center (scope difference).",
+  "key_facts": [
+   "Gaming",
+   "scope"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_10K_2025-02-26_0001045810-25-000023__0186"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000023/nvda-20250126.htm"
+  ],
+  "verified_by": "manual: check against source passage",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "MU",
+    "all": [
+     "Total reported CMBU revenue was \\$43\\.09 billion"
+    ]
+   }
+  ],
+  "id": "V040",
+  "query": "Micron reports CMBU revenue of $43.09 billion for 2026 but a higher total revenue. Is there a conflict?",
+  "category": "contradiction",
+  "tickers": [
+   "MU"
+  ],
+  "reference_answer": "No: CMBU is one business unit; total revenue covers all units (scope difference).",
+  "key_facts": [
+   "business unit",
+   "scope"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "MU_10K_2026-10-09_0000723125-26-000023__0020"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+  ],
+  "verified_by": "manual: check against source passage",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "approximately 6,000 employees"
+    ]
+   }
+  ],
+  "id": "V041",
+  "query": "How does the conflict around Israel affect NVIDIA's workforce, according to its 10-K?",
+  "category": "semantic",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "NVIDIA monitors the conflict's impact, including the safety of about 6,000 employees in the region who mainly support networking R&D, operations and sales; some employees have been on active military duty.",
+  "key_facts": [
+   "6,000",
+   "Israel"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_10K_2026-02-25_0001045810-26-000021__0096"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+  ],
+  "verified_by": "manual: check against source passage",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "MU",
+    "all": [
+     "initial output in late calendar 2028"
+    ]
+   }
+  ],
+  "id": "V042",
+  "query": "When does Micron expect first output from its Hiroshima cleanroom expansion?",
+  "category": "semantic",
+  "tickers": [
+   "MU"
+  ],
+  "reference_answer": "Initial output is expected in late calendar 2028.",
+  "key_facts": [
+   "2028"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "MU_10K_2026-10-09_0000723125-26-000023__0186",
+   "MU_10K_2026-10-09_0000723125-26-000023__0218"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+  ],
+  "verified_by": "manual: check against source passage",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "supply constraints to be a headwind to Gaming"
+    ]
+   }
+  ],
+  "id": "V043",
+  "query": "What does NVIDIA expect for Gaming supply in fiscal 2027?",
+  "category": "semantic",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "NVIDIA expects supply constraints to be a headwind to Gaming in the first quarter of fiscal 2027 and beyond.",
+  "key_facts": [
+   "supply constraints",
+   "Gaming"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_10K_2026-02-25_0001045810-26-000021__0069",
+   "NVDA_10K_2026-02-25_0001045810-26-000021__0178"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
+  ],
+  "verified_by": "manual: check against source passage",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "INTC",
+    "all": [
+     "received \\$5\\.7 billion from the U\\.S\\. Government"
+    ]
+   }
+  ],
+  "id": "V044",
+  "query": "How much funding did Intel receive from the U.S. Government in the third quarter of 2025?",
+  "category": "semantic",
+  "tickers": [
+   "INTC"
+  ],
+  "reference_answer": "Intel received $5.7 billion from the U.S. Government during the quarter (part of $8.9 billion in funding).",
+  "key_facts": [
+   "5.7 billion"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "INTC_8K_2025-10-23_0000050863-25-000169__0004"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/50863/000005086325000169/q325earningsrelease.htm"
+  ],
+  "verified_by": "manual: check against source passage",
+  "note": ""
+ },
+ {
+  "evidence_patterns": [
+   {
+    "ticker": "NVDA",
+    "all": [
+     "Sales of H20 products were \\$4\\.6 billion"
+    ]
+   }
+  ],
+  "id": "V045",
+  "query": "How large were NVIDIA's H20 sales in Q1 fiscal 2026 before the new export licensing requirement?",
+  "category": "semantic",
+  "tickers": [
+   "NVDA"
+  ],
+  "reference_answer": "H20 sales were $4.6 billion in the first quarter of fiscal 2026 before the new export licensing requirements.",
+  "key_facts": [
+   "4.6 billion"
+  ],
+  "expected_behaviour": "answer",
+  "relevant_chunks": [
+   "NVDA_8K_2025-05-28_0001045810-25-000115__0000"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000115/q1fy26pr.htm"
+  ],
+  "verified_by": "manual: check against source passage",
+  "note": ""
+ }
+]

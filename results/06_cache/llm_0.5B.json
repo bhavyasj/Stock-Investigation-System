@@ -1,0 +1,98 @@
+{
+ "Qwen/Qwen2.5-0.5B-Instruct|k=1": {
+  "accuracy": 0.16666666666666666,
+  "seconds": 15.378,
+  "gen_seconds": 10.30875,
+  "prompt_tokens": 469.0
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct|k=3": {
+  "accuracy": 0.16666666666666666,
+  "seconds": 17.619916666666665,
+  "gen_seconds": 14.68475,
+  "prompt_tokens": 1106.75
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct|k=5": {
+  "accuracy": 0.25,
+  "seconds": 22.92233333333333,
+  "gen_seconds": 19.53533333333333,
+  "prompt_tokens": 1667.0833333333333
+ },
+ "Qwen/Qwen2.5-0.5B-Instruct|k=10": {
+  "accuracy": 0.08333333333333333,
+  "seconds": 35.91066666666667,
+  "gen_seconds": 31.871333333333336,
+  "prompt_tokens": 2863.25
+ },
+ "timings": [
+  {
+   "intent_s": 0.037,
+   "decomposition_s": 0.0,
+   "retrieval_s": 1.958,
+   "contradictions_s": 0.0,
+   "verification_s": 4.471,
+   "generation_s": 35.534,
+   "total_s": 42.048
+  },
+  {
+   "intent_s": 0.026,
+   "decomposition_s": 0.0,
+   "retrieval_s": 1.506,
+   "contradictions_s": 0.0,
+   "verification_s": 0.288,
+   "generation_s": 5.56,
+   "total_s": 7.384
+  },
+  {
+   "intent_s": 0.03,
+   "decomposition_s": 0.012,
+   "retrieval_s": 1.764,
+   "contradictions_s": 0.001,
+   "verification_s": 5.132,
+   "generation_s": 27.374,
+   "total_s": 34.35
+  },
+  {
+   "intent_s": 0.032,
+   "decomposition_s": 0.0,
+   "retrieval_s": 0.469,
+   "verification_s": 0.818,
+   "generation_s": 17.177,
+   "total_s": 18.531
+  },
+  {
+   "intent_s": 0.028,
+   "decomposition_s": 0.0,
+   "retrieval_s": 1.217,
+   "verification_s": 3.132,
+   "generation_s": 32.437,
+   "total_s": 36.85
+  },
+  {
+   "intent_s": 0.026,
+   "decomposition_s": 0.0,
+   "retrieval_s": 1.392,
+   "contradictions_s": 0.0,
+   "verification_s": 1.234,
+   "generation_s": 16.174,
+   "total_s": 18.86
+  },
+  {
+   "intent_s": 0.034,
+   "decomposition_s": 0.0,
+   "retrieval_s": 1.597,
+   "contradictions_s": 0.0,
+   "verification_s": 1.282,
+   "generation_s": 19.355,
+   "total_s": 22.306
+  },
+  {
+   "intent_s": 0.029,
+   "decomposition_s": 0.0,
+   "retrieval_s": 1.523,
+   "contradictions_s": 0.0,
+   "verification_s": 0.585,
+   "generation_s": 12.821,
+   "total_s": 14.991
+  }
+ ]
+}

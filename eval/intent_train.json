@@ -1,0 +1,3842 @@
+[
+ {
+  "query": "Which company did INTC acquire in 2023",
+  "intent": "relationship"
+ },
+ {
+  "query": "Who owns more than 10% of NVIDIA",
+  "intent": "relationship"
+ },
+ {
+  "query": "did executives sell Qualcomm shares in the first quarter of 2026?",
+  "intent": "relationship"
+ },
+ {
+  "query": "percentage change of MU's operating income from 2022 to 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Did NVDA's gross profit go up or down from Q3 2025 to last quarter?",
+  "intent": "temporal"
+ },
+ {
+  "query": "who manufactures chips for INTC?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Did MU hit its revenue guidance for the fourth quarter of fiscal 2024?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "where does Micron mention inventory write-downs?",
+  "intent": "exact"
+ },
+ {
+  "query": "How is pricing pressure affecting INTC's business",
+  "intent": "semantic"
+ },
+ {
+  "query": "timeline of Qualcomm's operating income since 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Describe MU's strategy regarding China restrictions?",
+  "intent": "semantic"
+ },
+ {
+  "query": "was Intel's data center revenue for the first quarter of 2026 restated",
+  "intent": "contradiction"
+ },
+ {
+  "query": "timeline of Micron's diluted earnings per share since 2023",
+  "intent": "temporal"
+ },
+ {
+  "query": "Why did NVIDIA's R&D spending change in the latest fiscal year?",
+  "intent": "semantic"
+ },
+ {
+  "query": "how is cybersecurity affecting Intel's business?",
+  "intent": "semantic"
+ },
+ {
+  "query": "What are the main risks Nvidia sees around customer concentration",
+  "intent": "semantic"
+ },
+ {
+  "query": "Does the revenue in last quarter conflict with the figure reported a year later?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "compare the outlook Micron gave with what Micron actually reported",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What agreements does NVIDIA have with Microsoft?",
+  "intent": "relationship"
+ },
+ {
+  "query": "was the stock sale by Sanjay Mehrotra under a 10b5-1 plan",
+  "intent": "relationship"
+ },
+ {
+  "query": "percentage change of INTC's free cash flow from 2023 to 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "who owns more than 10% of Intel?",
+  "intent": "relationship"
+ },
+ {
+  "query": "combine MU's quarterly reports to get full-year free cash flow for 2025",
+  "intent": "multi_step"
+ },
+ {
+  "query": "which firms compete with Nvidia",
+  "intent": "relationship"
+ },
+ {
+  "query": "Why does Micron's diluted earnings per share for the fourth quarter of fiscal 2024 differ between documents",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Texas Instruments R&D spending growth rate from 2025 to 2026",
+  "intent": "temporal"
+ },
+ {
+  "query": "how did gross margin at NVDA develop during fiscal 2023?",
+  "intent": "temporal"
+ },
+ {
+  "query": "what does the term 'manufacturing delays' refer to in NVIDIA's 10-K?",
+  "intent": "exact"
+ },
+ {
+  "query": "What is the significance of pricing pressure for Texas Instruments",
+  "intent": "semantic"
+ },
+ {
+  "query": "why did MU's total assets change in last quarter?",
+  "intent": "semantic"
+ },
+ {
+  "query": "explain what management said about the CHIPS Act?",
+  "intent": "semantic"
+ },
+ {
+  "query": "the 10-K and the earnings release give different gross profit for Nvidia - explain?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Describe Texas Instruments's strategy regarding cybersecurity?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Which executives at AMD traded shares recently?",
+  "intent": "relationship"
+ },
+ {
+  "query": "how worried is Qualcomm about manufacturing delays?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Where does Micron mention pricing pressure?",
+  "intent": "exact"
+ },
+ {
+  "query": "timeline of NVDA's total assets since 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Percentage change of Intel's gaming revenue from 2023 to 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Qualcomm gaming revenue 2022?",
+  "intent": "exact"
+ },
+ {
+  "query": "what was the year-over-year change in Nvidia's inventory in 2022?",
+  "intent": "temporal"
+ },
+ {
+  "query": "report the gross profit that Intel disclosed for Q1 fiscal 2025?",
+  "intent": "exact"
+ },
+ {
+  "query": "Was Qualcomm's gross profit above or below the forecast range it gave?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Two sources disagree on NVIDIA's EPS; is this a real contradiction",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What is the relationship between Qualcomm and Brookfield?",
+  "intent": "relationship"
+ },
+ {
+  "query": "what is Texas Instruments's revenue in the fourth quarter derived from the annual and quarterly figures",
+  "intent": "multi_step"
+ },
+ {
+  "query": "First find NVIDIA's outlook for fiscal 2023, then check if results matched",
+  "intent": "multi_step"
+ },
+ {
+  "query": "List Micron's partners mentioned in filings",
+  "intent": "relationship"
+ },
+ {
+  "query": "is there a conflict between NVIDIA's press release and its 10-Q on inventory",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Check whether Intel's statements about the CHIPS Act are consistent across filings?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Capital expenditures of Micron for the fourth quarter of fiscal 2024, please?",
+  "intent": "exact"
+ },
+ {
+  "query": "what number did AMD report for data center revenue in fiscal 2023?",
+  "intent": "exact"
+ },
+ {
+  "query": "How many shares did the chief technology officer of MU sell",
+  "intent": "relationship"
+ },
+ {
+  "query": "does the diluted earnings per share in fiscal 2023 conflict with the figure reported a year later?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Two sources disagree on Texas Instruments's R&D spending; is this a real contradiction?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "did Texas Instruments hit its revenue guidance for fiscal year 2025",
+  "intent": "multi_step"
+ },
+ {
+  "query": "which grew faster in 2024, Qualcomm or NVIDIA",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Summarise Micron's discussion of export controls",
+  "intent": "semantic"
+ },
+ {
+  "query": "What share of the combined revenue of Texas Instruments and Qualcomm did Texas Instruments have in 2024?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "who owns more than 10% of AMD?",
+  "intent": "relationship"
+ },
+ {
+  "query": "How does Texas Instruments describe the impact of AI demand?",
+  "intent": "semantic"
+ },
+ {
+  "query": "how many employees does Nvidia have?",
+  "intent": "exact"
+ },
+ {
+  "query": "how much gross margin did MU have in fiscal 2023?",
+  "intent": "exact"
+ },
+ {
+  "query": "Why does NVDA's R&D spending for the second quarter of 2024 differ between documents",
+  "intent": "contradiction"
+ },
+ {
+  "query": "what amount of net income was recorded by Texas Instruments for Q2 FY2027?",
+  "intent": "exact"
+ },
+ {
+  "query": "Has Micron's gaming revenue grown every year since 2022",
+  "intent": "temporal"
+ },
+ {
+  "query": "What happened to NVDA's cash and cash equivalents after 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Track Intel's gross profit quarter by quarter in 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "What is the headcount of Micron at the end of 2025",
+  "intent": "exact"
+ },
+ {
+  "query": "how does MU describe the impact of restructuring?",
+  "intent": "semantic"
+ },
+ {
+  "query": "which insiders of MU sold stock in 2023?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Track Micron's gross profit quarter by quarter in 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Are Intel's GAAP and non-GAAP numbers contradictory?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What factors hurt NVDA's margins?",
+  "intent": "semantic"
+ },
+ {
+  "query": "In which quarter of 2023 was MU's operating expenses the highest?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Did INTC's total assets go up or down from the fourth quarter of fiscal 2024 to FY2026?",
+  "intent": "temporal"
+ },
+ {
+  "query": "which grew faster in 2023, Qualcomm or Intel?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "how many shares did Sanjay Mehrotra of INTC sell?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Who supplies Texas Instruments?",
+  "intent": "relationship"
+ },
+ {
+  "query": "has MU's gross margin grown every year since 2022?",
+  "intent": "temporal"
+ },
+ {
+  "query": "who supplies NVDA?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Does the gaming revenue in the first quarter of 2026 conflict with the figure reported a year later?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "combine AMD's quarterly reports to get full-year capital expenditures for 2022?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "did the chief technology officer sell NVDA shares in the first quarter of 2026?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Which companies are MU's main suppliers",
+  "intent": "relationship"
+ },
+ {
+  "query": "What was the year-over-year change in Micron's gross profit in 2022",
+  "intent": "temporal"
+ },
+ {
+  "query": "find inconsistencies in what NVIDIA reported about pricing pressure",
+  "intent": "contradiction"
+ },
+ {
+  "query": "is Micron's fiscal 2023 the same period as Texas Instruments's fiscal 2023?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "the 10-K and the earnings release give different operating expenses for NVDA - explain?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What explanation does management offer for the decline in net income",
+  "intent": "semantic"
+ },
+ {
+  "query": "was Texas Instruments's data center revenue higher in last quarter than in Q1 fiscal 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "INTC guided gross margin for fiscal 2023 - what was the actual number and did they beat it?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Summarise Nvidia's discussion of manufacturing delays?",
+  "intent": "semantic"
+ },
+ {
+  "query": "what does the term 'pricing pressure' refer to in Micron's 10-K?",
+  "intent": "exact"
+ },
+ {
+  "query": "are INTC's GAAP and non-GAAP numbers contradictory?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Timeline of NVDA's revenue since 2023?",
+  "intent": "temporal"
+ },
+ {
+  "query": "list Texas Instruments's partners mentioned in filings?",
+  "intent": "relationship"
+ },
+ {
+  "query": "what is the significance of restructuring for Micron?",
+  "intent": "semantic"
+ },
+ {
+  "query": "who manufactures chips for Texas Instruments?",
+  "intent": "relationship"
+ },
+ {
+  "query": "what was NVDA's free cash flow in the latest fiscal year",
+  "intent": "exact"
+ },
+ {
+  "query": "Is Qualcomm's fiscal 2023 the same period as Texas Instruments's fiscal 2023",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Texas Instruments reported two different values for total assets in the fourth quarter of fiscal 2024 - which is correct?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Explain what management said about pricing pressure?",
+  "intent": "semantic"
+ },
+ {
+  "query": "the 10-K and the earnings release give different operating expenses for Nvidia - explain",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Percentage change of MU's operating income from 2024 to 2026",
+  "intent": "temporal"
+ },
+ {
+  "query": "which insiders of NVDA sold stock in 2022?",
+  "intent": "relationship"
+ },
+ {
+  "query": "What factors hurt AMD's margins",
+  "intent": "semantic"
+ },
+ {
+  "query": "Who are the largest customers of Texas Instruments?",
+  "intent": "relationship"
+ },
+ {
+  "query": "find inconsistencies in what NVIDIA reported about inventory write-downs",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What factors hurt Intel's margins",
+  "intent": "semantic"
+ },
+ {
+  "query": "what is the headcount of Intel at the end of 2024?",
+  "intent": "exact"
+ },
+ {
+  "query": "What is the significance of pricing pressure for Intel?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Percentage change of NVIDIA's gaming revenue from 2024 to 2026?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Did Micron hit its revenue guidance for Q3 2025",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Did insiders sell MU stock before the guidance cut in the first quarter of 2026?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "does the operating income in last quarter conflict with the figure reported a year later",
+  "intent": "contradiction"
+ },
+ {
+  "query": "find NVDA's reported R&D spending for the fourth quarter of fiscal 2024?",
+  "intent": "exact"
+ },
+ {
+  "query": "How much inventory did Micron have in FY2026",
+  "intent": "exact"
+ },
+ {
+  "query": "give me the exact R&D spending figure for MU in fiscal 2023?",
+  "intent": "exact"
+ },
+ {
+  "query": "Nvidia guided gross margin for Q1 fiscal 2025 - what was the actual number and did they beat it?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "did Qualcomm's operating expenses go up or down from Q2 FY2027 to fiscal year 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Is Dell a customer of Qualcomm?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Give me the exact net income figure for NVIDIA in the latest fiscal year?",
+  "intent": "exact"
+ },
+ {
+  "query": "Qualcomm says net income rose but another filing says it fell - is that inconsistent",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Do Micron's filings contradict each other on data center revenue",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What is the relationship between Micron and Oracle",
+  "intent": "relationship"
+ },
+ {
+  "query": "summarise NVIDIA's discussion of inventory write-downs?",
+  "intent": "semantic"
+ },
+ {
+  "query": "How many employees does INTC have?",
+  "intent": "exact"
+ },
+ {
+  "query": "was the stock sale by the CFO under a 10b5-1 plan?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Qualcomm guided EPS for 2022 - what was the actual number and did they beat it",
+  "intent": "multi_step"
+ },
+ {
+  "query": "which company did NVDA acquire in 2025",
+  "intent": "relationship"
+ },
+ {
+  "query": "What was the dividend per share declared by Qualcomm in 2022?",
+  "intent": "exact"
+ },
+ {
+  "query": "show the trend of NVIDIA operating income over the last 4 quarters?",
+  "intent": "temporal"
+ },
+ {
+  "query": "what number did MU report for capital expenditures in the latest fiscal year?",
+  "intent": "exact"
+ },
+ {
+  "query": "In which quarter of 2023 was AMD's gross profit the highest",
+  "intent": "temporal"
+ },
+ {
+  "query": "The 10-K and the earnings release give different cash and cash equivalents for Intel - explain?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Who are the largest customers of MU",
+  "intent": "relationship"
+ },
+ {
+  "query": "Has Qualcomm's inventory grown every year since 2022?",
+  "intent": "temporal"
+ },
+ {
+  "query": "what factors hurt Qualcomm's margins?",
+  "intent": "semantic"
+ },
+ {
+  "query": "How does Micron's actual EPS compare with what it forecast a quarter earlier?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "how is export controls affecting Texas Instruments's business?",
+  "intent": "semantic"
+ },
+ {
+  "query": "What amount of revenue was recorded by NVDA for fiscal year 2025?",
+  "intent": "exact"
+ },
+ {
+  "query": "What does Micron say drove growth in 2022?",
+  "intent": "semantic"
+ },
+ {
+  "query": "compare INTC and Micron revenue growth in 2023?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "is Micron's fiscal 2024 the same period as Intel's fiscal 2024",
+  "intent": "contradiction"
+ },
+ {
+  "query": "In which quarter of 2023 was Micron's capital expenditures the highest",
+  "intent": "temporal"
+ },
+ {
+  "query": "Qualcomm reported two different values for total assets in the latest fiscal year - which is correct",
+  "intent": "contradiction"
+ },
+ {
+  "query": "how does Intel's actual gross margin compare with what it forecast a quarter earlier",
+  "intent": "multi_step"
+ },
+ {
+  "query": "How did total assets at Texas Instruments develop during fiscal 2023",
+  "intent": "temporal"
+ },
+ {
+  "query": "What explanation does management offer for the decline in data center revenue",
+  "intent": "semantic"
+ },
+ {
+  "query": "What factors hurt Nvidia's margins?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Did insiders sell Texas Instruments stock before the guidance cut in the first quarter of 2026",
+  "intent": "multi_step"
+ },
+ {
+  "query": "which company did Nvidia acquire in 2025",
+  "intent": "relationship"
+ },
+ {
+  "query": "Find Intel's reported revenue for the fourth quarter of fiscal 2024",
+  "intent": "exact"
+ },
+ {
+  "query": "What reasons does INTC give for its results in fiscal year 2025?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Who are the largest customers of NVIDIA",
+  "intent": "relationship"
+ },
+ {
+  "query": "AMD reported two different values for gross margin in last quarter - which is correct",
+  "intent": "contradiction"
+ },
+ {
+  "query": "what amount of cash and cash equivalents was recorded by Qualcomm for the second quarter of 2024",
+  "intent": "exact"
+ },
+ {
+  "query": "what factors hurt NVIDIA's margins?",
+  "intent": "semantic"
+ },
+ {
+  "query": "How many employees does Intel have?",
+  "intent": "exact"
+ },
+ {
+  "query": "Why did Qualcomm's inventory change in last quarter?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Why does Intel's gross margin for 2022 differ between documents?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Did insiders sell Nvidia stock before the guidance cut in the second quarter of 2024?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "the 10-K and the earnings release give different R&D spending for INTC - explain?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Which firms compete with NVIDIA?",
+  "intent": "relationship"
+ },
+ {
+  "query": "What factors hurt INTC's margins?",
+  "intent": "semantic"
+ },
+ {
+  "query": "What is the relationship between Nvidia and Samsung?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Nvidia diluted earnings per share last quarter?",
+  "intent": "exact"
+ },
+ {
+  "query": "What explanation does management offer for the decline in cash and cash equivalents",
+  "intent": "semantic"
+ },
+ {
+  "query": "What is MU's revenue in the fourth quarter derived from the annual and quarterly figures?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "check whether Qualcomm's statements about inventory write-downs are consistent across filings",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Which insiders of AMD sold stock in 2024?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Describe Intel's strategy regarding China restrictions?",
+  "intent": "semantic"
+ },
+ {
+  "query": "What does Micron say drove growth in 2024?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Why did Intel's net income change in Q3 2025?",
+  "intent": "semantic"
+ },
+ {
+  "query": "what does the term 'the CHIPS Act' refer to in Micron's 10-K",
+  "intent": "exact"
+ },
+ {
+  "query": "Which firms compete with Micron?",
+  "intent": "relationship"
+ },
+ {
+  "query": "two sources disagree on NVDA's EPS; is this a real contradiction?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "was AMD's operating expenses above or below the forecast range it gave",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Check whether Texas Instruments's statements about foundry strategy are consistent across filings?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "first find Intel's outlook for the first quarter of 2026, then check if results matched?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "give me the exact total assets figure for INTC in Q1 fiscal 2025?",
+  "intent": "exact"
+ },
+ {
+  "query": "rank Nvidia, INTC and Qualcomm by R&D spending in 2022?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "was the stock sale by executives under a 10b5-1 plan?",
+  "intent": "relationship"
+ },
+ {
+  "query": "In which quarter of 2025 was AMD's gross margin the highest",
+  "intent": "temporal"
+ },
+ {
+  "query": "are AMD's GAAP and non-GAAP numbers contradictory?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "what is INTC's view on restructuring",
+  "intent": "semantic"
+ },
+ {
+  "query": "describe NVDA's strategy regarding China restrictions",
+  "intent": "semantic"
+ },
+ {
+  "query": "What reasons does Qualcomm give for its results in the latest fiscal year?",
+  "intent": "semantic"
+ },
+ {
+  "query": "what was Texas Instruments's R&D spending in Q2 FY2027?",
+  "intent": "exact"
+ },
+ {
+  "query": "Was the stock sale by insiders under a 10b5-1 plan?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Describe INTC's strategy regarding the CHIPS Act",
+  "intent": "semantic"
+ },
+ {
+  "query": "In which quarter of 2023 was NVIDIA's inventory the highest",
+  "intent": "temporal"
+ },
+ {
+  "query": "Intel guided net income for Q3 2025 - what was the actual number and did they beat it?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "what is the headcount of MU at the end of 2025",
+  "intent": "exact"
+ },
+ {
+  "query": "what explanation does management offer for the decline in capital expenditures?",
+  "intent": "semantic"
+ },
+ {
+  "query": "What agreements does NVIDIA have with TSMC?",
+  "intent": "relationship"
+ },
+ {
+  "query": "who supplies MU?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Which companies are AMD's main competitors?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Describe Texas Instruments's strategy regarding AI demand?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Rank MU, Nvidia and INTC by revenue in 2024",
+  "intent": "multi_step"
+ },
+ {
+  "query": "track Qualcomm's operating income quarter by quarter in 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "who are the largest customers of Intel?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Did insiders sell NVDA stock before the guidance cut in the latest fiscal year?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "what is the headcount of Qualcomm at the end of 2025",
+  "intent": "exact"
+ },
+ {
+  "query": "what happened to MU's gross profit after 2023?",
+  "intent": "temporal"
+ },
+ {
+  "query": "How has Qualcomm's total assets evolved since 2022",
+  "intent": "temporal"
+ },
+ {
+  "query": "what factors hurt AMD's margins?",
+  "intent": "semantic"
+ },
+ {
+  "query": "combine INTC's quarterly reports to get full-year total assets for 2023",
+  "intent": "multi_step"
+ },
+ {
+  "query": "what was the year-over-year change in AMD's revenue in FY2026?",
+  "intent": "temporal"
+ },
+ {
+  "query": "are NVIDIA's GAAP and non-GAAP numbers contradictory?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Track Micron's operating income quarter by quarter in 2022?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Rank Intel, Micron and MU by net income in 2025?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "what was the dividend per share declared by Nvidia in FY2026?",
+  "intent": "exact"
+ },
+ {
+  "query": "What reasons does MU give for its results in the first quarter of 2026?",
+  "intent": "semantic"
+ },
+ {
+  "query": "how has Nvidia's cash and cash equivalents evolved since 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Micron EPS 2022?",
+  "intent": "exact"
+ },
+ {
+  "query": "was AMD's gross margin higher in fiscal 2023 than in the first quarter of 2026?",
+  "intent": "temporal"
+ },
+ {
+  "query": "why does Qualcomm's EPS for Q3 2025 differ between documents?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What is the significance of cybersecurity for MU?",
+  "intent": "semantic"
+ },
+ {
+  "query": "percentage change of Texas Instruments's inventory from 2024 to 2026?",
+  "intent": "temporal"
+ },
+ {
+  "query": "How many employees does MU have",
+  "intent": "exact"
+ },
+ {
+  "query": "What does the term 'product transitions' refer to in Nvidia's 10-K?",
+  "intent": "exact"
+ },
+ {
+  "query": "Tell me the revenue INTC reported for Q3 2025?",
+  "intent": "exact"
+ },
+ {
+  "query": "why does Texas Instruments's total assets for last quarter differ between documents?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Compare AMD's EPS between 2023 and 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Qualcomm says EPS rose but another filing says it fell - is that inconsistent?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Did the CFO sell Texas Instruments shares in 2022?",
+  "intent": "relationship"
+ },
+ {
+  "query": "how has NVDA's net income evolved since 2022?",
+  "intent": "temporal"
+ },
+ {
+  "query": "what was the year-over-year change in NVIDIA's gross margin in Q2 FY2027?",
+  "intent": "temporal"
+ },
+ {
+  "query": "find inconsistencies in what MU reported about restructuring?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "How did gaming revenue at Intel develop during fiscal 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "which firms compete with NVIDIA",
+  "intent": "relationship"
+ },
+ {
+  "query": "how has NVIDIA's R&D spending evolved since 2022?",
+  "intent": "temporal"
+ },
+ {
+  "query": "was Qualcomm's data center revenue for fiscal year 2025 restated?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Which companies are NVDA's main competitors?",
+  "intent": "relationship"
+ },
+ {
+  "query": "how many employees does Qualcomm have",
+  "intent": "exact"
+ },
+ {
+  "query": "Did the CEO sell NVIDIA shares in last quarter?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Check whether Qualcomm's statements about product transitions are consistent across filings",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Was Micron's EPS for Q2 FY2027 restated",
+  "intent": "contradiction"
+ },
+ {
+  "query": "How is AI demand affecting Qualcomm's business?",
+  "intent": "semantic"
+ },
+ {
+  "query": "which companies are Qualcomm's main largest customers?",
+  "intent": "relationship"
+ },
+ {
+  "query": "How much operating income did Qualcomm have in fiscal year 2025",
+  "intent": "exact"
+ },
+ {
+  "query": "AMD total assets the second quarter of 2024?",
+  "intent": "exact"
+ },
+ {
+  "query": "give me the exact diluted earnings per share figure for Intel in fiscal year 2025",
+  "intent": "exact"
+ },
+ {
+  "query": "NVDA says gaming revenue rose but another filing says it fell - is that inconsistent",
+  "intent": "contradiction"
+ },
+ {
+  "query": "what factors hurt Texas Instruments's margins",
+  "intent": "semantic"
+ },
+ {
+  "query": "Did Nvidia hit its revenue guidance for FY2026",
+  "intent": "multi_step"
+ },
+ {
+  "query": "explain what management said about restructuring?",
+  "intent": "semantic"
+ },
+ {
+  "query": "what is the relationship between MU and Brookfield?",
+  "intent": "relationship"
+ },
+ {
+  "query": "What does the term 'foundry strategy' refer to in Micron's 10-K",
+  "intent": "exact"
+ },
+ {
+  "query": "do NVIDIA's filings contradict each other on revenue?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "How is competition affecting Texas Instruments's business?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Tell me the revenue NVIDIA reported for FY2026?",
+  "intent": "exact"
+ },
+ {
+  "query": "How many shares did a director of Nvidia sell?",
+  "intent": "relationship"
+ },
+ {
+  "query": "how has AMD's free cash flow evolved since 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "Micron total assets growth rate from 2022 to 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "give me the exact capital expenditures figure for INTC in Q1 fiscal 2025",
+  "intent": "exact"
+ },
+ {
+  "query": "compare NVDA's capital expenditures between 2023 and 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "report the cash and cash equivalents that Micron disclosed for fiscal year 2025?",
+  "intent": "exact"
+ },
+ {
+  "query": "Compare Intel's diluted earnings per share between 2024 and 2026",
+  "intent": "temporal"
+ },
+ {
+  "query": "Was MU's free cash flow higher in the first quarter of 2026 than in FY2026",
+  "intent": "temporal"
+ },
+ {
+  "query": "What was Micron's operating income in 2022",
+  "intent": "exact"
+ },
+ {
+  "query": "Was Micron's net income above or below the forecast range it gave",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What are the main risks INTC sees around supply constraints?",
+  "intent": "semantic"
+ },
+ {
+  "query": "how many shares did a director of Nvidia sell",
+  "intent": "relationship"
+ },
+ {
+  "query": "Are INTC's GAAP and non-GAAP numbers contradictory",
+  "intent": "contradiction"
+ },
+ {
+  "query": "does the net income in fiscal 2023 conflict with the figure reported a year later",
+  "intent": "contradiction"
+ },
+ {
+  "query": "list AMD's partners mentioned in filings",
+  "intent": "relationship"
+ },
+ {
+  "query": "First find Micron's outlook for Q2 FY2027, then check if results matched?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What explanation does management offer for the decline in inventory?",
+  "intent": "semantic"
+ },
+ {
+  "query": "was Texas Instruments's revenue above or below the forecast range it gave?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What is the headcount of INTC at the end of 2025",
+  "intent": "exact"
+ },
+ {
+  "query": "How does NVIDIA's actual cash and cash equivalents compare with what it forecast a quarter earlier?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Was NVDA's EPS above or below the forecast range it gave",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What does NVIDIA say drove growth in 2025",
+  "intent": "semantic"
+ },
+ {
+  "query": "did Nvidia's gaming revenue go up or down from 2022 to the first quarter of 2026?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Is Meta a partner of AMD?",
+  "intent": "relationship"
+ },
+ {
+  "query": "is Texas Instruments's fiscal 2025 the same period as INTC's fiscal 2025?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "the 10-K and the earnings release give different gross margin for Texas Instruments - explain",
+  "intent": "contradiction"
+ },
+ {
+  "query": "NVDA reported two different values for gross margin in Q1 fiscal 2025 - which is correct",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Has Nvidia's gross profit grown every year since 2022",
+  "intent": "temporal"
+ },
+ {
+  "query": "in plain words, what does NVDA say about HBM demand?",
+  "intent": "semantic"
+ },
+ {
+  "query": "where does MU mention manufacturing delays?",
+  "intent": "exact"
+ },
+ {
+  "query": "Did insiders sell Micron stock before the guidance cut in the latest fiscal year?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Gross profit of NVIDIA for fiscal 2023, please?",
+  "intent": "exact"
+ },
+ {
+  "query": "Which insiders of Nvidia sold stock in 2024?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Was Nvidia's gaming revenue above or below the forecast range it gave?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "which executives at Micron traded shares recently",
+  "intent": "relationship"
+ },
+ {
+  "query": "Nvidia reported two different values for gross margin in FY2026 - which is correct?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "how does INTC's actual gross profit compare with what it forecast a quarter earlier?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Compare the outlook MU gave with what MU actually reported?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "In plain words, what does MU say about China restrictions?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Show the trend of NVDA R&D spending over the last 4 quarters",
+  "intent": "temporal"
+ },
+ {
+  "query": "Nvidia says gaming revenue rose but another filing says it fell - is that inconsistent",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What are the main risks AMD sees around restructuring?",
+  "intent": "semantic"
+ },
+ {
+  "query": "tell me the cash and cash equivalents MU reported for FY2026",
+  "intent": "exact"
+ },
+ {
+  "query": "How is China restrictions affecting Qualcomm's business",
+  "intent": "semantic"
+ },
+ {
+  "query": "how much inventory did Nvidia have in last quarter?",
+  "intent": "exact"
+ },
+ {
+  "query": "what does the term 'pricing pressure' refer to in Nvidia's 10-K?",
+  "intent": "exact"
+ },
+ {
+  "query": "what explanation does management offer for the decline in diluted earnings per share",
+  "intent": "semantic"
+ },
+ {
+  "query": "Which grew faster in 2024, AMD or Qualcomm?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What is Micron's operating expenses in the fourth quarter derived from the annual and quarterly figures",
+  "intent": "multi_step"
+ },
+ {
+  "query": "How many employees does Texas Instruments have",
+  "intent": "exact"
+ },
+ {
+  "query": "Nvidia guided diluted earnings per share for last quarter - what was the actual number and did they beat it",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What happened to Intel's capital expenditures after 2023",
+  "intent": "temporal"
+ },
+ {
+  "query": "combine Qualcomm's quarterly reports to get full-year gaming revenue for 2025?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Is there a conflict between MU's press release and its 10-Q on operating expenses",
+  "intent": "contradiction"
+ },
+ {
+  "query": "INTC gross profit growth rate from 2025 to 2026?",
+  "intent": "temporal"
+ },
+ {
+  "query": "what amount of free cash flow was recorded by INTC for fiscal 2023?",
+  "intent": "exact"
+ },
+ {
+  "query": "The 10-K and the earnings release give different net income for AMD - explain?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Which executives at Qualcomm traded shares recently",
+  "intent": "relationship"
+ },
+ {
+  "query": "the 10-K and the earnings release give different gaming revenue for MU - explain?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "combine Intel's quarterly reports to get full-year net income for 2025",
+  "intent": "multi_step"
+ },
+ {
+  "query": "was NVDA's operating income for the second quarter of 2024 restated",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What is Intel's capital expenditures in the fourth quarter derived from the annual and quarterly figures",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What was the year-over-year change in Qualcomm's data center revenue in Q1 fiscal 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "how many shares did insiders of INTC sell",
+  "intent": "relationship"
+ },
+ {
+  "query": "What are the main risks NVDA sees around pricing pressure",
+  "intent": "semantic"
+ },
+ {
+  "query": "Why does Micron's net income for last quarter differ between documents",
+  "intent": "contradiction"
+ },
+ {
+  "query": "report the R&D spending that AMD disclosed for the first quarter of 2026",
+  "intent": "exact"
+ },
+ {
+  "query": "Combine NVIDIA's quarterly reports to get full-year net income for 2023",
+  "intent": "multi_step"
+ },
+ {
+  "query": "First find AMD's outlook for the second quarter of 2024, then check if results matched",
+  "intent": "multi_step"
+ },
+ {
+  "query": "does the gross profit in the first quarter of 2026 conflict with the figure reported a year later?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "what explanation does management offer for the decline in revenue?",
+  "intent": "semantic"
+ },
+ {
+  "query": "who manufactures chips for Qualcomm",
+  "intent": "relationship"
+ },
+ {
+  "query": "In plain words, what does NVIDIA say about litigation?",
+  "intent": "semantic"
+ },
+ {
+  "query": "track INTC's net income quarter by quarter in 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Which firms compete with Intel?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Compare Micron and MU gaming revenue growth in 2023?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "what is Nvidia's total assets in the fourth quarter derived from the annual and quarterly figures",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Track INTC's net income quarter by quarter in 2024",
+  "intent": "temporal"
+ },
+ {
+  "query": "list Qualcomm's partners mentioned in filings",
+  "intent": "relationship"
+ },
+ {
+  "query": "are INTC's GAAP and non-GAAP numbers contradictory",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What reasons does NVIDIA give for its results in the fourth quarter of fiscal 2024?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Timeline of Qualcomm's capital expenditures since 2023?",
+  "intent": "temporal"
+ },
+ {
+  "query": "two sources disagree on Micron's free cash flow; is this a real contradiction?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Which executives at Micron traded shares recently",
+  "intent": "relationship"
+ },
+ {
+  "query": "Is TSMC a competitor of NVDA?",
+  "intent": "relationship"
+ },
+ {
+  "query": "the 10-K and the earnings release give different net income for MU - explain",
+  "intent": "contradiction"
+ },
+ {
+  "query": "rank NVDA, AMD and Texas Instruments by inventory in 2022?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Which grew faster in 2025, NVDA or Micron",
+  "intent": "multi_step"
+ },
+ {
+  "query": "summarise NVIDIA's discussion of product transitions",
+  "intent": "semantic"
+ },
+ {
+  "query": "give me the exact total assets figure for Texas Instruments in Q2 FY2027",
+  "intent": "exact"
+ },
+ {
+  "query": "is there a conflict between INTC's press release and its 10-Q on diluted earnings per share?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "how worried is AMD about customer concentration?",
+  "intent": "semantic"
+ },
+ {
+  "query": "what is the relationship between Micron and Microsoft",
+  "intent": "relationship"
+ },
+ {
+  "query": "Did AMD's revenue go up or down from the latest fiscal year to fiscal 2023",
+  "intent": "temporal"
+ },
+ {
+  "query": "What does the term 'AI demand' refer to in INTC's 10-K?",
+  "intent": "exact"
+ },
+ {
+  "query": "Who supplies Intel?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Which company did NVIDIA acquire in 2025",
+  "intent": "relationship"
+ },
+ {
+  "query": "did insiders sell Micron stock before the guidance cut in fiscal 2023",
+  "intent": "multi_step"
+ },
+ {
+  "query": "where does INTC mention customer concentration",
+  "intent": "exact"
+ },
+ {
+  "query": "What agreements does Micron have with Brookfield?",
+  "intent": "relationship"
+ },
+ {
+  "query": "report the EPS that NVDA disclosed for fiscal year 2025?",
+  "intent": "exact"
+ },
+ {
+  "query": "how has MU's capital expenditures evolved since 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "INTC inventory the latest fiscal year?",
+  "intent": "exact"
+ },
+ {
+  "query": "NVIDIA gross profit growth rate from 2023 to 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "did insiders sell AMD stock before the guidance cut in fiscal 2023?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "how does INTC describe the impact of pricing pressure?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Compare NVIDIA and Texas Instruments R&D spending growth in 2022?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What is AMD's data center revenue in the fourth quarter derived from the annual and quarterly figures?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "what was MU's gross margin in last quarter?",
+  "intent": "exact"
+ },
+ {
+  "query": "which companies are Intel's main partners?",
+  "intent": "relationship"
+ },
+ {
+  "query": "how many shares did the CFO of Texas Instruments sell?",
+  "intent": "relationship"
+ },
+ {
+  "query": "where does Qualcomm mention inventory write-downs?",
+  "intent": "exact"
+ },
+ {
+  "query": "explain what management said about pricing pressure?",
+  "intent": "semantic"
+ },
+ {
+  "query": "AMD cash and cash equivalents fiscal 2023?",
+  "intent": "exact"
+ },
+ {
+  "query": "which company did MU acquire in 2023?",
+  "intent": "relationship"
+ },
+ {
+  "query": "is NVDA's fiscal 2023 the same period as Nvidia's fiscal 2023",
+  "intent": "contradiction"
+ },
+ {
+  "query": "find inconsistencies in what Texas Instruments reported about the CHIPS Act?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Which company did Qualcomm acquire in 2025?",
+  "intent": "relationship"
+ },
+ {
+  "query": "which firms compete with NVIDIA?",
+  "intent": "relationship"
+ },
+ {
+  "query": "how does MU describe the impact of AI demand?",
+  "intent": "semantic"
+ },
+ {
+  "query": "first find Intel's outlook for the second quarter of 2024, then check if results matched",
+  "intent": "multi_step"
+ },
+ {
+  "query": "summarise Intel's discussion of foundry strategy?",
+  "intent": "semantic"
+ },
+ {
+  "query": "what agreements does Nvidia have with TSMC?",
+  "intent": "relationship"
+ },
+ {
+  "query": "What factors hurt NVIDIA's margins",
+  "intent": "semantic"
+ },
+ {
+  "query": "What are the main risks Qualcomm sees around AI demand?",
+  "intent": "semantic"
+ },
+ {
+  "query": "first find Micron's outlook for the first quarter of 2026, then check if results matched?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Do NVIDIA's filings contradict each other on cash and cash equivalents?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Nvidia says gaming revenue rose but another filing says it fell - is that inconsistent?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "AMD inventory the first quarter of 2026?",
+  "intent": "exact"
+ },
+ {
+  "query": "Explain what management said about competition",
+  "intent": "semantic"
+ },
+ {
+  "query": "MU gross profit the latest fiscal year?",
+  "intent": "exact"
+ },
+ {
+  "query": "In plain words, what does Texas Instruments say about competition?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Where does MU mention China restrictions?",
+  "intent": "exact"
+ },
+ {
+  "query": "Which companies are Texas Instruments's main largest customers",
+  "intent": "relationship"
+ },
+ {
+  "query": "Who supplies NVDA?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Is Meta a foundry partner of Qualcomm?",
+  "intent": "relationship"
+ },
+ {
+  "query": "What was Nvidia's gaming revenue in FY2026?",
+  "intent": "exact"
+ },
+ {
+  "query": "How has Micron's EPS evolved since 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "find Nvidia's reported operating expenses for Q2 FY2027",
+  "intent": "exact"
+ },
+ {
+  "query": "What is the significance of inventory write-downs for NVDA",
+  "intent": "semantic"
+ },
+ {
+  "query": "is there a conflict between MU's press release and its 10-Q on net income?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Intel reported two different values for R&D spending in the first quarter of 2026 - which is correct?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Percentage change of Intel's operating income from 2024 to 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "which company did MU acquire in 2022?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Qualcomm reported two different values for gross margin in last quarter - which is correct?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Was Texas Instruments's data center revenue for fiscal 2023 restated",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Which company did Texas Instruments acquire in 2024?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Compare Texas Instruments and NVIDIA operating expenses growth in 2024",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Did insiders sell NVDA stock before the guidance cut in FY2026?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "what does the term 'cybersecurity' refer to in NVDA's 10-K?",
+  "intent": "exact"
+ },
+ {
+  "query": "The 10-K and the earnings release give different inventory for NVDA - explain",
+  "intent": "contradiction"
+ },
+ {
+  "query": "what explanation does management offer for the decline in data center revenue?",
+  "intent": "semantic"
+ },
+ {
+  "query": "How did inventory at Qualcomm develop during fiscal 2024",
+  "intent": "temporal"
+ },
+ {
+  "query": "Has AMD's total assets grown every year since 2022",
+  "intent": "temporal"
+ },
+ {
+  "query": "Describe MU's strategy regarding the CHIPS Act",
+  "intent": "semantic"
+ },
+ {
+  "query": "did NVIDIA hit its revenue guidance for the fourth quarter of fiscal 2024?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "was Intel's EPS above or below the forecast range it gave",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Explain what management said about restructuring",
+  "intent": "semantic"
+ },
+ {
+  "query": "INTC reported two different values for R&D spending in the latest fiscal year - which is correct",
+  "intent": "contradiction"
+ },
+ {
+  "query": "what is the headcount of NVIDIA at the end of 2023?",
+  "intent": "exact"
+ },
+ {
+  "query": "Describe MU's strategy regarding foundry strategy?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Intel says EPS rose but another filing says it fell - is that inconsistent?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "is Nvidia's fiscal 2022 the same period as NVIDIA's fiscal 2022",
+  "intent": "contradiction"
+ },
+ {
+  "query": "How did capital expenditures at NVIDIA develop during fiscal 2022?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Qualcomm operating income growth rate from 2023 to 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "find inconsistencies in what NVIDIA reported about export controls",
+  "intent": "contradiction"
+ },
+ {
+  "query": "two sources disagree on Intel's operating income; is this a real contradiction",
+  "intent": "contradiction"
+ },
+ {
+  "query": "How much data center revenue did MU have in the fourth quarter of fiscal 2024?",
+  "intent": "exact"
+ },
+ {
+  "query": "how does Texas Instruments's actual gross profit compare with what it forecast a quarter earlier?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Micron free cash flow the fourth quarter of fiscal 2024?",
+  "intent": "exact"
+ },
+ {
+  "query": "Summarise Nvidia's discussion of cybersecurity?",
+  "intent": "semantic"
+ },
+ {
+  "query": "how worried is Micron about supply constraints?",
+  "intent": "semantic"
+ },
+ {
+  "query": "combine Intel's quarterly reports to get full-year data center revenue for 2024",
+  "intent": "multi_step"
+ },
+ {
+  "query": "what factors hurt Intel's margins",
+  "intent": "semantic"
+ },
+ {
+  "query": "How does MU describe the impact of China restrictions?",
+  "intent": "semantic"
+ },
+ {
+  "query": "compare Intel's data center revenue between 2025 and 2026?",
+  "intent": "temporal"
+ },
+ {
+  "query": "What is INTC's gross margin in the fourth quarter derived from the annual and quarterly figures",
+  "intent": "multi_step"
+ },
+ {
+  "query": "compare the outlook NVDA gave with what NVDA actually reported?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Which executives at Micron traded shares recently?",
+  "intent": "relationship"
+ },
+ {
+  "query": "find MU's reported free cash flow for Q1 fiscal 2025?",
+  "intent": "exact"
+ },
+ {
+  "query": "Does the free cash flow in FY2026 conflict with the figure reported a year later?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "what reasons does Micron give for its results in the latest fiscal year?",
+  "intent": "semantic"
+ },
+ {
+  "query": "List NVDA's partners mentioned in filings?",
+  "intent": "relationship"
+ },
+ {
+  "query": "what reasons does NVDA give for its results in the fourth quarter of fiscal 2024",
+  "intent": "semantic"
+ },
+ {
+  "query": "in which quarter of 2024 was AMD's operating expenses the highest?",
+  "intent": "temporal"
+ },
+ {
+  "query": "What agreements does Texas Instruments have with Samsung?",
+  "intent": "relationship"
+ },
+ {
+  "query": "is NVIDIA's fiscal 2023 the same period as MU's fiscal 2023",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What was the year-over-year change in INTC's revenue in 2022",
+  "intent": "temporal"
+ },
+ {
+  "query": "what is Texas Instruments's gross profit in the fourth quarter derived from the annual and quarterly figures?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What does the term 'China restrictions' refer to in AMD's 10-K?",
+  "intent": "exact"
+ },
+ {
+  "query": "give me the exact gaming revenue figure for Micron in Q2 FY2027?",
+  "intent": "exact"
+ },
+ {
+  "query": "What is the relationship between Texas Instruments and TSMC?",
+  "intent": "relationship"
+ },
+ {
+  "query": "What does the term 'AI demand' refer to in Micron's 10-K?",
+  "intent": "exact"
+ },
+ {
+  "query": "What is the significance of cybersecurity for Texas Instruments",
+  "intent": "semantic"
+ },
+ {
+  "query": "What is NVDA's R&D spending in the fourth quarter derived from the annual and quarterly figures?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What is the relationship between Qualcomm and Apollo",
+  "intent": "relationship"
+ },
+ {
+  "query": "report the gross margin that NVIDIA disclosed for fiscal year 2025",
+  "intent": "exact"
+ },
+ {
+  "query": "Did insiders sell AMD stock before the guidance cut in the second quarter of 2024?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "How many shares did executives of AMD sell",
+  "intent": "relationship"
+ },
+ {
+  "query": "Is TSMC a foundry partner of MU?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Combine Nvidia's quarterly reports to get full-year revenue for 2022",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Did Intel's cash and cash equivalents go up or down from Q2 FY2027 to the latest fiscal year",
+  "intent": "temporal"
+ },
+ {
+  "query": "What factors hurt NVDA's margins",
+  "intent": "semantic"
+ },
+ {
+  "query": "report the net income that AMD disclosed for 2022",
+  "intent": "exact"
+ },
+ {
+  "query": "Track Qualcomm's operating expenses quarter by quarter in 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Why did Micron's inventory change in the first quarter of 2026",
+  "intent": "semantic"
+ },
+ {
+  "query": "What was AMD's R&D spending in the second quarter of 2024",
+  "intent": "exact"
+ },
+ {
+  "query": "in which quarter of 2025 was AMD's free cash flow the highest",
+  "intent": "temporal"
+ },
+ {
+  "query": "what agreements does NVDA have with TSMC",
+  "intent": "relationship"
+ },
+ {
+  "query": "report the total assets that Intel disclosed for last quarter?",
+  "intent": "exact"
+ },
+ {
+  "query": "Two sources disagree on Qualcomm's revenue; is this a real contradiction",
+  "intent": "contradiction"
+ },
+ {
+  "query": "in which quarter of 2023 was NVDA's operating income the highest",
+  "intent": "temporal"
+ },
+ {
+  "query": "What is the headcount of INTC at the end of 2023",
+  "intent": "exact"
+ },
+ {
+  "query": "which insiders of Texas Instruments sold stock in 2024?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Compare AMD's net income between 2025 and 2027?",
+  "intent": "temporal"
+ },
+ {
+  "query": "How does Intel's actual diluted earnings per share compare with what it forecast a quarter earlier?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "how does Texas Instruments describe the impact of HBM demand?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Percentage change of Nvidia's capital expenditures from 2025 to 2027",
+  "intent": "temporal"
+ },
+ {
+  "query": "Compare the outlook Texas Instruments gave with what Texas Instruments actually reported?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "what agreements does Texas Instruments have with Dell?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Qualcomm says net income rose but another filing says it fell - is that inconsistent?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Intel gross margin Q3 2025?",
+  "intent": "exact"
+ },
+ {
+  "query": "Describe Qualcomm's strategy regarding competition?",
+  "intent": "semantic"
+ },
+ {
+  "query": "what happened to INTC's cash and cash equivalents after 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Micron guided operating income for Q1 fiscal 2025 - what was the actual number and did they beat it",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What is NVDA's net income in the fourth quarter derived from the annual and quarterly figures",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What is Qualcomm's view on inventory write-downs",
+  "intent": "semantic"
+ },
+ {
+  "query": "What agreements does Nvidia have with Dell",
+  "intent": "relationship"
+ },
+ {
+  "query": "Compare MU and Nvidia inventory growth in 2022",
+  "intent": "multi_step"
+ },
+ {
+  "query": "are Nvidia's GAAP and non-GAAP numbers contradictory?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "how is inventory write-downs affecting MU's business?",
+  "intent": "semantic"
+ },
+ {
+  "query": "where does NVDA mention the CHIPS Act?",
+  "intent": "exact"
+ },
+ {
+  "query": "What was AMD's EPS in Q2 FY2027?",
+  "intent": "exact"
+ },
+ {
+  "query": "In plain words, what does Texas Instruments say about manufacturing delays?",
+  "intent": "semantic"
+ },
+ {
+  "query": "was NVIDIA's inventory for FY2026 restated",
+  "intent": "contradiction"
+ },
+ {
+  "query": "How many employees does NVDA have",
+  "intent": "exact"
+ },
+ {
+  "query": "What factors hurt Micron's margins",
+  "intent": "semantic"
+ },
+ {
+  "query": "Rank AMD, NVDA and NVIDIA by gaming revenue in 2024",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Who are the largest customers of Nvidia?",
+  "intent": "relationship"
+ },
+ {
+  "query": "did Sanjay Mehrotra sell INTC shares in the latest fiscal year",
+  "intent": "relationship"
+ },
+ {
+  "query": "List INTC's partners mentioned in filings?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Where does INTC mention cybersecurity?",
+  "intent": "exact"
+ },
+ {
+  "query": "does the inventory in Q1 fiscal 2025 conflict with the figure reported a year later?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "combine INTC's quarterly reports to get full-year capital expenditures for 2024?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "how does NVIDIA's actual operating income compare with what it forecast a quarter earlier?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "is Brookfield a customer of Texas Instruments?",
+  "intent": "relationship"
+ },
+ {
+  "query": "What was the year-over-year change in Texas Instruments's total assets in the second quarter of 2024",
+  "intent": "temporal"
+ },
+ {
+  "query": "why does AMD's capital expenditures for the latest fiscal year differ between documents?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "compare the outlook MU gave with what MU actually reported?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "give me the exact EPS figure for MU in Q2 FY2027",
+  "intent": "exact"
+ },
+ {
+  "query": "find MU's reported net income for the first quarter of 2026?",
+  "intent": "exact"
+ },
+ {
+  "query": "Was INTC's gross profit higher in last quarter than in Q1 fiscal 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "Are NVIDIA's GAAP and non-GAAP numbers contradictory",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Was the stock sale by the chief technology officer under a 10b5-1 plan?",
+  "intent": "relationship"
+ },
+ {
+  "query": "percentage change of Qualcomm's operating expenses from 2022 to 2023?",
+  "intent": "temporal"
+ },
+ {
+  "query": "What was the year-over-year change in Qualcomm's total assets in fiscal year 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "NVDA revenue Q2 FY2027?",
+  "intent": "exact"
+ },
+ {
+  "query": "who owns more than 10% of INTC?",
+  "intent": "relationship"
+ },
+ {
+  "query": "how worried is Texas Instruments about customer concentration",
+  "intent": "semantic"
+ },
+ {
+  "query": "Find NVDA's reported EPS for the fourth quarter of fiscal 2024?",
+  "intent": "exact"
+ },
+ {
+  "query": "rank INTC, Intel and MU by operating income in 2022?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "did INTC hit its revenue guidance for FY2026?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "is Nvidia's fiscal 2024 the same period as MU's fiscal 2024",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Describe NVDA's strategy regarding manufacturing delays",
+  "intent": "semantic"
+ },
+ {
+  "query": "find AMD's reported diluted earnings per share for fiscal 2023",
+  "intent": "exact"
+ },
+ {
+  "query": "Give me the exact capital expenditures figure for Nvidia in FY2026?",
+  "intent": "exact"
+ },
+ {
+  "query": "What amount of total assets was recorded by Intel for the first quarter of 2026?",
+  "intent": "exact"
+ },
+ {
+  "query": "in plain words, what does Intel say about pricing pressure?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Describe NVDA's strategy regarding competition?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Which insiders of Nvidia sold stock in 2023",
+  "intent": "relationship"
+ },
+ {
+  "query": "did AMD hit its revenue guidance for Q1 fiscal 2025",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Show the trend of Intel R&D spending over the last 6 quarters?",
+  "intent": "temporal"
+ },
+ {
+  "query": "show the trend of AMD operating income over the last 4 quarters?",
+  "intent": "temporal"
+ },
+ {
+  "query": "How many employees does Intel have",
+  "intent": "exact"
+ },
+ {
+  "query": "explain what management said about AI demand",
+  "intent": "semantic"
+ },
+ {
+  "query": "In which quarter of 2024 was INTC's gross profit the highest",
+  "intent": "temporal"
+ },
+ {
+  "query": "Is SK hynix a customer of Micron",
+  "intent": "relationship"
+ },
+ {
+  "query": "rank AMD, INTC and Micron by data center revenue in 2023?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Compare the outlook Intel gave with what Intel actually reported",
+  "intent": "multi_step"
+ },
+ {
+  "query": "does the revenue in fiscal 2023 conflict with the figure reported a year later",
+  "intent": "contradiction"
+ },
+ {
+  "query": "How does Texas Instruments describe the impact of the CHIPS Act",
+  "intent": "semantic"
+ },
+ {
+  "query": "How has Intel's gross profit evolved since 2023?",
+  "intent": "temporal"
+ },
+ {
+  "query": "what number did Micron report for data center revenue in FY2026?",
+  "intent": "exact"
+ },
+ {
+  "query": "what was the dividend per share declared by MU in the first quarter of 2026",
+  "intent": "exact"
+ },
+ {
+  "query": "did NVIDIA hit its revenue guidance for Q1 fiscal 2025?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "NVDA says data center revenue rose but another filing says it fell - is that inconsistent",
+  "intent": "contradiction"
+ },
+ {
+  "query": "List Intel's partners mentioned in filings?",
+  "intent": "relationship"
+ },
+ {
+  "query": "was MU's net income for 2022 restated?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "summarise NVIDIA's discussion of cybersecurity?",
+  "intent": "semantic"
+ },
+ {
+  "query": "What does NVIDIA say drove growth in 2025?",
+  "intent": "semantic"
+ },
+ {
+  "query": "explain what management said about litigation?",
+  "intent": "semantic"
+ },
+ {
+  "query": "What factors hurt Nvidia's margins",
+  "intent": "semantic"
+ },
+ {
+  "query": "Show the trend of NVDA operating income over the last 6 quarters",
+  "intent": "temporal"
+ },
+ {
+  "query": "Intel reported two different values for gross margin in last quarter - which is correct?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "first find INTC's outlook for FY2026, then check if results matched",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Was Qualcomm's net income higher in the latest fiscal year than in Q2 FY2027?",
+  "intent": "temporal"
+ },
+ {
+  "query": "INTC EPS the first quarter of 2026?",
+  "intent": "exact"
+ },
+ {
+  "query": "Intel EPS growth rate from 2022 to 2023?",
+  "intent": "temporal"
+ },
+ {
+  "query": "did INTC hit its revenue guidance for the latest fiscal year?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Compare MU's cash and cash equivalents between 2023 and 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "check whether Intel's statements about inventory write-downs are consistent across filings?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "AMD reported two different values for operating income in FY2026 - which is correct?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What number did Nvidia report for inventory in FY2026?",
+  "intent": "exact"
+ },
+ {
+  "query": "what agreements does Qualcomm have with Brookfield",
+  "intent": "relationship"
+ },
+ {
+  "query": "Why did Nvidia's gross profit change in the second quarter of 2024",
+  "intent": "semantic"
+ },
+ {
+  "query": "what does Texas Instruments say drove growth in 2023?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Is Micron's fiscal 2024 the same period as AMD's fiscal 2024?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What agreements does Intel have with Samsung?",
+  "intent": "relationship"
+ },
+ {
+  "query": "what was the year-over-year change in INTC's operating income in Q3 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "What is the significance of the CHIPS Act for Intel",
+  "intent": "semantic"
+ },
+ {
+  "query": "Was MU's inventory higher in Q1 fiscal 2025 than in Q3 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "compare Qualcomm and AMD diluted earnings per share growth in 2024",
+  "intent": "multi_step"
+ },
+ {
+  "query": "How many shares did Jensen Huang of Micron sell?",
+  "intent": "relationship"
+ },
+ {
+  "query": "What amount of free cash flow was recorded by Texas Instruments for the fourth quarter of fiscal 2024",
+  "intent": "exact"
+ },
+ {
+  "query": "What amount of R&D spending was recorded by Texas Instruments for the latest fiscal year?",
+  "intent": "exact"
+ },
+ {
+  "query": "track MU's cash and cash equivalents quarter by quarter in 2023",
+  "intent": "temporal"
+ },
+ {
+  "query": "Timeline of INTC's total assets since 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "Did Texas Instruments hit its revenue guidance for FY2026?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "what is the headcount of Texas Instruments at the end of 2023?",
+  "intent": "exact"
+ },
+ {
+  "query": "where does MU mention foundry strategy",
+  "intent": "exact"
+ },
+ {
+  "query": "Did Intel hit its revenue guidance for fiscal 2023?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Did INTC hit its revenue guidance for fiscal year 2025",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Find NVIDIA's reported gross margin for the first quarter of 2026",
+  "intent": "exact"
+ },
+ {
+  "query": "what number did INTC report for capital expenditures in 2022?",
+  "intent": "exact"
+ },
+ {
+  "query": "how did data center revenue at Nvidia develop during fiscal 2023?",
+  "intent": "temporal"
+ },
+ {
+  "query": "what amount of net income was recorded by NVIDIA for Q2 FY2027?",
+  "intent": "exact"
+ },
+ {
+  "query": "what is NVDA's free cash flow in the fourth quarter derived from the annual and quarterly figures?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "who owns more than 10% of NVDA",
+  "intent": "relationship"
+ },
+ {
+  "query": "What amount of capital expenditures was recorded by Intel for Q1 fiscal 2025",
+  "intent": "exact"
+ },
+ {
+  "query": "combine Micron's quarterly reports to get full-year cash and cash equivalents for 2023?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Did insiders sell MU stock before the guidance cut in Q2 FY2027?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "was AMD's gaming revenue for fiscal year 2025 restated?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "how many shares did the chief technology officer of NVDA sell",
+  "intent": "relationship"
+ },
+ {
+  "query": "do Texas Instruments's filings contradict each other on R&D spending?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "who supplies INTC",
+  "intent": "relationship"
+ },
+ {
+  "query": "what is the significance of manufacturing delays for NVDA?",
+  "intent": "semantic"
+ },
+ {
+  "query": "What is Texas Instruments's free cash flow in the fourth quarter derived from the annual and quarterly figures?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What is the headcount of Qualcomm at the end of 2023",
+  "intent": "exact"
+ },
+ {
+  "query": "Does the gaming revenue in Q2 FY2027 conflict with the figure reported a year later",
+  "intent": "contradiction"
+ },
+ {
+  "query": "who manufactures chips for AMD?",
+  "intent": "relationship"
+ },
+ {
+  "query": "which insiders of INTC sold stock in 2022",
+  "intent": "relationship"
+ },
+ {
+  "query": "which grew faster in 2023, Qualcomm or MU?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "two sources disagree on INTC's cash and cash equivalents; is this a real contradiction",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Show the trend of Intel inventory over the last 6 quarters",
+  "intent": "temporal"
+ },
+ {
+  "query": "What agreements does MU have with Dell",
+  "intent": "relationship"
+ },
+ {
+  "query": "Did Jensen Huang sell Nvidia shares in the second quarter of 2024?",
+  "intent": "relationship"
+ },
+ {
+  "query": "was AMD's gross profit for Q1 fiscal 2025 restated",
+  "intent": "contradiction"
+ },
+ {
+  "query": "AMD says cash and cash equivalents rose but another filing says it fell - is that inconsistent",
+  "intent": "contradiction"
+ },
+ {
+  "query": "did INTC hit its revenue guidance for the first quarter of 2026?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "how worried is Texas Instruments about AI demand",
+  "intent": "semantic"
+ },
+ {
+  "query": "List INTC's partners mentioned in filings",
+  "intent": "relationship"
+ },
+ {
+  "query": "find INTC's reported operating income for Q1 fiscal 2025?",
+  "intent": "exact"
+ },
+ {
+  "query": "timeline of Micron's EPS since 2022",
+  "intent": "temporal"
+ },
+ {
+  "query": "Timeline of NVIDIA's gross profit since 2022",
+  "intent": "temporal"
+ },
+ {
+  "query": "what are the main risks Intel sees around inventory write-downs",
+  "intent": "semantic"
+ },
+ {
+  "query": "Give me the exact gross margin figure for Nvidia in the second quarter of 2024?",
+  "intent": "exact"
+ },
+ {
+  "query": "how many employees does NVIDIA have",
+  "intent": "exact"
+ },
+ {
+  "query": "First find Nvidia's outlook for Q3 2025, then check if results matched?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What does AMD say drove growth in 2023?",
+  "intent": "semantic"
+ },
+ {
+  "query": "First find Micron's outlook for the second quarter of 2024, then check if results matched?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What was the year-over-year change in Texas Instruments's gaming revenue in the fourth quarter of fiscal 2024",
+  "intent": "temporal"
+ },
+ {
+  "query": "who supplies NVDA",
+  "intent": "relationship"
+ },
+ {
+  "query": "tell me the operating income INTC reported for 2022?",
+  "intent": "exact"
+ },
+ {
+  "query": "Did insiders sell Qualcomm stock before the guidance cut in Q3 2025",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Explain what management said about product transitions?",
+  "intent": "semantic"
+ },
+ {
+  "query": "how many shares did the CFO of Intel sell?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Compare the outlook Qualcomm gave with what Qualcomm actually reported?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Was AMD's capital expenditures higher in the fourth quarter of fiscal 2024 than in FY2026?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Rank Nvidia, Qualcomm and Texas Instruments by data center revenue in 2023?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What share of the combined revenue of Micron and MU did Micron have in 2024?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What was the year-over-year change in INTC's gross margin in the latest fiscal year?",
+  "intent": "temporal"
+ },
+ {
+  "query": "How has Intel's diluted earnings per share evolved since 2023",
+  "intent": "temporal"
+ },
+ {
+  "query": "which firms compete with INTC?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Check whether AMD's statements about product transitions are consistent across filings",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Qualcomm inventory the fourth quarter of fiscal 2024?",
+  "intent": "exact"
+ },
+ {
+  "query": "Intel gross margin growth rate from 2022 to 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "How many employees does NVIDIA have",
+  "intent": "exact"
+ },
+ {
+  "query": "check whether Qualcomm's statements about pricing pressure are consistent across filings",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Which companies are Texas Instruments's main customers?",
+  "intent": "relationship"
+ },
+ {
+  "query": "has INTC's capital expenditures grown every year since 2022?",
+  "intent": "temporal"
+ },
+ {
+  "query": "How is pricing pressure affecting Qualcomm's business?",
+  "intent": "semantic"
+ },
+ {
+  "query": "what explanation does management offer for the decline in cash and cash equivalents?",
+  "intent": "semantic"
+ },
+ {
+  "query": "was Texas Instruments's net income higher in Q1 fiscal 2025 than in the first quarter of 2026?",
+  "intent": "temporal"
+ },
+ {
+  "query": "what factors hurt INTC's margins?",
+  "intent": "semantic"
+ },
+ {
+  "query": "How much total assets did Nvidia have in the second quarter of 2024?",
+  "intent": "exact"
+ },
+ {
+  "query": "How many employees does Micron have?",
+  "intent": "exact"
+ },
+ {
+  "query": "What is the relationship between MU and Apollo",
+  "intent": "relationship"
+ },
+ {
+  "query": "which insiders of NVDA sold stock in 2023?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Is Dell a foundry partner of Nvidia",
+  "intent": "relationship"
+ },
+ {
+  "query": "what factors hurt Intel's margins?",
+  "intent": "semantic"
+ },
+ {
+  "query": "is TSMC a supplier of Micron?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Describe Intel's strategy regarding litigation",
+  "intent": "semantic"
+ },
+ {
+  "query": "What is MU's inventory in the fourth quarter derived from the annual and quarterly figures",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What amount of data center revenue was recorded by MU for the latest fiscal year?",
+  "intent": "exact"
+ },
+ {
+  "query": "List Nvidia's partners mentioned in filings",
+  "intent": "relationship"
+ },
+ {
+  "query": "what was the year-over-year change in NVDA's gross margin in 2022",
+  "intent": "temporal"
+ },
+ {
+  "query": "Summarise NVIDIA's discussion of supply constraints?",
+  "intent": "semantic"
+ },
+ {
+  "query": "What is the significance of the CHIPS Act for Intel?",
+  "intent": "semantic"
+ },
+ {
+  "query": "What reasons does INTC give for its results in Q1 fiscal 2025",
+  "intent": "semantic"
+ },
+ {
+  "query": "Compare Micron and Texas Instruments capital expenditures growth in 2023?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Micron guided data center revenue for the first quarter of 2026 - what was the actual number and did they beat it?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Why does Nvidia's data center revenue for the latest fiscal year differ between documents",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Which grew faster in 2022, AMD or NVDA?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Why did Micron's net income change in the second quarter of 2024",
+  "intent": "semantic"
+ },
+ {
+  "query": "what factors hurt NVIDIA's margins",
+  "intent": "semantic"
+ },
+ {
+  "query": "which company did INTC acquire in 2022?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Where does INTC mention pricing pressure?",
+  "intent": "exact"
+ },
+ {
+  "query": "How many shares did executives of Texas Instruments sell?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Track AMD's operating income quarter by quarter in 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Was NVIDIA's operating income for Q2 FY2027 restated?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "In which quarter of 2025 was Texas Instruments's inventory the highest?",
+  "intent": "temporal"
+ },
+ {
+  "query": "operating expenses of Intel for the latest fiscal year, please?",
+  "intent": "exact"
+ },
+ {
+  "query": "which executives at NVIDIA traded shares recently",
+  "intent": "relationship"
+ },
+ {
+  "query": "why does AMD's gaming revenue for Q2 FY2027 differ between documents",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What share of the combined revenue of NVIDIA and INTC did NVIDIA have in 2022?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "are MU's GAAP and non-GAAP numbers contradictory?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Nvidia revenue growth rate from 2024 to 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Nvidia reported two different values for inventory in 2022 - which is correct?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "first find INTC's outlook for the second quarter of 2024, then check if results matched",
+  "intent": "multi_step"
+ },
+ {
+  "query": "how has NVDA's revenue evolved since 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "Report the diluted earnings per share that MU disclosed for Q3 2025",
+  "intent": "exact"
+ },
+ {
+  "query": "timeline of MU's gross margin since 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "the 10-K and the earnings release give different diluted earnings per share for NVIDIA - explain?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Tell me the inventory MU reported for 2022",
+  "intent": "exact"
+ },
+ {
+  "query": "did insiders sell Qualcomm stock before the guidance cut in FY2026?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "what is the relationship between AMD and Meta?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Was the stock sale by Jensen Huang under a 10b5-1 plan?",
+  "intent": "relationship"
+ },
+ {
+  "query": "are AMD's GAAP and non-GAAP numbers contradictory",
+  "intent": "contradiction"
+ },
+ {
+  "query": "was Qualcomm's free cash flow higher in last quarter than in fiscal year 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Find inconsistencies in what INTC reported about litigation",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Did insiders sell Qualcomm stock before the guidance cut in the fourth quarter of fiscal 2024?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "how does Qualcomm's actual capital expenditures compare with what it forecast a quarter earlier",
+  "intent": "multi_step"
+ },
+ {
+  "query": "INTC reported two different values for operating expenses in 2022 - which is correct",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Has Micron's capital expenditures grown every year since 2024",
+  "intent": "temporal"
+ },
+ {
+  "query": "What number did Texas Instruments report for EPS in the latest fiscal year?",
+  "intent": "exact"
+ },
+ {
+  "query": "did Sanjay Mehrotra sell Nvidia shares in FY2026?",
+  "intent": "relationship"
+ },
+ {
+  "query": "describe Qualcomm's strategy regarding inventory write-downs",
+  "intent": "semantic"
+ },
+ {
+  "query": "compare Nvidia and Texas Instruments gross margin growth in 2022?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Describe AMD's strategy regarding customer concentration",
+  "intent": "semantic"
+ },
+ {
+  "query": "What number did NVIDIA report for free cash flow in the latest fiscal year?",
+  "intent": "exact"
+ },
+ {
+  "query": "where does MU mention cybersecurity?",
+  "intent": "exact"
+ },
+ {
+  "query": "Net income of Texas Instruments for the second quarter of 2024, please?",
+  "intent": "exact"
+ },
+ {
+  "query": "What are the main risks Micron sees around competition?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Has MU's R&D spending grown every year since 2022",
+  "intent": "temporal"
+ },
+ {
+  "query": "did NVDA hit its revenue guidance for the first quarter of 2026?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Which firms compete with Texas Instruments",
+  "intent": "relationship"
+ },
+ {
+  "query": "how much diluted earnings per share did Nvidia have in 2022",
+  "intent": "exact"
+ },
+ {
+  "query": "who manufactures chips for NVIDIA?",
+  "intent": "relationship"
+ },
+ {
+  "query": "First find Micron's outlook for the latest fiscal year, then check if results matched?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "NVIDIA reported two different values for total assets in Q2 FY2027 - which is correct?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "rank Micron, Nvidia and Texas Instruments by free cash flow in 2024",
+  "intent": "multi_step"
+ },
+ {
+  "query": "How many shares did Jensen Huang of Intel sell?",
+  "intent": "relationship"
+ },
+ {
+  "query": "NVDA gross profit growth rate from 2024 to 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "The 10-K and the earnings release give different data center revenue for Intel - explain?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Describe INTC's strategy regarding China restrictions?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Summarise Nvidia's discussion of China restrictions?",
+  "intent": "semantic"
+ },
+ {
+  "query": "what is Nvidia's view on export controls",
+  "intent": "semantic"
+ },
+ {
+  "query": "What is NVDA's gross margin in the fourth quarter derived from the annual and quarterly figures?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Was INTC's net income for 2022 restated?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "combine AMD's quarterly reports to get full-year inventory for 2025?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "in which quarter of 2025 was MU's cash and cash equivalents the highest",
+  "intent": "temporal"
+ },
+ {
+  "query": "Why did Micron's gaming revenue change in the latest fiscal year?",
+  "intent": "semantic"
+ },
+ {
+  "query": "explain what management said about HBM demand?",
+  "intent": "semantic"
+ },
+ {
+  "query": "what is the significance of competition for NVIDIA?",
+  "intent": "semantic"
+ },
+ {
+  "query": "summarise INTC's discussion of export controls",
+  "intent": "semantic"
+ },
+ {
+  "query": "Which insiders of NVDA sold stock in 2025?",
+  "intent": "relationship"
+ },
+ {
+  "query": "did Nvidia hit its revenue guidance for 2022?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Is there a conflict between AMD's press release and its 10-Q on gross profit?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "compare NVIDIA's EPS between 2022 and 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "did insiders sell Intel stock before the guidance cut in Q1 fiscal 2025",
+  "intent": "multi_step"
+ },
+ {
+  "query": "was INTC's operating expenses higher in the fourth quarter of fiscal 2024 than in Q2 FY2027",
+  "intent": "temporal"
+ },
+ {
+  "query": "how many employees does Micron have",
+  "intent": "exact"
+ },
+ {
+  "query": "what is INTC's gross profit in the fourth quarter derived from the annual and quarterly figures?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What does the term 'China restrictions' refer to in Texas Instruments's 10-K?",
+  "intent": "exact"
+ },
+ {
+  "query": "Who manufactures chips for Qualcomm?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Does the cash and cash equivalents in fiscal year 2025 conflict with the figure reported a year later?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What agreements does INTC have with SK hynix",
+  "intent": "relationship"
+ },
+ {
+  "query": "how much R&D spending did Intel have in the fourth quarter of fiscal 2024?",
+  "intent": "exact"
+ },
+ {
+  "query": "Did the CEO sell AMD shares in fiscal year 2025?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Texas Instruments guided data center revenue for Q1 fiscal 2025 - what was the actual number and did they beat it?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Two sources disagree on NVIDIA's total assets; is this a real contradiction?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "which grew faster in 2025, INTC or Nvidia?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "How much diluted earnings per share did Qualcomm have in Q2 FY2027?",
+  "intent": "exact"
+ },
+ {
+  "query": "Was the stock sale by executives under a 10b5-1 plan",
+  "intent": "relationship"
+ },
+ {
+  "query": "Rank AMD, Intel and Qualcomm by diluted earnings per share in 2025?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "is there a conflict between AMD's press release and its 10-Q on R&D spending",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Is Samsung a largest customer of MU",
+  "intent": "relationship"
+ },
+ {
+  "query": "What is INTC's view on competition?",
+  "intent": "semantic"
+ },
+ {
+  "query": "NVIDIA reported two different values for R&D spending in fiscal year 2025 - which is correct",
+  "intent": "contradiction"
+ },
+ {
+  "query": "find MU's reported cash and cash equivalents for the first quarter of 2026",
+  "intent": "exact"
+ },
+ {
+  "query": "first find Micron's outlook for 2022, then check if results matched",
+  "intent": "multi_step"
+ },
+ {
+  "query": "List NVIDIA's partners mentioned in filings?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Are NVIDIA's GAAP and non-GAAP numbers contradictory?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Is Brookfield a foundry partner of MU",
+  "intent": "relationship"
+ },
+ {
+  "query": "find Nvidia's reported operating expenses for fiscal 2023?",
+  "intent": "exact"
+ },
+ {
+  "query": "Find inconsistencies in what NVIDIA reported about cybersecurity?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "is there a conflict between Qualcomm's press release and its 10-Q on cash and cash equivalents",
+  "intent": "contradiction"
+ },
+ {
+  "query": "what factors hurt AMD's margins",
+  "intent": "semantic"
+ },
+ {
+  "query": "What does the term 'manufacturing delays' refer to in MU's 10-K?",
+  "intent": "exact"
+ },
+ {
+  "query": "What number did Intel report for gross margin in FY2026?",
+  "intent": "exact"
+ },
+ {
+  "query": "has NVIDIA's cash and cash equivalents grown every year since 2022?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Is AMD's fiscal 2025 the same period as Qualcomm's fiscal 2025",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What factors hurt Micron's margins?",
+  "intent": "semantic"
+ },
+ {
+  "query": "What happened to MU's gaming revenue after 2023?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Which company did Qualcomm acquire in 2022",
+  "intent": "relationship"
+ },
+ {
+  "query": "MU says net income rose but another filing says it fell - is that inconsistent?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "what explanation does management offer for the decline in gaming revenue",
+  "intent": "semantic"
+ },
+ {
+  "query": "Was Texas Instruments's gross profit above or below the forecast range it gave",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What was the year-over-year change in NVIDIA's operating expenses in last quarter?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Find inconsistencies in what NVIDIA reported about inventory write-downs?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Does the operating income in FY2026 conflict with the figure reported a year later",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Qualcomm R&D spending growth rate from 2025 to 2027?",
+  "intent": "temporal"
+ },
+ {
+  "query": "What was the year-over-year change in NVDA's total assets in the latest fiscal year?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Rank NVDA, Nvidia and Texas Instruments by gaming revenue in 2022?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Was Intel's gross margin above or below the forecast range it gave",
+  "intent": "multi_step"
+ },
+ {
+  "query": "where does Micron mention manufacturing delays?",
+  "intent": "exact"
+ },
+ {
+  "query": "Does the diluted earnings per share in the first quarter of 2026 conflict with the figure reported a year later",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Where does INTC mention HBM demand?",
+  "intent": "exact"
+ },
+ {
+  "query": "What was the year-over-year change in MU's data center revenue in 2022",
+  "intent": "temporal"
+ },
+ {
+  "query": "show the trend of NVDA inventory over the last 8 quarters?",
+  "intent": "temporal"
+ },
+ {
+  "query": "What does MU say drove growth in 2022?",
+  "intent": "semantic"
+ },
+ {
+  "query": "What was the dividend per share declared by Qualcomm in Q2 FY2027?",
+  "intent": "exact"
+ },
+ {
+  "query": "Intel operating income fiscal 2023?",
+  "intent": "exact"
+ },
+ {
+  "query": "Percentage change of Nvidia's operating income from 2023 to 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "was AMD's EPS above or below the forecast range it gave?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "are Intel's GAAP and non-GAAP numbers contradictory?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Two sources disagree on NVDA's capital expenditures; is this a real contradiction?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Did Intel hit its revenue guidance for the fourth quarter of fiscal 2024",
+  "intent": "multi_step"
+ },
+ {
+  "query": "what amount of data center revenue was recorded by Nvidia for FY2026?",
+  "intent": "exact"
+ },
+ {
+  "query": "Did insiders sell MU shares in the latest fiscal year?",
+  "intent": "relationship"
+ },
+ {
+  "query": "how many shares did the CEO of Micron sell?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Who manufactures chips for NVDA?",
+  "intent": "relationship"
+ },
+ {
+  "query": "What is AMD's R&D spending in the fourth quarter derived from the annual and quarterly figures",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Two sources disagree on Intel's operating expenses; is this a real contradiction?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Rank NVIDIA, Intel and INTC by gross profit in 2025",
+  "intent": "multi_step"
+ },
+ {
+  "query": "How many shares did the CFO of Qualcomm sell",
+  "intent": "relationship"
+ },
+ {
+  "query": "what amount of gross profit was recorded by NVIDIA for Q2 FY2027?",
+  "intent": "exact"
+ },
+ {
+  "query": "did MU's total assets go up or down from the second quarter of 2024 to Q3 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "What happened to INTC's R&D spending after 2023?",
+  "intent": "temporal"
+ },
+ {
+  "query": "compare Intel and NVDA diluted earnings per share growth in 2024",
+  "intent": "multi_step"
+ },
+ {
+  "query": "how does Texas Instruments describe the impact of China restrictions",
+  "intent": "semantic"
+ },
+ {
+  "query": "Which executives at INTC traded shares recently?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Intel reported two different values for net income in FY2026 - which is correct",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Compare Intel's operating expenses between 2024 and 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Show the trend of NVIDIA EPS over the last 4 quarters?",
+  "intent": "temporal"
+ },
+ {
+  "query": "is there a conflict between AMD's press release and its 10-Q on diluted earnings per share?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "How did revenue at Qualcomm develop during fiscal 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "how did operating income at Qualcomm develop during fiscal 2022?",
+  "intent": "temporal"
+ },
+ {
+  "query": "track AMD's gross margin quarter by quarter in 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "report the gross profit that Qualcomm disclosed for the first quarter of 2026",
+  "intent": "exact"
+ },
+ {
+  "query": "the 10-K and the earnings release give different data center revenue for MU - explain?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Why did Intel's capital expenditures change in the latest fiscal year",
+  "intent": "semantic"
+ },
+ {
+  "query": "Compare the outlook Intel gave with what Intel actually reported?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "who manufactures chips for Qualcomm?",
+  "intent": "relationship"
+ },
+ {
+  "query": "How did data center revenue at INTC develop during fiscal 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "how many employees does INTC have",
+  "intent": "exact"
+ },
+ {
+  "query": "Tell me the cash and cash equivalents Texas Instruments reported for Q3 2025",
+  "intent": "exact"
+ },
+ {
+  "query": "how does MU describe the impact of HBM demand?",
+  "intent": "semantic"
+ },
+ {
+  "query": "what factors hurt Texas Instruments's margins?",
+  "intent": "semantic"
+ },
+ {
+  "query": "how does Micron's actual inventory compare with what it forecast a quarter earlier?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What was the year-over-year change in Micron's capital expenditures in Q3 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "was INTC's revenue higher in fiscal year 2025 than in the second quarter of 2024",
+  "intent": "temporal"
+ },
+ {
+  "query": "Micron diluted earnings per share growth rate from 2022 to 2023?",
+  "intent": "temporal"
+ },
+ {
+  "query": "NVIDIA diluted earnings per share growth rate from 2025 to 2026",
+  "intent": "temporal"
+ },
+ {
+  "query": "How has Intel's diluted earnings per share evolved since 2022",
+  "intent": "temporal"
+ },
+ {
+  "query": "What is Nvidia's view on pricing pressure?",
+  "intent": "semantic"
+ },
+ {
+  "query": "did the CFO sell Intel shares in the latest fiscal year?",
+  "intent": "relationship"
+ },
+ {
+  "query": "What was the year-over-year change in Intel's total assets in fiscal year 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "What was the year-over-year change in Qualcomm's free cash flow in the fourth quarter of fiscal 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "first find Texas Instruments's outlook for the first quarter of 2026, then check if results matched",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Is Texas Instruments's fiscal 2025 the same period as Micron's fiscal 2025",
+  "intent": "contradiction"
+ },
+ {
+  "query": "percentage change of Intel's EPS from 2022 to 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "What are the main risks AMD sees around AI demand",
+  "intent": "semantic"
+ },
+ {
+  "query": "What happened to Texas Instruments's net income after 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Compare the outlook Qualcomm gave with what Qualcomm actually reported",
+  "intent": "multi_step"
+ },
+ {
+  "query": "what does the term 'the CHIPS Act' refer to in Texas Instruments's 10-K?",
+  "intent": "exact"
+ },
+ {
+  "query": "What number did Intel report for gross profit in Q3 2025?",
+  "intent": "exact"
+ },
+ {
+  "query": "what was the year-over-year change in Nvidia's inventory in Q2 FY2027",
+  "intent": "temporal"
+ },
+ {
+  "query": "Is there a conflict between NVIDIA's press release and its 10-Q on diluted earnings per share?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "rank AMD, Qualcomm and INTC by EPS in 2024?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "has Texas Instruments's operating expenses grown every year since 2025",
+  "intent": "temporal"
+ },
+ {
+  "query": "in plain words, what does Texas Instruments say about cybersecurity?",
+  "intent": "semantic"
+ },
+ {
+  "query": "AMD reported two different values for revenue in Q3 2025 - which is correct?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "which grew faster in 2023, NVIDIA or NVDA",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Report the data center revenue that Intel disclosed for Q2 FY2027",
+  "intent": "exact"
+ },
+ {
+  "query": "what does NVIDIA say drove growth in 2022",
+  "intent": "semantic"
+ },
+ {
+  "query": "What does MU say drove growth in 2025?",
+  "intent": "semantic"
+ },
+ {
+  "query": "How is manufacturing delays affecting AMD's business?",
+  "intent": "semantic"
+ },
+ {
+  "query": "rank Intel, Nvidia and Qualcomm by net income in 2023",
+  "intent": "multi_step"
+ },
+ {
+  "query": "what is Intel's EPS in the fourth quarter derived from the annual and quarterly figures?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What are the main risks NVDA sees around customer concentration?",
+  "intent": "semantic"
+ },
+ {
+  "query": "rank AMD, Micron and MU by operating expenses in 2024",
+  "intent": "multi_step"
+ },
+ {
+  "query": "what agreements does INTC have with Brookfield?",
+  "intent": "relationship"
+ },
+ {
+  "query": "has INTC's data center revenue grown every year since 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "What is the headcount of Texas Instruments at the end of 2022?",
+  "intent": "exact"
+ },
+ {
+  "query": "compare the outlook NVIDIA gave with what NVIDIA actually reported?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Find inconsistencies in what Micron reported about product transitions?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "what is the significance of HBM demand for Qualcomm",
+  "intent": "semantic"
+ },
+ {
+  "query": "Which companies are NVDA's main foundry partners?",
+  "intent": "relationship"
+ },
+ {
+  "query": "did Micron's operating expenses go up or down from the first quarter of 2026 to the second quarter of 2024",
+  "intent": "temporal"
+ },
+ {
+  "query": "How many shares did insiders of Micron sell",
+  "intent": "relationship"
+ },
+ {
+  "query": "Give me the exact inventory figure for Qualcomm in 2022",
+  "intent": "exact"
+ },
+ {
+  "query": "which grew faster in 2025, Micron or AMD?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Why does MU's cash and cash equivalents for Q1 fiscal 2025 differ between documents",
+  "intent": "contradiction"
+ },
+ {
+  "query": "is Dell a supplier of INTC?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Which insiders of Texas Instruments sold stock in 2024?",
+  "intent": "relationship"
+ },
+ {
+  "query": "what happened to NVIDIA's data center revenue after 2022",
+  "intent": "temporal"
+ },
+ {
+  "query": "how is customer concentration affecting Nvidia's business",
+  "intent": "semantic"
+ },
+ {
+  "query": "do MU's filings contradict each other on net income?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Nvidia total assets growth rate from 2022 to 2023?",
+  "intent": "temporal"
+ },
+ {
+  "query": "two sources disagree on NVDA's gross margin; is this a real contradiction?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Who manufactures chips for INTC?",
+  "intent": "relationship"
+ },
+ {
+  "query": "who are the largest customers of Nvidia?",
+  "intent": "relationship"
+ },
+ {
+  "query": "in plain words, what does Micron say about China restrictions?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Timeline of NVDA's gross profit since 2023",
+  "intent": "temporal"
+ },
+ {
+  "query": "how does NVIDIA's actual capital expenditures compare with what it forecast a quarter earlier",
+  "intent": "multi_step"
+ },
+ {
+  "query": "describe AMD's strategy regarding AI demand",
+  "intent": "semantic"
+ },
+ {
+  "query": "what is Texas Instruments's capital expenditures in the fourth quarter derived from the annual and quarterly figures",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Is there a conflict between Intel's press release and its 10-Q on data center revenue?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "do INTC's filings contradict each other on EPS",
+  "intent": "contradiction"
+ },
+ {
+  "query": "what reasons does INTC give for its results in last quarter?",
+  "intent": "semantic"
+ },
+ {
+  "query": "which companies are INTC's main largest customers",
+  "intent": "relationship"
+ },
+ {
+  "query": "why did Qualcomm's diluted earnings per share change in fiscal 2023?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Timeline of AMD's cash and cash equivalents since 2023?",
+  "intent": "temporal"
+ },
+ {
+  "query": "Did the chief technology officer sell Texas Instruments shares in FY2026?",
+  "intent": "relationship"
+ },
+ {
+  "query": "what does the term 'customer concentration' refer to in Qualcomm's 10-K?",
+  "intent": "exact"
+ },
+ {
+  "query": "describe Texas Instruments's strategy regarding AI demand?",
+  "intent": "semantic"
+ },
+ {
+  "query": "Combine NVIDIA's quarterly reports to get full-year data center revenue for 2024?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "track Nvidia's gross margin quarter by quarter in 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "what agreements does MU have with Brookfield?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Report the free cash flow that MU disclosed for Q3 2025?",
+  "intent": "exact"
+ },
+ {
+  "query": "What was the dividend per share declared by Intel in FY2026?",
+  "intent": "exact"
+ },
+ {
+  "query": "Describe Qualcomm's strategy regarding cybersecurity",
+  "intent": "semantic"
+ },
+ {
+  "query": "Micron revenue 2022?",
+  "intent": "exact"
+ },
+ {
+  "query": "What was the year-over-year change in Texas Instruments's data center revenue in fiscal 2023",
+  "intent": "temporal"
+ },
+ {
+  "query": "which executives at AMD traded shares recently",
+  "intent": "relationship"
+ },
+ {
+  "query": "how much data center revenue did Micron have in FY2026?",
+  "intent": "exact"
+ },
+ {
+  "query": "how many shares did Jensen Huang of NVDA sell?",
+  "intent": "relationship"
+ },
+ {
+  "query": "What share of the combined revenue of AMD and MU did AMD have in 2025",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What was the dividend per share declared by AMD in fiscal year 2025?",
+  "intent": "exact"
+ },
+ {
+  "query": "Micron says cash and cash equivalents rose but another filing says it fell - is that inconsistent?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Is there a conflict between Nvidia's press release and its 10-Q on capital expenditures?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "NVIDIA reported two different values for free cash flow in the latest fiscal year - which is correct?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "MU says operating income rose but another filing says it fell - is that inconsistent",
+  "intent": "contradiction"
+ },
+ {
+  "query": "How much operating income did MU have in fiscal year 2025",
+  "intent": "exact"
+ },
+ {
+  "query": "Which company did AMD acquire in 2023",
+  "intent": "relationship"
+ },
+ {
+  "query": "how does Intel's actual free cash flow compare with what it forecast a quarter earlier?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Is AMD's fiscal 2024 the same period as MU's fiscal 2024?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Is NVIDIA's fiscal 2025 the same period as NVDA's fiscal 2025?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "NVDA operating income growth rate from 2022 to 2024",
+  "intent": "temporal"
+ },
+ {
+  "query": "Report the R&D spending that MU disclosed for Q3 2025?",
+  "intent": "exact"
+ },
+ {
+  "query": "Which companies are NVDA's main foundry partners",
+  "intent": "relationship"
+ },
+ {
+  "query": "compare MU and Nvidia EPS growth in 2025?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "was Intel's R&D spending higher in last quarter than in fiscal year 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "How worried is MU about AI demand",
+  "intent": "semantic"
+ },
+ {
+  "query": "Micron says free cash flow rose but another filing says it fell - is that inconsistent",
+  "intent": "contradiction"
+ },
+ {
+  "query": "How many shares did Sanjay Mehrotra of Nvidia sell?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Compare Micron's free cash flow between 2023 and 2025?",
+  "intent": "temporal"
+ },
+ {
+  "query": "What is Micron's R&D spending in the fourth quarter derived from the annual and quarterly figures",
+  "intent": "multi_step"
+ },
+ {
+  "query": "has NVIDIA's gross margin grown every year since 2022",
+  "intent": "temporal"
+ },
+ {
+  "query": "in plain words, what does NVDA say about restructuring?",
+  "intent": "semantic"
+ },
+ {
+  "query": "why does AMD's operating expenses for Q3 2025 differ between documents?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "What share of the combined revenue of AMD and INTC did AMD have in 2024?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "was INTC's inventory for 2022 restated",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Why does NVDA's gaming revenue for the first quarter of 2026 differ between documents?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "was Nvidia's EPS higher in FY2026 than in the fourth quarter of fiscal 2024",
+  "intent": "temporal"
+ },
+ {
+  "query": "What number did Texas Instruments report for capital expenditures in the fourth quarter of fiscal 2024?",
+  "intent": "exact"
+ },
+ {
+  "query": "how many shares did the chief technology officer of INTC sell?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Explain what management said about HBM demand",
+  "intent": "semantic"
+ },
+ {
+  "query": "what share of the combined revenue of MU and NVIDIA did MU have in 2024?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Are Micron's GAAP and non-GAAP numbers contradictory?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "is Qualcomm's fiscal 2023 the same period as NVDA's fiscal 2023?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Find inconsistencies in what MU reported about export controls",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Which grew faster in 2024, MU or Nvidia?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Which insiders of Qualcomm sold stock in 2025?",
+  "intent": "relationship"
+ },
+ {
+  "query": "Did insiders sell MU stock before the guidance cut in Q1 fiscal 2025?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Report the EPS that Texas Instruments disclosed for Q3 2025",
+  "intent": "exact"
+ },
+ {
+  "query": "was Nvidia's free cash flow for the latest fiscal year restated?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "NVIDIA says net income rose but another filing says it fell - is that inconsistent?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Summarise Qualcomm's discussion of manufacturing delays?",
+  "intent": "semantic"
+ },
+ {
+  "query": "check whether Intel's statements about the CHIPS Act are consistent across filings?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "Find inconsistencies in what NVIDIA reported about restructuring?",
+  "intent": "contradiction"
+ },
+ {
+  "query": "was Texas Instruments's data center revenue higher in Q3 2025 than in the fourth quarter of fiscal 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "which company did Intel acquire in 2023?",
+  "intent": "relationship"
+ },
+ {
+  "query": "which company did NVIDIA acquire in 2024",
+  "intent": "relationship"
+ },
+ {
+  "query": "Describe Nvidia's strategy regarding China restrictions",
+  "intent": "semantic"
+ },
+ {
+  "query": "check whether NVDA's statements about supply constraints are consistent across filings",
+  "intent": "contradiction"
+ },
+ {
+  "query": "what was the dividend per share declared by Nvidia in the fourth quarter of fiscal 2024?",
+  "intent": "exact"
+ },
+ {
+  "query": "Has Micron's gross margin grown every year since 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "how worried is Qualcomm about HBM demand",
+  "intent": "semantic"
+ },
+ {
+  "query": "did insiders sell AMD shares in Q3 2025",
+  "intent": "relationship"
+ },
+ {
+  "query": "Texas Instruments says operating expenses rose but another filing says it fell - is that inconsistent",
+  "intent": "contradiction"
+ },
+ {
+  "query": "was Nvidia's net income for Q1 fiscal 2025 restated",
+  "intent": "contradiction"
+ },
+ {
+  "query": "First find Qualcomm's outlook for last quarter, then check if results matched?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "Combine MU's quarterly reports to get full-year free cash flow for 2024",
+  "intent": "multi_step"
+ },
+ {
+  "query": "is MU's fiscal 2023 the same period as NVIDIA's fiscal 2023",
+  "intent": "contradiction"
+ },
+ {
+  "query": "how many employees does Intel have?",
+  "intent": "exact"
+ },
+ {
+  "query": "What are the main risks Nvidia sees around pricing pressure",
+  "intent": "semantic"
+ },
+ {
+  "query": "did insiders sell Qualcomm stock before the guidance cut in Q2 FY2027?",
+  "intent": "multi_step"
+ },
+ {
+  "query": "who are the largest customers of NVDA?",
+  "intent": "relationship"
+ },
+ {
+  "query": "What is Micron's revenue in the fourth quarter derived from the annual and quarterly figures",
+  "intent": "multi_step"
+ },
+ {
+  "query": "What was INTC's operating income in the first quarter of 2026",
+  "intent": "exact"
+ },
+ {
+  "query": "report the diluted earnings per share that NVIDIA disclosed for Q3 2025",
+  "intent": "exact"
+ },
+ {
+  "query": "Compare AMD and MU net income growth in 2022",
+  "intent": "multi_step"
+ },
+ {
+  "query": "how has INTC's operating expenses evolved since 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "how did revenue at Micron develop during fiscal 2024?",
+  "intent": "temporal"
+ },
+ {
+  "query": "what does Nvidia say drove growth in 2025?",
+  "intent": "semantic"
+ }
+]

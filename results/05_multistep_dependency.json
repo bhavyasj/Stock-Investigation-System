@@ -1,0 +1,26 @@
+{
+ "single_passage_correct": [
+  false,
+  false,
+  false,
+  true,
+  true,
+  false
+ ],
+ "full_correct": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "docs_used": [
+  10,
+  10,
+  5,
+  8,
+  6,
+  6
+ ]
+}
