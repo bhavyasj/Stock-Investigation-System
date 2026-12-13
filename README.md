@@ -12,6 +12,10 @@ Domain: **financial intelligence** (focus: consistency of corporate disclosures 
 
 ## What the system does
 
+![Architecture of the Stock Investigation System](assets/architecture.png)
+
+The same flow as text:
+
 ```
 question
   -> intent classifier (fine-tuned transformer): exact | semantic | temporal | relationship | multi_step | contradiction
