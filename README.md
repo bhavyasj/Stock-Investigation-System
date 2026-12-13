@@ -14,21 +14,6 @@ Domain: **financial intelligence** (focus: consistency of corporate disclosures 
 
 ![Architecture of the Stock Investigation System](assets/architecture.png)
 
-The same flow as text:
-
-```
-question
-  -> intent classifier (fine-tuned transformer): exact | semantic | temporal | relationship | multi_step | contradiction
-  -> answerability check (out-of-scope company / period -> abstain early)
-  -> decomposer: sub-questions + combination rule (guidance vs actual, Q4 = year - Q1..Q3, growth comparison)
-  -> router: BM25 (from scratch) | dense embeddings | structured XBRL facts | graph (insiders, relations) | hybrid + re-ranker
-  -> contradiction analysis: genuine vs period / entity / scope / terminology / stock-split differences
-  -> local LLM (Qwen2.5, CPU) writes the answer from numbered evidence only
-  -> verifier: NLI (DeBERTa-v3 cross-encoder) + unit-aware number check per claim
-       too many unsupported claims -> one extra retrieval round -> still unsupported -> remove claim / abstain
-  -> output: supported facts | conflicting evidence | inferences | missing information | uncertainty | sources
-```
-
 ## Repository structure
 
 | Path | Content |
